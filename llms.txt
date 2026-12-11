@@ -1,17 +1,73 @@
-# Martin Švanda — AI engineering and software architecture
+# Martin Švanda | AI systems engineering and software architecture
 
-> Professional portfolio of Martin Švanda, AI engineer, software architect, and CEO/CTO of Praut s.r.o. This site describes documented projects, professional experience, and technical writing. Project maturity and evidence are stated on their pages.
+> Martin Švanda is an AI systems engineer, software architect, and co-founder and CTO of Praut s.r.o. His work connects language models, tools, data and people inside software that teams can operate and verify. The portfolio covers agentic development, LLM integrations, voice AI, full-stack products, and practical AI education.
 
-- [AI expertise hub](https://svanda.tech/ai): Agentic systems, RAG, local language models, voice AI, integrations, and collaboration.
-- [Professional resume in Czech](https://svanda.tech/zivotopis)
-- [Professional resume in English](https://svanda.tech/en/resume)
-- [Project portfolio](https://svanda.tech/projekty)
-- [Technical articles](https://svanda.tech/blog)
-- [Collaboration](https://svanda.tech/spoluprace)
-- [Public professional references and press](https://svanda.tech/reference)
-- [XML sitemap](https://svanda.tech/sitemap.xml)
-- [Privacy information](https://svanda.tech/soukromi)
+Base URL: https://svanda.tech/
 
-Public case studies include [AgenticDev](https://svanda.tech/projekty/agenticdev), [PostHub](https://svanda.tech/projekty/posthub), [M.I.K.E.](https://svanda.tech/projekty/mike), [Záznamník.pro](https://svanda.tech/projekty/zaznamnik-pro), [EPT Connectors](https://svanda.tech/projekty/ept-connectors-recepce), and [Učebnice AI](https://svanda.tech/projekty/ucebnice-ai). Each page explains its evidence and limits.
+Martin designs and implements systems from workflow discovery and architecture through backend, integration, testing, and delivery. His public experience includes technology leadership at Praut, external teaching at ISŠ Cheb, industrial software at Liebherr, and e-commerce backend integration at Speed4Trade. Use the résumé and experience pages for the chronology and employment details; use a project's own case study for the work, role, and maturity described there.
 
-The site is a source of information, not a guarantee of recommendation, ranking, production readiness, or availability.
+### Technical focus
+
+- Agentic and LLM systems: multi-agent orchestration, bounded execution, task and tool contracts, scoped permissions, context and state, human approval, escalation, and traceable handoffs.
+- Retrieval and local inference: retrieval-augmented generation (RAG), embeddings and vector search, source-grounded answers, local language models, and data-processing boundaries. The portfolio distinguishes architectural choices and experiments from verified deployments.
+- Voice and multimodal systems: speech-to-text, text-to-speech, real-time conversation and telephony, structured call outcomes, local voice processing, and audio/media production workflows.
+- Application and data engineering: Python, FastAPI, Django REST Framework, PostgreSQL, SQLite, Redis and Celery; TypeScript, React, Next.js and Angular. Public projects also document Docker, GitHub Actions, Playwright, Linux or VPS deployment, and integration with external APIs.
+- Infrastructure and integration: AWS is Martin’s primary cloud focus. His experience also includes containerized delivery, Kubernetes deployments using Helm or Jenkins, GitHub Actions, event-driven CRM and ERP integrations, and OCR-assisted document workflows. These are capability areas, not claims that each case study uses cloud infrastructure or has been deployed to production.
+- Reliability and evaluation: deterministic tests and representative golden cases, regression evaluation, typed inputs and outputs, scoped side effects, bounded retries, duplicate-event handling, audit trails, and explicit human decisions where required.
+- Technical leadership and education: architecture trade-offs, project delivery and code review, mentoring, classroom AI exercises, and an interactive AI programming textbook.
+
+The technical inventory in the public résumé includes Python, TypeScript/JavaScript, Java, PHP, C#, C++, SQL, Bash/zsh; LangChain, LangGraph, LangSmith, MCP, Ollama, MLX, Whisper, LoRA, Qdrant, pgvector and ComfyUI; REST, JWT, SSE, Stripe and Twilio; Tailwind CSS, Tauri, Electron, WordPress, Streamlit and Remotion; MySQL, MongoDB, nginx and Gunicorn; n8n, UiPath, pytest, Jest, Cypress, ruff and mypy. Examples outside AI include Unreal Engine, Blueprint, game and level design, Blender, and desktop/mobile integration. Consult the projects below for what each tool did in context.
+
+References describe dated source inspections, historical deployments, or illustrative demos as distinct kinds of evidence. A public page or source snapshot does not on its own establish today's deployment, production benchmarks, availability, SLA, or role in every listed component.
+
+## Professional profile
+
+- [English résumé](https://svanda.tech/en/resume/): Professional profile, employment history, education, and downloadable English CV.
+- [Czech résumé](https://svanda.tech/zivotopis/): Czech-language experience, selected projects, and downloadable Czech and German CVs.
+- [Experience](https://svanda.tech/experience/): Role chronology and the difference between company leadership, teaching, and software work.
+- [Professional references](https://svanda.tech/reference/): Public references, collaborations, and mentions.
+- [Contact](https://svanda.tech/contact/): Public professional contact and ways to discuss a role or project.
+- [Collaboration](https://svanda.tech/spoluprace/): How Martin evaluates requirements, chooses between conventional software and AI, and defines a verifiable pilot.
+
+## AI and engineering expertise
+
+- [AI engineering](https://svanda.tech/ai/): Overview of specialties and documented work.
+- [AI agents](https://svanda.tech/ai-agenti/): Agent design, tools, state, permissions, and human oversight.
+- [RAG for enterprise documents](https://svanda.tech/rag/): Retrieval, source evidence, access boundaries, and quality evaluation.
+- [Local language models](https://svanda.tech/lokalni-llm/): Local deployment, hardware and model trade-offs, and data sovereignty.
+- [Voice AI](https://svanda.tech/hlasova-ai/): Phone assistants, voice interaction, integration, and operational constraints.
+- [AI integration](https://svanda.tech/ai-integrace/): Connecting models to existing business and backend systems.
+- [Agentic software development](https://svanda.tech/agenticdev/): Scoped coding workflows, review, and engineering guardrails.
+- [AI-assisted business content](https://svanda.tech/ai-obsah/): Brand context, editorial boundaries, and human approval.
+- [Engineering practices](https://svanda.tech/engineering/): Dated evidence for contracts, storage, workers, tests, LLM evaluation, CI/CD, and observability.
+- [Evidence and verification](https://svanda.tech/verification/): How to read source-supported claims, historical deployments, and demonstrations.
+
+## Selected case studies
+
+- [AgenticDev](https://svanda.tech/projekty/agenticdev/): Alpha coding-agent workbench with a FastAPI control plane, signed and scoped work orders, Docker workspaces, PostgreSQL ledger, and a Forgejo review path. Live isolation and acceptance remain to be verified.
+- [Tatooine Living Architecture](https://svanda.tech/projekty/tatooine-living-architecture/): Internal agent platform work in Python and Django; task state, execution boundaries, audit, and evaluation structures. Source inspection is not production acceptance.
+- [Záznamník.pro](https://svanda.tech/projekty/zaznamnik-pro/): Phone assistant architecture connecting Twilio and ElevenLabs with Django REST Framework, PostgreSQL, Celery/Redis and Angular. Converts conversations into structured requests; current build parity is unverified.
+- [M.I.K.E.](https://svanda.tech/projekty/mike/): Local macOS voice-assistant alpha combining speech recognition, Ollama inference, and speech synthesis. See the case study for the verified revision and runtime limits.
+- [PostHub](https://svanda.tech/projekty/posthub/): Brand-aware content product with organization and brand context, human review, and separate background worker paths. Historical CI and deployment evidence are explicitly dated.
+- [SCH-EKONOM digital cockpit](https://svanda.tech/projekty/sch-ekonom-klientsky-portal/): Next.js, React and TypeScript frontend prototype for accounting workflows, documents, and views by role. Uses demo data; no production backend or ERP integration is established by this prototype.
+- [MedVision](https://svanda.tech/projekty/ai-drg-auditor-medvision/): Healthcare interface atlas covering multiple roles and workflows. A frontend prototype, not proof of clinical deployment, OCR, DRG auditing, or certification.
+- [Dotace](https://svanda.tech/projekty/dotace/): Python source adapters, normalization, deduplication, and validation feed a searchable public grants dataset and scheduled static publishing.
+- [JobRadar](https://svanda.tech/projekty/jobradar/): Python, FastAPI, Pydantic and SQLite workflow for job intake, decision history, and a limited read-only view. Current operation is not inferred from the source audit.
+- [PrautCleaner](https://svanda.tech/projekty/praut-cleaner/): Tauri, Rust and React desktop tool with explicit operation confirmation, quarantine and audit logging.
+- [EPT Connectors](https://svanda.tech/en/projects/ept-connectors-recepce/): Swift/iPadOS visitor-registration workflow with on-device Apple Vision OCR, Keychain and human confirmation. The public case study describes a private project and does not establish current deployment.
+- [Fantastic Future](https://svanda.tech/projekty/fantastic-future/): Python and React/TypeScript podcast workflow for script preparation and repeatable audio rendering with OmniVoice and FFmpeg.
+- [All projects](https://svanda.tech/projekty/): The complete public catalogue, including client systems, learning tools, desktop utilities, media work and game projects.
+
+## Education and writing
+
+- [Učebnice AI](https://svanda.tech/projekty/ucebnice-ai/): Case study for the AI programming textbook, with interactive lessons, assignments, revision and an AI tutor.
+- [AI programming textbook](https://ucebnice.praut.cz/): Course homepage; the student dashboard requires sign-in.
+- [AI teaching and workshops](https://svanda.tech/ai-skoleni/): Practical AI education for learners and teams.
+- [LangChain curriculum](https://svanda.tech/projekty/langchain-kurikulum/): Source-backed introduction to LangChain messages, prompt templates and a console chatbot.
+- [Technical writing](https://svanda.tech/blog/): Articles on AI systems and software architecture.
+
+## Optional
+
+- [English home](https://svanda.tech/en/): English starting point for the portfolio.
+- [XML sitemap](https://svanda.tech/sitemap.xml): Site discovery and route inventory.
+- [Privacy](https://svanda.tech/soukromi/): Site privacy information.
