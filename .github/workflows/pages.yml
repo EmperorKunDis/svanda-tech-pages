@@ -1,0 +1,45 @@
+name: Publish portfolio to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - build-info.json
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Check and stage the generated portfolio
+        run: |
+          set -euo pipefail
+          test "$(tr -d '\r\n' < CNAME)" = svanda.tech
+          test -s index.html
+          test -s llms.txt
+          node -e 'const b=require("./build-info.json"); if(b.mode!=="static" || !/^[0-9a-f]{40}$/.test(b.sha)) process.exit(1); console.log("Publishing source revision "+b.sha)'
+          mkdir -p "$RUNNER_TEMP/portfolio-pages"
+          git archive HEAD | tar --extract --directory="$RUNNER_TEMP/portfolio-pages"
+          rm -rf "$RUNNER_TEMP/portfolio-pages/.github"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/portfolio-pages
+      - uses: actions/deploy-pages@v5
+        id: deploy
