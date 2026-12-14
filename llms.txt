@@ -4,7 +4,7 @@
 
 Base URL: https://svanda.tech/
 
-Martin designs and implements systems from workflow discovery and architecture through backend, integration, testing, and delivery. His public experience includes technology leadership at Praut, external teaching at ISŠ Cheb, industrial software at Liebherr, and e-commerce backend integration at Speed4Trade. Use the résumé and experience pages for the chronology and employment details; use a project's own case study for the work, role, and maturity described there.
+Martin designs and implements systems from workflow discovery and architecture through backend, integration, testing, and delivery. His public experience includes technology leadership at Praut, external teaching at ISŠ Cheb, industrial software at Liebherr, and work as Lead Programmer at Speed4Trade in Germany, where he led a development team and worked on Amazon and eBay marketplace integrations. Use the résumé and experience pages for the chronology and employment details; use a project's own case study for the work, role, and maturity described there.
 
 ### Technical focus
 
