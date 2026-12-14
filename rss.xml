@@ -7,6 +7,20 @@
         <language>cs</language>
         
         <item>
+          <title>Jak jsem ověřil, co AgenticDev skutečně přečetl</title>
+          <link>https://svanda.tech/blog/agenticdev-overitelna-analyza</link>
+          <guid>https://svanda.tech/blog/agenticdev-overitelna-analyza</guid>
+          <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+          <description>Při živém testu vrátil AgenticDev šest otázek a žádnou citaci. Změnil jsem způsob, jak dostává vstup z repozitáře. Dalších 19 citací šlo ověřit proti konkrétní revizi.</description>
+        </item>
+        <item>
+          <title>Majk a Bobby: co smí říct a co smí udělat</title>
+          <link>https://svanda.tech/blog/majk-a-bobby</link>
+          <guid>https://svanda.tech/blog/majk-a-bobby</guid>
+          <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+          <description>Hlasový agent může přerušit ticho a přitom odpovědět později. Na jednom příkladu ukazuju, co v M.I.K.E. skutečně zrychlila práce dopředu, co jen změnilo průběh hovoru a kde jsem musel oddělit hlas od oprávnění.</description>
+        </item>
+        <item>
           <title>AI agent, nebo pevný workflow? Rozhodnutí podle práce</title>
           <link>https://svanda.tech/blog/ai-agent-nebo-workflow</link>
           <guid>https://svanda.tech/blog/ai-agent-nebo-workflow</guid>

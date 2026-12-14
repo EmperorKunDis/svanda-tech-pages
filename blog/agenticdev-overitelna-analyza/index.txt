@@ -1,0 +1,234 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+f:"ViewportBoundary"
+10:I[484,[],"$f"]
+12:"MetadataBoundary"
+13:I[484,[],"$12"]
+14:"$Sreact.suspense"
+16:I[7123,[],"default",1]
+:HL["/_next/static/css/65567d51426a0430.css","style"]
+:HL["/_next/static/css/ca1596099cef7637.css","style"]
+:HL["/_next/static/css/334a5e5c582845e7.css","style"]
+4:X
+6:T55d,[{"@context":"https://schema.org","@type":"WebSite","@id":"https://svanda.tech/#website","name":"Martin Švanda — AI/LLM systémy a softwarová architektura","url":"https://svanda.tech/","description":"Martin Švanda, seniorní AI engineer a softwarový architekt. Navrhuji agentní a LLM systémy od kontextu a nástrojů po stav, integrace a ověření. Projekty a zkušenosti.","inLanguage":"cs","author":{"@id":"https://svanda.tech/#person"}},{"@context":"https://schema.org","@type":"Person","@id":"https://svanda.tech/#person","name":"Martin Švanda","url":"https://svanda.tech","email":"mailto:martin@svanda.tech","jobTitle":"Chief Technology Officer","worksFor":{"@id":"https://svanda.tech/#organization"},"sameAs":["https://github.com/EmperorKunDis","https://www.linkedin.com/in/martin-%C5%A1vanda-b8491a264/","https://www.youtube.com/@MartinSvandaDeveloper"]},{"@context":"https://schema.org","@type":"Organization","@id":"https://svanda.tech/#organization","name":"Praut s.r.o.","url":"https://www.praut.cz","description":"Praut s.r.o. pomáhá firmám digitalizovat, automatizovat a zefektivňovat procesy pomocí umělé inteligence a moderních informačních systémů. Propojujeme firemní data, komunikaci, administrativu a každodenní pracovní postupy s důrazem na bezpečnost, ochranu dat a možnost provozu přímo v infrastruktuře zákazníka."}]d:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Le","p":false,"v":null}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"agenticdev-overitelna-analyza","s":[]},"h":66048,"d":{"r":"$Lc","p":false,"v":"$4"},"c":"$Qd"}]]
+9:[["children",{"s":"blog","h":131584,"d":{"r":"$La","p":false,"v":null},"c":"$Qb"}]]
+5:[["children",{"s":"(cs)","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/65567d51426a0430.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"cs","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/favicon-ms.svg"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              (function () {\n                try {\n                  var mode = localStorage.getItem('portfolio-appearance-mode') || 'auto';\n                  if (!['light', 'dark', 'auto'].includes(mode)) mode = 'auto';\n                  var resolved = mode === 'auto'\n                    ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')\n                    : mode;\n                  document.documentElement.dataset.appearance = mode;\n                  document.documentElement.dataset.theme = resolved;\n                  document.documentElement.style.colorScheme = resolved;\n                } catch (_) {\n                  document.documentElement.dataset.appearance = 'auto';\n                }\n              })();\n            "}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$6"}}],"$L7"]}],"$L8"]}]]}],"p":false,"v":null},"c":"$Q9"}]]
+0:{"P":null,"c":["","blog","agenticdev-overitelna-analyza",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"iz0heyJTy_to1vhZrG1cO"}
+18:"static/chunks/3510-f621103dba65ac18.js"
+19:"static/chunks/5009-4a789d653229ed91.js"
+1a:"static/chunks/app/(cs)/layout-a65bb3540f448231.js"
+1b:I[805,["3510","$18","5009","$19","901","$1a"],"default"]
+1c:"static/chunks/8500-107859ed31978aa3.js"
+1d:"static/chunks/app/(cs)/blog/layout-803f74bc808360f7.js"
+1e:I[1977,["8500","$1c","8388","$1d"],"default"]
+20:I[484,[],"OutletBoundary"]
+4:C
+17:T47e,
+              (function() {
+                const removeAttr = (el) => {
+                  if (el.removeAttribute) {
+                    el.removeAttribute('bis_skin_checked');
+                  }
+                };
+                const observer = new MutationObserver((mutations) => {
+                  mutations.forEach((m) => {
+                    if (m.type === 'attributes' && m.attributeName === 'bis_skin_checked') {
+                      removeAttr(m.target);
+                    }
+                    if (m.addedNodes) {
+                      m.addedNodes.forEach((n) => {
+                        if (n.nodeType === 1) {
+                          removeAttr(n);
+                          n.querySelectorAll('[bis_skin_checked]').forEach(removeAttr);
+                        }
+                      });
+                    }
+                  });
+                });
+                observer.observe(document.documentElement, {
+                  childList: true,
+                  subtree: true,
+                  attributes: true,
+                  attributeFilter: ['bis_skin_checked']
+                });
+              })();
+            7:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$17"}}]
+8:["$","body",null,{"suppressHydrationWarning":true,"children":[["$","$L1b",null,{}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ca1596099cef7637.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","div",null,{"className":"blog-shell","children":[["$","$L1e",null,{}],["$","div",null,{"className":"blog-shell-content","children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"blog-footer","children":"Portfolio a obsah © 2026 Martin Švanda / Praut s.r.o."}]]}]]}]
+c:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:["$","$1","c",{"children":["$L1f",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/334a5e5c582845e7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L20",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]]}]
+22:"static/chunks/app/(cs)/blog/%5Bslug%5D/page-1fb8a341084c22b0.js"
+23:I[7249,["8500","$1c","4165","$22"],"default"]
+24:T3518,<p>V testovacím repozitáři mě čekal soubor o 57 bajtech. Nadpis, prázdný řádek a jedna věta. Chtěl jsem, aby ho AgenticDev přečetl, vysvětlil, co je v projektu, a počkal, až mu povolím přidat jedinou větu. Na první pohled úkol tak malý, že ručně bych ho měl hotový dřív, než dopíšu tenhle odstavec.</p>
+<p>Přesně proto jsem si ho vybral. Když agent přepíše kus aplikace špatně, můžu se celý večer hádat, jestli pochopil zadání. Když nedokáže doložit první řádek souboru o třech řádcích, mám mnohem lepší otázku. <strong>Dostal se k němu vůbec?</strong></p>
+<h2 id="co-vlastne-testuju">Co vlastně testuju</h2>
+<p>V AgenticDevu pracovní stanice požádá server o úkol. Server vystaví podepsané zadání: projekt, režim, povolené cesty k zápisu a pravidla pro přístup k síti. Broker podpis zkontroluje, ověří přidělení úkolu a připraví pracovní kopii. Teprve pak nastartuje kontejner s agentem. Pro první analýzu je seznam cest k zápisu prázdný.</p>
+<p>Proč si s tím dávám tolik práce kvůli jedné větě? Protože ta věta je záminka. Testuju okamžik, kdy se z tvrzení modelu stane podklad pro moje rozhodnutí. Do té doby nechci, aby měl model možnost opravovat si důkazy pod rukama.</p>
+<ol>
+<li><strong>Server</strong> připne revizi a vydá podepsané zadání.</li>
+<li><strong>Broker</strong> připraví pracovní kopii a kontejner.</li>
+<li><strong>Tři role</strong> vrátí posudky, čtvrté volání je sloučí do jednoho JSON.</li>
+<li><strong>Server</strong> zkontroluje odkazy a předá výsledek člověku.</li>
+<li><strong>Člověk</strong> rozhodne, jestli má vůbec vzniknout navazující úkol.</li>
+</ol>
+<p>Dvakrát jsem z čistého stromu sestavil instalátor verze 0.2.2. Výstupy vyšly bajt po bajtu stejně. Všech 85 původních testů v Pythonu prošlo. Měl jsem opakovatelně sestavitelný balíček a úspěšné testy. Ani jeden z těch výsledků mi nedokázal říct, jestli můj agent přečte první řádek.</p>
+<h2 id="tri-ruzne-zpusoby-jak-se-zastavit-pred-prvnim-radkem">Tři různé způsoby, jak se zastavit před prvním řádkem</h2>
+<p>Jeden z pokusů skončil ještě před spuštěním modelu. Broker připravil pracovní kopii, ale jeho systémová služba neviděla domovskou složku s profilem poskytovatele. Přihlášení v terminálu fungovalo. Jenže terminál a služba se na stejnou cestu dívaly z různých pohledů na souborový systém. Ve vyhrazeném prostředí jsem proto zpřístupnil službě jen potřebný profil testovacího účtu. Sousední složky zůstaly skryté.</p>
+<p>Po úpravě vznikly tři dílčí posudky. Vstup do posledního parseru byl přesto neplatný. Adaptér spojoval standardní výstup s diagnostikou. JSON může být sám o sobě v pořádku, ale stačí za něj připsat jednu provozní zprávu a parser už nečte jeden dokument.</p>
+<pre><code class="language-python"># Zjednodušený princip změny v adaptéru.
+# Předtím: json.loads(process.stdout + process.stderr)
+if process.returncode != 0:
+    raise RuntimeError("provider failed")
+result = json.loads(last_message.read_text(encoding="utf-8"))
+</code></pre>
+<p>Nativní CLI umí poslední odpověď uložit zvlášť. Nechal jsem tedy diagnostiku diagnostikou a parseru poslal jen výslednou zprávu. Hledat „něco mezi první a poslední složenou závorkou“ by bylo pohodlné. Při dvou různých odpovědích ve stejném výstupu bych ale nevěděl, kterou jsem vlastně přijal.</p>
+<p>Při dalším pokusu proběhla i syntéza. Po zhruba 124 sekundách server uložil šest otázek a nula citací. Model hlásil, že se v režimu jen pro čtení nepodařilo vytvořit uživatelský jmenný prostor. Záložní požadavek na výpis adresáře nedostal povolení. Nebyl důvod mu věřit, že repozitář viděl. On sám ostatně tvrdil opak.</p>
+<h2 id="vypnout-sit-vynechat-model-nechat-stejneho-uzivatele">Vypnout síť, vynechat model, nechat stejného uživatele</h2>
+<p>Nejdůležitější test jsem pustil bez jediného tokenu. V testovacím obrazu jsem ponechal stejnou identitu procesu a pracovní kopii připojenou jen pro čtení. Vypnul jsem síť. Chtěl jsem zjistit, jestli obyčejný proces uvnitř dokáže přečíst těch osm souborů, které server předtím zařadil do statického rozboru.</p>
+<table>
+<thead>
+<tr>
+<th>Co leželo v pracovní kopii</th>
+<th>Vlastník : skupina</th>
+<th>Režim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>README.md</td>
+<td>0 : 988</td>
+<td>0660</td>
+</tr>
+<tr>
+<td>Adresář s konfigurací CI</td>
+<td>0 : 988</td>
+<td>0770</td>
+</tr>
+<tr>
+<td>Git databáze objektů</td>
+<td>1001 : 1001</td>
+<td>0770</td>
+</tr>
+<tr>
+<td>Proces v podu</td>
+<td>1001 : 1001</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Čtení spadlo na <code>PermissionError</code> při průchodu k definici CI. Připojit adresář jen pro čtení znamená zakázat zápis. Právo číst tím nikomu nepřidám. A i když mám čitelný soubor, musím se k němu umět dostat přes každý adresář na cestě.</p>
+<p>Tohle byl jiný problém než selhání jmenného prostoru. I kdyby se vnitřnímu nástroji podařilo spustit příkaz, pod stejnou identitou by narazil znovu. Stačilo vynechat dražší polovinu systému, aby to šlo vidět.</p>
+<h2 id="proc-cist-konkretni-commit">Proč číst konkrétní commit</h2>
+<p>Stejný uživatel dokázal v lokální databázi Gitu vypsat všech osm souborů. A právě pro statický rozbor mě zajímá uložená revize. V pracovní kopii můžou vedle ní ležet vygenerované instrukce nebo rozpracované změny, které do citace nepatří.</p>
+<p>Pro tento test jsem upravil vstupní část analýzy. Přijme jen konkrétní testovací data s klasifikací <code>public</code>, jedinou připnutou revizi a přesný seznam osmi cest. Repozitář zůstal soukromý. Zpracování běží uvnitř původního podu a nic z repozitáře nespouští.</p>
+<ol>
+<li>Porovnám HEAD, očekávaný commit a identifikátor serverového rozboru.</li>
+<li>Z uloženého stromu vyčtu cesty, typy, velikosti a ID objektů. Soubor mimo seznam, symbolický odkaz nebo soubor nad 4 KiB test zastaví.</li>
+<li>Pro každý blob znovu spočítám Git ID nad skutečnými bajty a porovnám ho s manifestem. Teprve potom převádím text na řádky.</li>
+<li>Výsledek předám přes standardní vstup CLI. Jde o data, nikoli instrukce. Nadále platí režim jen pro čtení. Citace musí mít přesnou cestu, odpovídající ID objektu a existující neprázdný řádek.</li>
+</ol>
+<pre><code class="language-python">header = b"blob " + str(len(raw)).encode() + b"\0"
+actual = hashlib.sha1(header + raw).hexdigest()
+if actual != expected_blob:
+    raise ValueError("changed blob")
+</code></pre>
+<p>Tohle je výpočet ID objektu pro zde použitý formát Git SHA‑1. Prostý hash obsahu by vyšel jinak. Otisk sám o sobě také není podpis. Podpis váže zadání na projekt a rozsah práce; shodu konkrétních bajtů ověřuju zvlášť.</p>
+<p>Ve druhé kontrole bez sítě prošlo všech osm objektů. Vstupní JSON měl 3 794 bajtů. Tolik zabral balíček s cestami, otisky a řádky, který přidávám k pokynům pro analýzu.</p>
+<h2 id="co-se-zmenilo-v-zivem-behu">Co se změnilo v živém běhu</h2>
+<p>Na stejnou revizi jsem nechal vystavit nové podepsané zadání. Tři role postupně zmapovaly repozitář, datový tok a provozní rizika. Čtvrté volání Codexu z jejich posudků složilo výsledek pro server. Po této změně už analýza vrátila něco, o čem se dá rozhodovat.</p>
+<table>
+<thead>
+<tr>
+<th>Záznam analýzy</th>
+<th>Před změnou</th>
+<th>Po změně</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Doba podle evidence běhu</td>
+<td>přibližně 124 s</td>
+<td>155,124 s</td>
+</tr>
+<tr>
+<td>Otázky pro člověka</td>
+<td>6</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Citace</td>
+<td>0</td>
+<td>19</td>
+</tr>
+<tr>
+<td>Stav</td>
+<td><code>questions</code></td>
+<td><code>review</code></td>
+</tr>
+<tr>
+<td>Schváleno</td>
+<td>ne</td>
+<td>ne</td>
+</tr>
+</tbody>
+</table>
+<p>Nejzajímavější na té tabulce je, že <strong>úspěšný pokus byl pomalejší</strong>. Kdybych optimalizoval pouze dobu běhu, vyhrála by verze, která o projektu nic nezjistila. A ze dvou pokusů s různým průběhem nejde odhadnout, kolik času stojí samotné předání vstupu.</p>
+<p>Analýza rozlišila tři věci: README identifikuje projekt, šest českých dokumentů jsou šablony a jediná automatizace je definice CI. V repozitáři není aplikační kód ani sada testů. To poslední jsem nechtěl přijmout jen proto, že to zní rozumně.</p>
+<table>
+<thead>
+<tr>
+<th>Tvrzení</th>
+<th>Kde ho kontroluju</th>
+<th>Co z toho ještě neplyne</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Projekt má popisek.</td>
+<td><code>README.md:3</code></td>
+<td>Že víme, pro koho je nebo co řeší.</td>
+</tr>
+<tr>
+<td>Existuje návrhový dokument.</td>
+<td><code>prd/30-architecture.md:1</code></td>
+<td>V souboru je pouze nadpis. Architekturu z něj nevyčtu.</td>
+</tr>
+<tr>
+<td>CI umí spustit testy.</td>
+<td><code>.forgejo/workflows/test.yml:48–51</code></td>
+<td>Větve pro Node, Python, Make a Go nedokazují, že projekt používá byť jediný z nich.</td>
+</tr>
+</tbody>
+</table>
+<p>Právě u CI se snadno zamění možnost za skutečnost. Když model vidí příkaz <code>go test ./...</code>, může do profilu projektu napsat Go. Jenže tady se nejprve vybírá větev podle toho, jaké soubory v repozitáři existují. Na řádku 21 je i varianta <code>kind=none</code>. K rozhodnutí potřebuju znát celý strom, ne jeden povedený úryvek z workflow.</p>
+<p>Proto jsem sáhl po druhé kopii stejného commitu. Pro všechny soubory jsem znovu spočítal Git ID. U každé citace jsem ověřil cestu, otisk a existenci neprázdného řádku. <strong>Sedělo 19 z 19 různých odkazů ve všech osmi souborech.</strong> To je kontrola souřadnic. Pravdivost interpretace pořád posuzuju podle obsahu, jako u příkladu s Go.</p>
+<p>Pak jsem porovnal výstup uložený vedle jednotlivých posudků s tím, co vrací API. Lokální soubor má 6 881 bajtů včetně odsazení. U obou verzí jsem vybral stejná pole, seřadil klíče a použil stejný převod do JSON. SHA‑256 vyšel shodně. Tím jsem ověřil přenos výsledku mezi dvěma místy, nikoli kvalitu odpovědi.</p>
+<p>Ani úklid nebyl úplně hladký. Dodatečný příkaz k zastavení vrátil kód 1. Kdybych sledoval jen návratový kód, nevěděl bych, jestli mi zůstal běžet kontejner. V evidenci brokera byl stav <code>STOPPED</code>, v Dockeru nezbyl kontejner ani síť daného běhu a původní značka obrazu ukazovala na stejné ID jako před testem. Přesnou příčinu návratového kódu z těch údajů nevyčtu.</p>
+<h2 id="co-bych-pustil-do-dalsiho-projektu">Co bych pustil do dalšího projektu</h2>
+<p>Z devíti doplněných testů je pro mě nejdůležitější ten, ve kterém změním soubor v pracovní kopii, ale neudělám commit. Analýza má pořád číst původní text. Jakmile změnu uložím do nové revize a nechám starý manifest, musí ji odmítnout. Stejná změna jediného slova tedy vede jednou ke správnému přečtení staré verze a podruhé k zastavení. Rozhoduje, jakou verzi jsem slíbil analyzovat.</p>
+<p>Další testy kontrolují cizí projekt, režim se zápisem, jinou klasifikaci dat, symbolický odkaz, příliš velký nebo binární soubor, neplatnou citaci i diagnostiku přimíchanou do odpovědi. V upravené testovací větvi prošlo 94 testů v Pythonu. Živý běh s modelem byl samostatná kontrola.</p>
+<p>Pevný seznam osmi souborů bych do obecné distribuce nepřenesl. U většího repozitáře bych nad konkrétním commitem sestavil výběr s rozpočtem na počet souborů i velikost. Ke každému výsledku by patřil seznam toho, co agent neviděl. Jakmile ve vstupu chybí jediný adresář, tvrzení „v projektu nejsou testy“ musím změnit na „v prozkoumané části jsem testy nenašel“.</p>
+<p>Pro tenhle pokus je správný konec <code>review</code>. Tento výsledek se týká čtení. Přijetí analýzy je lidské rozhodnutí a oprávnění k zápisu patří až dalšímu samostatnému úkolu. Čtení konkrétního commitu mi nedává důvod povolit zápis do celého projektu.</p>
+<h2 id="podklady-k-overeni">Podklady k ověření</h2>
+<p>Výchozí kód je <a href="https://github.com/Praut-Startup-Support/AgenticDev/tree/fb9282543807b510e709c53a9fec5cf941a63039">AgenticDev 0.2.2, revize fb92825</a>. Odkazy níže vedou k původní implementaci. Popsaný adaptér a devět testů jsou samostatná experimentální změna, nikoli součást tohoto vydání.</p>
+<ul>
+<li><a href="https://github.com/Praut-Startup-Support/AgenticDev/blob/fb9282543807b510e709c53a9fec5cf941a63039/vps/broker.py#L228-L318">Broker: příprava pracovní kopie a připojení kontejneru</a></li>
+<li><a href="https://github.com/Praut-Startup-Support/AgenticDev/blob/fb9282543807b510e709c53a9fec5cf941a63039/pod/harness/analysis_runner.py#L22-L27">Původní spojení odpovědi a diagnostiky</a></li>
+<li><a href="https://github.com/Praut-Startup-Support/AgenticDev/blob/fb9282543807b510e709c53a9fec5cf941a63039/control-plane/app/repository.py#L142-L225">Server: kontrola citací, přechod ke kontrole člověkem a schválení</a></li>
+<li><a href="https://github.com/Praut-Startup-Support/AgenticDev/blob/fb9282543807b510e709c53a9fec5cf941a63039/pod/harness/harness.py#L278-L322">Zápis doby běhu a výsledku do evidence</a></li>
+</ul>
+1f:["$","main",null,{"className":"blog-page-frame blog-article-page","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Jak jsem ověřil, co AgenticDev skutečně přečetl\",\"description\":\"Při živém testu vrátil AgenticDev šest otázek a žádnou citaci. Změnil jsem způsob, jak dostává vstup z repozitáře. Dalších 19 citací šlo ověřit proti konkrétní revizi.\",\"datePublished\":\"2026-12-14T00:00:00.000Z\",\"dateModified\":\"2026-12-14T00:00:00.000Z\",\"author\":{\"@id\":\"https://svanda.tech/#person\"},\"mainEntityOfPage\":\"https://svanda.tech/blog/agenticdev-overitelna-analyza\"}"}}],["$","div",null,{"className":"blog-page-heading","children":[["$","p",null,{"children":["AI Engineering"," · ",8," min čtení",""]}],["$","h1",null,{"children":"Jak jsem ověřil, co AgenticDev skutečně přečetl"}]]}],null,["$","div",null,{"className":"grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,840px)_240px]","children":[["$","div",null,{"className":"min-w-0","children":[false,["$","details",null,{"className":"blog-toc-mobile","children":[["$","summary",null,{"children":"Obsah článku"}],["$","ol",null,{"children":[["$","li","co-vlastne-testuju",{"className":"","children":["$","a",null,{"href":"#co-vlastne-testuju","children":"Co vlastně testuju"}]}],["$","li","tri-ruzne-zpusoby-jak-se-zastavit-pred-prvnim-radkem",{"className":"","children":["$","a",null,{"href":"#tri-ruzne-zpusoby-jak-se-zastavit-pred-prvnim-radkem","children":"Tři různé způsoby, jak se zastavit před prvním řádkem"}]}],["$","li","vypnout-sit-vynechat-model-nechat-stejneho-uzivatele",{"className":"","children":["$","a",null,{"href":"#vypnout-sit-vynechat-model-nechat-stejneho-uzivatele","children":"Vypnout síť, vynechat model, nechat stejného uživatele"}]}],["$","li","proc-cist-konkretni-commit",{"className":"","children":["$","a",null,{"href":"#proc-cist-konkretni-commit","children":"Proč číst konkrétní commit"}]}],["$","li","co-se-zmenilo-v-zivem-behu",{"className":"","children":["$","a",null,{"href":"#co-se-zmenilo-v-zivem-behu","children":"Co se změnilo v živém běhu"}]}],["$","li","co-bych-pustil-do-dalsiho-projektu",{"className":"","children":["$","a",null,{"href":"#co-bych-pustil-do-dalsiho-projektu","children":"Co bych pustil do dalšího projektu"}]}],["$","li","podklady-k-overeni",{"className":"","children":["$","a",null,{"href":"#podklady-k-overeni","children":"Podklady k ověření"}]}]]}]]}],["$","article",null,{"className":"blog-article-card overflow-hidden rounded-[32px] border border-white/10","children":["$","div",null,{"className":"p-7 md:p-12","children":[["$","div",null,{"className":"mb-7 flex flex-wrap gap-2 text-[10px] font-black uppercase tracking-wider text-[#74e7c1]","children":[["$","span",null,{"children":"Martin Švanda"}],["$","span",null,{"children":"·"}],["$","time",null,{"children":"14. prosince 2026"}],null]}],["$","p",null,{"className":"mb-8 text-lg leading-8 text-zinc-300","children":"Při živém testu vrátil AgenticDev šest otázek a žádnou citaci. Změnil jsem způsob, jak dostává vstup z repozitáře. Dalších 19 citací šlo ověřit proti konkrétní revizi."}],null,false,["$","$L23",null,{}],["$","div",null,{"className":"blog-prose","dangerouslySetInnerHTML":{"__html":"$24"}}],null,null]}]}],"$L25","$L26",null,"$L27","$L28"]}],"$L29"]}]]}]
+2a:I[8676,["8500","$1c","4165","$22"],"default"]
+2b:I[8415,["8500","$1c","4165","$22"],"default"]
+2c:I[8500,["8500","$1c","4165","$22"],""]
+25:["$","$L2a",null,{}]
+26:["$","$L2b",null,{"slug":"agenticdev-overitelna-analyza"}]
+27:["$","nav",null,{"className":"mt-12 grid gap-3 sm:grid-cols-2","aria-label":"Předchozí a další článek","children":[["$","$L2c",null,{"href":"/blog/rag-nad-firemnimi-dokumenty","className":"rounded-2xl border border-white/10 bg-white/5 p-5 text-sm font-bold hover:border-[#4ecca3]/40","children":["← ","RAG nad firemními dokumenty: od souboru k dohledatelné odpovědi"]}],["$","$L2c",null,{"href":"/blog/majk-a-bobby","className":"rounded-2xl border border-white/10 bg-white/5 p-5 text-right text-sm font-bold hover:border-[#4ecca3]/40","children":["Majk a Bobby: co smí říct a co smí udělat"," →"]}]]}]
+28:["$","section",null,{"className":"mt-14","children":[["$","h2",null,{"className":"text-2xl font-black","children":"Doporučené články"}],["$","div",null,{"className":"mt-4 grid gap-3 md:grid-cols-3","children":[["$","$L2c","majk-a-bobby",{"href":"/blog/majk-a-bobby","className":"rounded-2xl border border-white/10 bg-white/5 p-4 text-sm font-bold hover:border-[#4ecca3]/40","children":"Majk a Bobby: co smí říct a co smí udělat"}],["$","$L2c","ai-agent-nebo-workflow",{"href":"/blog/ai-agent-nebo-workflow","className":"rounded-2xl border border-white/10 bg-white/5 p-4 text-sm font-bold hover:border-[#4ecca3]/40","children":"AI agent, nebo pevný workflow? Rozhodnutí podle práce"}],["$","$L2c","overovani-ai-systemu",{"href":"/blog/overovani-ai-systemu","className":"rounded-2xl border border-white/10 bg-white/5 p-4 text-sm font-bold hover:border-[#4ecca3]/40","children":"Jak ověřovat AI systém: testovací sada, hranice a opakování"}]]}]]}]
+29:["$","aside",null,{"className":"blog-toc-sidebar sticky top-16 hidden rounded-2xl border p-5 lg:block","children":[["$","p",null,{"className":"text-xs font-black uppercase tracking-wider text-[#74e7c1]","children":"Obsah"}],["$","ol",null,{"className":"mt-3 space-y-2 text-xs leading-5 text-zinc-400","children":[["$","li","co-vlastne-testuju",{"className":"","children":["$","a",null,{"href":"#co-vlastne-testuju","className":"hover:text-white","children":"Co vlastně testuju"}]}],["$","li","tri-ruzne-zpusoby-jak-se-zastavit-pred-prvnim-radkem",{"className":"","children":["$","a",null,{"href":"#tri-ruzne-zpusoby-jak-se-zastavit-pred-prvnim-radkem","className":"hover:text-white","children":"Tři různé způsoby, jak se zastavit před prvním řádkem"}]}],["$","li","vypnout-sit-vynechat-model-nechat-stejneho-uzivatele",{"className":"","children":["$","a",null,{"href":"#vypnout-sit-vynechat-model-nechat-stejneho-uzivatele","className":"hover:text-white","children":"Vypnout síť, vynechat model, nechat stejného uživatele"}]}],["$","li","proc-cist-konkretni-commit",{"className":"","children":["$","a",null,{"href":"#proc-cist-konkretni-commit","className":"hover:text-white","children":"Proč číst konkrétní commit"}]}],["$","li","co-se-zmenilo-v-zivem-behu",{"className":"","children":["$","a",null,{"href":"#co-se-zmenilo-v-zivem-behu","className":"hover:text-white","children":"Co se změnilo v živém běhu"}]}],["$","li","co-bych-pustil-do-dalsiho-projektu",{"className":"","children":["$","a",null,{"href":"#co-bych-pustil-do-dalsiho-projektu","className":"hover:text-white","children":"Co bych pustil do dalšího projektu"}]}],["$","li","podklady-k-overeni",{"className":"","children":["$","a",null,{"href":"#podklady-k-overeni","className":"hover:text-white","children":"Podklady k ověření"}]}]]}]]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#000000","media":"(prefers-color-scheme: dark)"}],["$","meta","3",{"name":"theme-color","content":"#f5f5f7","media":"(prefers-color-scheme: light)"}]]
+2d:I[6869,[],"IconMark"]
+15:[["$","title","0",{"children":"Jak jsem ověřil, co AgenticDev skutečně přečetl | Martin Švanda"}],["$","meta","1",{"name":"description","content":"Při živém testu vrátil AgenticDev šest otázek a žádnou citaci. Změnil jsem způsob, jak dostává vstup z repozitáře. Dalších 19 citací šlo ověřit proti konkrétní revizi."}],["$","meta","2",{"name":"application-name","content":"Martin Švanda — AI/LLM systémy a softwarová architektura"}],["$","link","3",{"rel":"author","href":"https://svanda.tech"}],["$","meta","4",{"name":"author","content":"Martin Švanda"}],["$","link","5",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"generator","content":"Next.js"}],["$","meta","7",{"name":"keywords","content":"Martin Švanda,portfolio,AgenticDev,AI,LLM,Praut,CTO,softwarová architektura"}],["$","meta","8",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","9",{"name":"creator","content":"Martin Švanda"}],["$","meta","10",{"name":"publisher","content":"Martin Švanda"}],["$","meta","11",{"name":"category","content":"technologie"}],["$","meta","12",{"name":"classification","content":"Profesní portfolio"}],["$","link","13",{"rel":"canonical","href":"https://svanda.tech/blog/agenticdev-overitelna-analyza/"}],["$","meta","14",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","15",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","16",{"name":"apple-mobile-web-app-title","content":"Martin Švanda — AI/LLM systémy a softwarová architektura"}],["$","meta","17",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","18",{"property":"og:title","content":"Jak jsem ověřil, co AgenticDev skutečně přečetl"}],["$","meta","19",{"property":"og:description","content":"Při živém testu vrátil AgenticDev šest otázek a žádnou citaci. Změnil jsem způsob, jak dostává vstup z repozitáře. Dalších 19 citací šlo ověřit proti konkrétní revizi."}],["$","meta","20",{"property":"og:url","content":"https://svanda.tech/blog/agenticdev-overitelna-analyza/"}],["$","meta","21",{"property":"og:site_name","content":"Martin Švanda — AI/LLM systémy a softwarová architektura"}],["$","meta","22",{"property":"og:locale","content":"cs_CZ"}],["$","meta","23",{"property":"og:image","content":"https://svanda.tech/blog/agenticdev-overitelna-analyza/og.png"}],["$","meta","24",{"property":"og:image:width","content":"1200"}],["$","meta","25",{"property":"og:image:height","content":"630"}],["$","meta","26",{"property":"og:type","content":"article"}],["$","meta","27",{"property":"article:published_time","content":"2026-12-14T00:00:00.000Z"}],["$","meta","28",{"property":"article:author","content":"Martin Švanda"}],["$","meta","29",{"property":"article:tag","content":"AgenticDev"}],["$","meta","30",{"property":"article:tag","content":"Codex"}],["$","meta","31",{"property":"article:tag","content":"Git"}],["$","meta","32",{"property":"article:tag","content":"AI agenti"}],["$","meta","33",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","34",{"name":"twitter:title","content":"Jak jsem ověřil, co AgenticDev skutečně přečetl"}],["$","meta","35",{"name":"twitter:description","content":"Při živém testu vrátil AgenticDev šest otázek a žádnou citaci. Změnil jsem způsob, jak dostává vstup z repozitáře. Dalších 19 citací šlo ověřit proti konkrétní revizi."}],["$","meta","36",{"name":"twitter:image","content":"https://svanda.tech/blog/agenticdev-overitelna-analyza/og.png"}],["$","link","37",{"rel":"shortcut icon","href":"/favicon-ms.svg"}],["$","link","38",{"rel":"icon","href":"/favicon-ms.svg"}],["$","$L2d","39",{}]]
+21:null
