@@ -105,14 +105,27 @@ References describe dated source inspections, historical deployments, or illustr
 ## Competencies by project
 
 - [Agentic systems](https://svanda.tech/en/projects/tatooine-living-architecture/) (project). Who can take a task and when should a human approve it? Tatooine records the decisions in a run ledger.
-- [Agent harness engineering](https://svanda.tech/en/projects/agenticdev/) (project). The server assembles task context and defines which files an agent may change.
+- [Agent harness and context engineering](https://svanda.tech/en/projects/agenticdev/) (project). The server assembles task context and defines which files an agent may change.
 - [Memory architecture](https://svanda.tech/en/projects/mike/) (project). The user controls what the assistant retains. SQLite FTS5 retrieves memories on the device.
 - [AI reliability](https://svanda.tech/en/projects/zaznamnik-pro/) (project). A record lock and status check guard against duplicate call processing. Notifications wait for the transaction to commit.
 - [AI infrastructure](https://svanda.tech/en/projects/posthub/) (project). Django handles requests while dedicated Celery workers pick up content generation jobs via Redis.
 - [Voice AI](https://svanda.tech/en/projects/mike/) (project). Whisper transcribes speech, Ollama produces a reply and macOS reads it aloud. The core pipeline runs on the Mac.
 - [Enterprise integration](https://svanda.tech/en/projects/zaznamnik-pro/) (project). I connect Twilio and ElevenLabs to a Django REST API so the team receives a structured request after each call.
-- [Agentic software engineering](https://svanda.tech/en/projects/agenticdev/) (project). A work order and run ledger connect code changes to the original request. Live validation of isolation and merge controls remains open.
+- [Agentic software engineering](https://svanda.tech/en/projects/agenticdev/) (project). AgenticDev links each code change to its work order. The run ledger shows which steps the agent took.
 - [Voice model research](https://svanda.tech/en/projects/mike/) (experiment). I experiment with voiceprints as an additional signal. A voiceprint alone cannot authorize a sensitive action.
+
+## Architecture research
+- Agentic swarm architectures (published). In a swarm, a specialist taking control needs a goal and a stopping rule. Calling the specialist as a tool leaves that decision with the original agent. https://svanda.tech/blog/architektura-terminalovych-llm-agentu/
+- Model routing (published). A smaller model can handle simple classification. For more complex synthesis, evaluate the routing decision alongside the answer. https://svanda.tech/blog/architektura-terminalovych-llm-agentu/
+- Token budget management (published). Context compaction should preserve goals, constraints and operation state. Tokens per successful task help compare costs. https://svanda.tech/blog/architektura-terminalovych-llm-agentu/
+- Reinforcement learning with verifiable rewards (RLVR) (question). How should a verifier reward solutions that generalize to unseen cases?
+- Adaptive test-time compute (question). Under a fixed compute budget, when should parallel sampling give way to verifier-guided search?
+
+## Source studies
+- EmperorDev — A development team needs to decide which actions an agent can take independently and which require approval. A Python harness binds each session to a task and role. Approval for a specific action is tied to a digest of its input. SQLite stores the state. 23 Dec 2026 · Source review of the harness and role definitions. Revision 5f58172 contains 18 development profiles and 10 runtime profiles. Profile counts do not measure concurrent agents.
+- AgenticVideoFactory — Video revisions need to keep the script, narration and visuals in sync. The TypeScript studio binds a review to a specific script revision. During edit preparation, Python checks sentence timing against the clip for each scene. 23 Dec 2026 · Source review of script approval and scene timing in revision beefe27. Picture and audio quality require review of an actual export.
+- AgenticCRM — The team needs to distinguish work in progress from outcomes verified by a responsible reviewer. TypeScript rules allow a task to start only against its approved plan revision. Verification requires a guarantor or administrator role, a summary and an evidence reference. 23 Dec 2026 · Source review of task transitions in a local snapshot without version history. Prototype. Server-side identity and permission enforcement were outside this review.
+- AgenticCallCenter — Sales teams need to trace an outbound call to the right contact and see how it ended. A Python orchestrator creates a call record in the CRM and connects Twilio telephony to ElevenLabs voice services. Once the call ends, keyword rules classify the available transcript and attach the outcome to the call. 23 Dec 2026 · Source review of call initiation, completion and transcript classification rules. The review covered selected source files. Live call connectivity and classification accuracy were outside its scope.
 
 ## Public catalogue and historical evidence
 
