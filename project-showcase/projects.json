@@ -78,7 +78,7 @@
     "title": "PostHub",
     "category": "Produkt",
     "categoryKey": "Produkt",
-    "description": "PostHub je SaaS pro plánování a tvorbu firemního obsahu s kontextem značky, personami, redakčním workflow a správou předplatného.",
+    "description": "PostHub byl SaaS pro plánování a tvorbu firemního obsahu s kontextem značky, personami, redakčním workflow a správou předplatného.",
     "benefits": "Tým může navázat návrhy na firemní DNA a cílové publikum, upravit obsah a před publikací jej lidsky schválit. Zakladatel popisuje historický provoz v řádu měsíců a stovek klientů; rozsah není nezávisle ověřenou provozní metrikou.",
     "buildStory": "Zdrojový audit dokládá víceuživatelskou architekturu s Angular frontendem, Django API, PostgreSQL/pgvector a Redis/Celery workery. Datový model odděloval organizace, firmy, kontext značky a generovací úlohy; billing používal podepsané Stripe webhooky a evidenci zpracovaných událostí. Historický provoz popisuje zakladatel; aktuální dostupnost tím není doložena.",
     "technologies": [
@@ -115,7 +115,7 @@
       "checkedAt": null,
       "label": "Současný provoz nebyl součástí této revize ověřen."
     },
-    "hosting": "Odkaz na web projektu",
+    "hosting": "Služba není dostupná · potvrzeno vlastníkem 2026-12-23",
     "role": "Architektura a full-stack vývoj",
     "reviewedAt": "2026-10-05",
     "qualification": {
@@ -135,7 +135,7 @@
     "source": "Repozitář není veřejně propojený",
     "profileUrl": "https://svanda.tech/projekty/posthub",
     "onePagerUrl": "https://svanda.tech/project-showcase/posthub/",
-    "webUrl": "https://posthub.work/",
+    "webUrl": null,
     "githubUrl": null,
     "repositoryAudit": {
       "verifiedAt": "2026-10-05",
@@ -156,7 +156,7 @@
     "title": "Záznamník.pro",
     "category": "Produkt",
     "categoryKey": "Produkt",
-    "description": "Záznamník.pro přebírá firemní telefonní hovory a převádí jejich obsah na strukturovaný požadavek pro následnou práci týmu.",
+    "description": "Záznamník.pro přebíral firemní telefonní hovory a převáděl jejich obsah na strukturovaný požadavek pro následnou práci týmu.",
     "benefits": "Pracovník může přehledněji určit, kdo volal, co potřebuje a zda je nutné rychle reagovat. Soukromé telefonní čísla, přepisy a klientské záznamy se ve veřejné studii nezveřejňují.",
     "buildStory": "Navrhl jsem službu s Django REST API, PostgreSQL, Celery/Redis a Angular rozhraním; telefonní vrstva propojuje Twilio a konverzačního agenta ElevenLabs. Auditovaný zdrojový checkout se lišil od nasazené revize, proto zdrojové testy ani implementaci nepovažuji za důkaz přesné parity s produkcí. SLA a úplná funkčnost všech notifikačních kanálů nejsou doložené.",
     "technologies": [
@@ -182,18 +182,18 @@
         ]
       }
     ],
-    "status": "Produkt",
+    "status": "Historický produkt / architektura a implementace",
     "phase": "Historický produkční stav",
     "projectType": {
-      "code": "product",
-      "label": "Produkt"
+      "code": "historical-product",
+      "label": "Historický produkt"
     },
     "runtimeVerification": {
       "state": "not-recorded",
       "checkedAt": null,
       "label": "Současný provoz nebyl součástí této revize ověřen."
     },
-    "hosting": "Odkaz na web projektu",
+    "hosting": "Služba není dostupná · potvrzeno vlastníkem 2026-12-23",
     "role": "Architektura a full-stack integrace",
     "reviewedAt": "2026-08-04",
     "qualification": {
@@ -213,7 +213,7 @@
     "source": "Repozitář není veřejně propojený",
     "profileUrl": "https://svanda.tech/projekty/zaznamnik-pro",
     "onePagerUrl": "https://svanda.tech/project-showcase/zaznamnik-pro/",
-    "webUrl": "https://zaznamnik.pro/",
+    "webUrl": null,
     "githubUrl": null,
     "repositoryAudit": {
       "verifiedAt": "2026-08-04",

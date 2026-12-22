@@ -19,8 +19,8 @@ Languages: Czech, English, German.
 ## Selected systems — maturity at the cited review
 
 - [M.I.K.E.](https://svanda.tech/en/projects/mike/) — alpha (2026-08-04)
-- [PostHub](https://svanda.tech/en/projects/posthub/) — production (2026-10-05)
-- [Záznamník.pro](https://svanda.tech/en/projects/zaznamnik-pro/) — production (2026-08-04)
+- [PostHub](https://svanda.tech/en/projects/posthub/) — production (2026-10-05) · Service unavailable per owner, 2026-12-23
+- [Záznamník.pro](https://svanda.tech/en/projects/zaznamnik-pro/) — production (2026-08-04) · Service unavailable per owner, 2026-12-23
 - [Tatooine Living Architecture](https://svanda.tech/en/projects/tatooine-living-architecture/) — prototype (2026-08-04)
 - [AgenticDev](https://svanda.tech/en/projects/agenticdev/) — alpha (2026-10-05)
 
