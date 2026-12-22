@@ -1,7 +1,8 @@
 :HL["/_next/static/css/a24e87698e6f5183.css","style"]
 :HL["/_next/static/css/91a3546bdfe02912.css","style"]
-:HL["/_next/static/css/b402771a7f6a4f68.css","style"]
-:HL["/portfolio/evidence/accounting-workflow-2026-11-18.jpg","image"]
+:HL["/_next/static/css/63d71057a0979fbd.css","style"]
+:HL["/images/martin/martin-09.webp","image",{"imageSrcSet":"/images/martin/martin-09-thumb.webp"}]
+:HL["/portfolio/evidence/accounting-workflow-2026-11-18.jpg","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(cs)","h":48,"c":"$Q2"}]]
-0:{"b":"Mwj7QvGaJfaxYoG-7DOy0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"oWNY_8XvUVXRUQ2PjI_Q6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,12 +1,32 @@
-# Martin Švanda | AI systems engineering and software architecture
+# Martin Švanda | AI Systems Architect & Technical Lead
 
-> Martin Švanda is an AI systems engineer, software architect, and co-founder and CTO of Praut s.r.o. His work connects language models, tools, data and people inside software that teams can operate and verify. The portfolio covers agentic development, LLM integrations, voice AI, full-stack products, and practical AI education.
+> Agentic architectures, autonomous software engineering, enterprise integrations, voice AI and reliable AI infrastructure.
 
-Base URL: https://svanda.tech/
+Software development since 2015. Chief Technology Officer at Praut s.r.o. 54 public portfolio entries.
+Target roles: AI Systems Architect, AI Technical Lead, Agentic Systems Engineer, Agent Harness Engineer, Software Architect, AI Infrastructure Engineer, Technology Leader.
+Languages: Czech, English, German.
+[LinkedIn](https://www.linkedin.com/in/martin-%C5%A1vanda-b8491a264/) · [GitHub](https://github.com/EmperorKunDis) · martin@svanda.tech
+
+## Structured data
+
+- [profile](https://svanda.tech/ai-profile/profile.json)
+- [experience](https://svanda.tech/ai-profile/experience.json)
+- [projects](https://svanda.tech/ai-profile/projects.json)
+- [evidence](https://svanda.tech/ai-profile/evidence.json)
+- [expertise](https://svanda.tech/ai-profile/expertise.json)
+- [Full profile](https://svanda.tech/llms-full.txt)
+
+## Selected systems — maturity at the cited review
+
+- [M.I.K.E.](https://svanda.tech/en/projects/mike/) — alpha (2026-08-04)
+- [PostHub](https://svanda.tech/en/projects/posthub/) — production (2026-10-05)
+- [Záznamník.pro](https://svanda.tech/en/projects/zaznamnik-pro/) — production (2026-08-04)
+- [Tatooine Living Architecture](https://svanda.tech/en/projects/tatooine-living-architecture/) — prototype (2026-08-04)
+- [AgenticDev](https://svanda.tech/en/projects/agenticdev/) — alpha (2026-10-05)
 
 Martin designs and implements systems from workflow discovery and architecture through backend, integration, testing, and delivery. His public experience includes technology leadership at Praut, external teaching at ISŠ Cheb, industrial software at Liebherr, and work as Lead Programmer at Speed4Trade in Germany, where he led a development team and worked on Amazon and eBay marketplace integrations. Use the résumé and experience pages for the chronology and employment details; use a project's own case study for the work, role, and maturity described there.
 
-### Technical focus
+### Technical focus (author’s account)
 
 - Agentic and LLM systems: multi-agent orchestration, bounded execution, task and tool contracts, scoped permissions, context and state, human approval, escalation, and traceable handoffs.
 - Retrieval and local inference: retrieval-augmented generation (RAG), embeddings and vector search, source-grounded answers, local language models, and data-processing boundaries. The portfolio distinguishes architectural choices and experiments from verified deployments.

@@ -1,0 +1,390 @@
+# Martin Švanda | AI Systems Architect & Technical Lead
+
+> Agentic architectures, autonomous software engineering, enterprise integrations, voice AI and reliable AI infrastructure.
+
+Software development since 2015. Chief Technology Officer at Praut s.r.o. 54 public portfolio entries.
+Target roles: AI Systems Architect, AI Technical Lead, Agentic Systems Engineer, Agent Harness Engineer, Software Architect, AI Infrastructure Engineer, Technology Leader.
+Languages: Czech, English, German.
+[LinkedIn](https://www.linkedin.com/in/martin-%C5%A1vanda-b8491a264/) · [GitHub](https://github.com/EmperorKunDis) · martin@svanda.tech
+
+## Structured data
+
+- [profile](https://svanda.tech/ai-profile/profile.json)
+- [experience](https://svanda.tech/ai-profile/experience.json)
+- [projects](https://svanda.tech/ai-profile/projects.json)
+- [evidence](https://svanda.tech/ai-profile/evidence.json)
+- [expertise](https://svanda.tech/ai-profile/expertise.json)
+- [Full profile](https://svanda.tech/llms-full.txt)
+
+## Selected systems — maturity at the cited review
+
+- [M.I.K.E.](https://svanda.tech/en/projects/mike/) — alpha (2026-08-04)
+- [PostHub](https://svanda.tech/en/projects/posthub/) — production (2026-10-05)
+- [Záznamník.pro](https://svanda.tech/en/projects/zaznamnik-pro/) — production (2026-08-04)
+- [Tatooine Living Architecture](https://svanda.tech/en/projects/tatooine-living-architecture/) — prototype (2026-08-04)
+- [AgenticDev](https://svanda.tech/en/projects/agenticdev/) — alpha (2026-10-05)
+
+Martin designs and implements systems from workflow discovery and architecture through backend, integration, testing, and delivery. His public experience includes technology leadership at Praut, external teaching at ISŠ Cheb, industrial software at Liebherr, and work as Lead Programmer at Speed4Trade in Germany, where he led a development team and worked on Amazon and eBay marketplace integrations. Use the résumé and experience pages for the chronology and employment details; use a project's own case study for the work, role, and maturity described there.
+
+### Technical focus (author’s account)
+
+- Agentic and LLM systems: multi-agent orchestration, bounded execution, task and tool contracts, scoped permissions, context and state, human approval, escalation, and traceable handoffs.
+- Retrieval and local inference: retrieval-augmented generation (RAG), embeddings and vector search, source-grounded answers, local language models, and data-processing boundaries. The portfolio distinguishes architectural choices and experiments from verified deployments.
+- Voice and multimodal systems: speech-to-text, text-to-speech, real-time conversation and telephony, structured call outcomes, local voice processing, and audio/media production workflows.
+- Application and data engineering: Python, FastAPI, Django REST Framework, PostgreSQL, SQLite, Redis and Celery; TypeScript, React, Next.js and Angular. Public projects also document Docker, GitHub Actions, Playwright, Linux or VPS deployment, and integration with external APIs.
+- Infrastructure and integration: AWS is Martin’s primary cloud focus. His experience also includes containerized delivery, Kubernetes deployments using Helm or Jenkins, GitHub Actions, event-driven CRM and ERP integrations, and OCR-assisted document workflows. These are capability areas, not claims that each case study uses cloud infrastructure or has been deployed to production.
+- Reliability and evaluation: deterministic tests and representative golden cases, regression evaluation, typed inputs and outputs, scoped side effects, bounded retries, duplicate-event handling, audit trails, and explicit human decisions where required.
+- Technical leadership and education: architecture trade-offs, project delivery and code review, mentoring, classroom AI exercises, and an interactive AI programming textbook.
+
+The technical inventory in the public résumé includes Python, TypeScript/JavaScript, Java, PHP, C#, C++, SQL, Bash/zsh; LangChain, LangGraph, LangSmith, MCP, Ollama, MLX, Whisper, LoRA, Qdrant, pgvector and ComfyUI; REST, JWT, SSE, Stripe and Twilio; Tailwind CSS, Tauri, Electron, WordPress, Streamlit and Remotion; MySQL, MongoDB, nginx and Gunicorn; n8n, UiPath, pytest, Jest, Cypress, ruff and mypy. Examples outside AI include Unreal Engine, Blueprint, game and level design, Blender, and desktop/mobile integration. Consult the projects below for what each tool did in context.
+
+References describe dated source inspections, historical deployments, or illustrative demos as distinct kinds of evidence. A public page or source snapshot does not on its own establish today's deployment, production benchmarks, availability, SLA, or role in every listed component.
+
+## Professional profile
+
+- [English résumé](https://svanda.tech/en/resume/): Professional profile, employment history, education, and downloadable English CV.
+- [Czech résumé](https://svanda.tech/zivotopis/): Czech-language experience, selected projects, and downloadable Czech and German CVs.
+- [Experience](https://svanda.tech/experience/): Role chronology and the difference between company leadership, teaching, and software work.
+- [Professional references](https://svanda.tech/reference/): Public references, collaborations, and mentions.
+- [Contact](https://svanda.tech/contact/): Public professional contact and ways to discuss a role or project.
+- [Collaboration](https://svanda.tech/spoluprace/): How Martin evaluates requirements, chooses between conventional software and AI, and defines a verifiable pilot.
+
+## AI and engineering expertise
+
+- [AI engineering](https://svanda.tech/ai/): Overview of specialties and documented work.
+- [AI agents](https://svanda.tech/ai-agenti/): Agent design, tools, state, permissions, and human oversight.
+- [RAG for enterprise documents](https://svanda.tech/rag/): Retrieval, source evidence, access boundaries, and quality evaluation.
+- [Local language models](https://svanda.tech/lokalni-llm/): Local deployment, hardware and model trade-offs, and data sovereignty.
+- [Voice AI](https://svanda.tech/hlasova-ai/): Phone assistants, voice interaction, integration, and operational constraints.
+- [AI integration](https://svanda.tech/ai-integrace/): Connecting models to existing business and backend systems.
+- [Agentic software development](https://svanda.tech/agenticdev/): Scoped coding workflows, review, and engineering guardrails.
+- [AI-assisted business content](https://svanda.tech/ai-obsah/): Brand context, editorial boundaries, and human approval.
+- [Engineering practices](https://svanda.tech/engineering/): Dated evidence for contracts, storage, workers, tests, LLM evaluation, CI/CD, and observability.
+- [Evidence and verification](https://svanda.tech/verification/): How to read source-supported claims, historical deployments, and demonstrations.
+
+## Selected case studies
+
+- [AgenticDev](https://svanda.tech/projekty/agenticdev/): Alpha coding-agent workbench with a FastAPI control plane, signed and scoped work orders, Docker workspaces, PostgreSQL ledger, and a Forgejo review path. Live isolation and acceptance remain to be verified.
+- [Tatooine Living Architecture](https://svanda.tech/projekty/tatooine-living-architecture/): Internal agent platform work in Python and Django; task state, execution boundaries, audit, and evaluation structures. Source inspection is not production acceptance.
+- [Záznamník.pro](https://svanda.tech/projekty/zaznamnik-pro/): Phone assistant architecture connecting Twilio and ElevenLabs with Django REST Framework, PostgreSQL, Celery/Redis and Angular. Converts conversations into structured requests; current build parity is unverified.
+- [M.I.K.E.](https://svanda.tech/projekty/mike/): Local macOS voice-assistant alpha combining speech recognition, Ollama inference, and speech synthesis. See the case study for the verified revision and runtime limits.
+- [PostHub](https://svanda.tech/projekty/posthub/): Brand-aware content product with organization and brand context, human review, and separate background worker paths. Historical CI and deployment evidence are explicitly dated.
+- [SCH-EKONOM digital cockpit](https://svanda.tech/projekty/sch-ekonom-klientsky-portal/): Next.js, React and TypeScript frontend prototype for accounting workflows, documents, and views by role. Uses demo data; no production backend or ERP integration is established by this prototype.
+- [MedVision](https://svanda.tech/projekty/ai-drg-auditor-medvision/): Healthcare interface atlas covering multiple roles and workflows. A frontend prototype, not proof of clinical deployment, OCR, DRG auditing, or certification.
+- [Dotace](https://svanda.tech/projekty/dotace/): Python source adapters, normalization, deduplication, and validation feed a searchable public grants dataset and scheduled static publishing.
+- [JobRadar](https://svanda.tech/projekty/jobradar/): Python, FastAPI, Pydantic and SQLite workflow for job intake, decision history, and a limited read-only view. Current operation is not inferred from the source audit.
+- [PrautCleaner](https://svanda.tech/projekty/praut-cleaner/): Tauri, Rust and React desktop tool with explicit operation confirmation, quarantine and audit logging.
+- [EPT Connectors](https://svanda.tech/en/projects/ept-connectors-recepce/): Swift/iPadOS visitor-registration workflow with on-device Apple Vision OCR, Keychain and human confirmation. The public case study describes a private project and does not establish current deployment.
+- [Fantastic Future](https://svanda.tech/projekty/fantastic-future/): Python and React/TypeScript podcast workflow for script preparation and repeatable audio rendering with OmniVoice and FFmpeg.
+- [All projects](https://svanda.tech/projekty/): The complete public catalogue, including client systems, learning tools, desktop utilities, media work and game projects.
+
+## Education and writing
+
+- [Učebnice AI](https://svanda.tech/projekty/ucebnice-ai/): Case study for the AI programming textbook, with interactive lessons, assignments, revision and an AI tutor.
+- [AI programming textbook](https://ucebnice.praut.cz/): Course homepage; the student dashboard requires sign-in.
+- [AI teaching and workshops](https://svanda.tech/ai-skoleni/): Practical AI education for learners and teams.
+- [LangChain curriculum](https://svanda.tech/projekty/langchain-kurikulum/): Source-backed introduction to LangChain messages, prompt templates and a console chatbot.
+- [Technical writing](https://svanda.tech/blog/): Articles on AI systems and software architecture.
+
+## Optional
+
+- [English home](https://svanda.tech/en/): English starting point for the portfolio.
+- [XML sitemap](https://svanda.tech/sitemap.xml): Site discovery and route inventory.
+- [Privacy](https://svanda.tech/soukromi/): Site privacy information.
+
+## Employment and projects in the résumé
+
+- Praut s.r.o. — CTO · full-time (01/2025 – present)
+- ISŠ Cheb — High school teacher · programming and AI (09/2024 – present)
+- Liebherr Group — Software Developer · full-time (07/2024 – 03/2026)
+- Speed4Trade GmbH — Lead Programmer (09/2023 – 07/2024)
+- One Man Armies — Executive Director and Co-owner · self-employed (01/2022 – 02/2025)
+- Freelance game development — Game Developer · freelance (01/2022 – 02/2025)
+- Freelance — Full-stack Developer & IT Consultant (01/2015 – 12/2018)
+
+## Competencies by project
+
+- [Agentic systems](https://svanda.tech/en/projects/tatooine-living-architecture/) (project). Who can take a task and when should a human approve it? Tatooine records the decisions in a run ledger.
+- [Agent harness engineering](https://svanda.tech/en/projects/agenticdev/) (project). The server assembles task context and defines which files an agent may change.
+- [Memory architecture](https://svanda.tech/en/projects/mike/) (project). The user controls what the assistant retains. SQLite FTS5 retrieves memories on the device.
+- [AI reliability](https://svanda.tech/en/projects/zaznamnik-pro/) (project). A record lock and status check guard against duplicate call processing. Notifications wait for the transaction to commit.
+- [AI infrastructure](https://svanda.tech/en/projects/posthub/) (project). Django handles requests while dedicated Celery workers pick up content generation jobs via Redis.
+- [Voice AI](https://svanda.tech/en/projects/mike/) (project). Whisper transcribes speech, Ollama produces a reply and macOS reads it aloud. The core pipeline runs on the Mac.
+- [Enterprise integration](https://svanda.tech/en/projects/zaznamnik-pro/) (project). I connect Twilio and ElevenLabs to a Django REST API so the team receives a structured request after each call.
+- [Agentic software engineering](https://svanda.tech/en/projects/agenticdev/) (project). A work order and run ledger connect code changes to the original request. Live validation of isolation and merge controls remains open.
+- [Voice model research](https://svanda.tech/en/projects/mike/) (experiment). I experiment with voiceprints as an additional signal. A voiceprint alone cannot authorize a sensitive action.
+
+## Public catalogue and historical evidence
+
+### [M.I.K.E.](https://svanda.tech/en/projects/mike/)
+
+flagship · alpha · [Czech study](https://svanda.tech/projekty/mike/)
+- 2026-08-04 · source-verified · historical-source-review · fa4e9a7bf1d8
+
+### [PostHub](https://svanda.tech/en/projects/posthub/)
+
+flagship · production · [Czech study](https://svanda.tech/projekty/posthub/)
+- 2026-10-05 · source-verified · historical-source-review · c871592844f1
+- 2026-10-14 · source-verified · additional-source-inspection
+
+### [Záznamník.pro](https://svanda.tech/en/projects/zaznamnik-pro/)
+
+flagship · production · [Czech study](https://svanda.tech/projekty/zaznamnik-pro/)
+- 2026-08-04 · source-verified · historical-source-review · d8f684ecaf6e
+- 2026-10-14 · source-verified · additional-source-inspection
+
+### [MedVision — produktový atlas zdravotnictví](https://svanda.tech/en/projects/ai-drg-auditor-medvision/)
+
+enterprise · prototype · [Czech study](https://svanda.tech/projekty/ai-drg-auditor-medvision/)
+- 2026-08-04 · source-verified · historical-source-review · c0575c6d3ccb
+
+### [PrautCleaner](https://svanda.tech/en/projects/praut-cleaner/)
+
+products · unknown · [Czech study](https://svanda.tech/projekty/praut-cleaner/)
+- 2026-08-04 · source-verified · historical-source-review · 326e802f7ef5
+
+### [AI telemarketing](https://svanda.tech/en/projects/ai-telemarketing/)
+
+products · unknown · [Czech study](https://svanda.tech/projekty/ai-telemarketing/)
+- undated · unverified · no-dated-review
+
+### [Multi Tool Agent](https://svanda.tech/en/projects/multi-tool-agent/)
+
+components · unknown · [Czech study](https://svanda.tech/projekty/multi-tool-agent/)
+- undated · unverified · no-dated-review
+
+### [AgenticKunDis](https://svanda.tech/en/projects/agentic-kundis/)
+
+components · unknown · [Czech study](https://svanda.tech/projekty/agentic-kundis/)
+- undated · case-study-only · editorial-account
+
+### [EmperorCodex](https://svanda.tech/en/projects/emperor-codex/)
+
+tools · unknown · [Czech study](https://svanda.tech/projekty/emperor-codex/)
+- undated · unverified · no-dated-review
+
+### [Agent VOCAS](https://svanda.tech/en/projects/agent-vocas/)
+
+research · unknown · [Czech study](https://svanda.tech/projekty/agent-vocas/)
+- undated · unverified · no-dated-review
+
+### [Agent Harnesses](https://svanda.tech/en/projects/agent-harnesses/)
+
+components · unknown · [Czech study](https://svanda.tech/projekty/agent-harnesses/)
+- 2026-10-15 · source-verified · committed-source-only · 1f74fc5885d400603482b61342bb98939c69d99b
+
+### [Zephyr / BPS dashboard](https://svanda.tech/en/projects/zephyr/)
+
+enterprise · prototype · [Czech study](https://svanda.tech/projekty/zephyr/)
+- 2026-10-05 · internally-audited · internal-review
+
+### [LightRAG](https://svanda.tech/en/projects/lightrag/)
+
+components · unknown · [Czech study](https://svanda.tech/projekty/lightrag/)
+- undated · unverified · no-dated-review
+
+### [SSH Embedding to Local RAG](https://svanda.tech/en/projects/ssh-embedding-local-rag/)
+
+components · unknown · [Czech study](https://svanda.tech/projekty/ssh-embedding-local-rag/)
+- undated · unverified · no-dated-review
+
+### [Face Animation](https://svanda.tech/en/projects/face-animation/)
+
+research · unknown · [Czech study](https://svanda.tech/projekty/face-animation/)
+- undated · unverified · no-dated-review
+
+### [AI Spin That Shit](https://svanda.tech/en/projects/ai-spin-that-shit/)
+
+research · prototype · [Czech study](https://svanda.tech/projekty/ai-spin-that-shit/)
+- 2026-08-04 · source-verified · historical-source-review · 118f0da9ec47
+
+### [Screen Q&A System](https://svanda.tech/en/projects/screen-qa-system/)
+
+research · unknown · [Czech study](https://svanda.tech/projekty/screen-qa-system/)
+- undated · unverified · no-dated-review
+
+### [ComfyUI Pipelines](https://svanda.tech/en/projects/comfyui-pipelines/)
+
+components · unknown · [Czech study](https://svanda.tech/projekty/comfyui-pipelines/)
+- undated · unverified · no-dated-review
+
+### [Učebnice AI](https://svanda.tech/en/projects/ucebnice-ai/)
+
+education · unknown · [Czech study](https://svanda.tech/projekty/ucebnice-ai/)
+- 2026-10-05 · source-verified · historical-source-review · 146b1e30b90b
+
+### [LangChain kurikulum](https://svanda.tech/en/projects/langchain-kurikulum/)
+
+education · prototype · [Czech study](https://svanda.tech/projekty/langchain-kurikulum/)
+- 2026-10-15 · source-verified · historical-source-review · 3910644cfd504013fd140e87b7879b459adce9e2
+
+### [Praut AI kurz](https://svanda.tech/en/projects/praut-ai-kurz/)
+
+education · unknown · [Czech study](https://svanda.tech/projekty/praut-ai-kurz/)
+- undated · unverified · no-dated-review
+
+### [AI pro ZŠ a SŠ](https://svanda.tech/en/projects/ai-pro-zs-a-ss/)
+
+education · unknown · [Czech study](https://svanda.tech/projekty/ai-pro-zs-a-ss/)
+- undated · unverified · no-dated-review
+
+### [PULS Akademie](https://svanda.tech/en/projects/puls-akademie/)
+
+education · unknown · [Czech study](https://svanda.tech/projekty/puls-akademie/)
+- 2026-10-05 · source-verified · historical-source-review · cca00826f59f
+
+### [MontexBau](https://svanda.tech/en/projects/montexbau/)
+
+enterprise · prototype · [Czech study](https://svanda.tech/projekty/montexbau/)
+- 2026-08-04 · source-verified · historical-source-review · bf94ca9b23ab
+
+### [UcetnictviBuilderTeam](https://svanda.tech/en/projects/ucetnictvi-builder-team/)
+
+enterprise · unknown · [Czech study](https://svanda.tech/projekty/ucetnictvi-builder-team/)
+- undated · unverified · no-dated-review
+
+### [PJ Group ekosystém](https://svanda.tech/en/projects/pj-group-ekosystem/)
+
+enterprise · unknown · [Czech study](https://svanda.tech/projekty/pj-group-ekosystem/)
+- 2026-08-04 · source-verified · historical-source-review · 56e10e5a3683
+
+### [DiplomatenPass Online — webový koncept](https://svanda.tech/en/projects/diplomatenpass-online/)
+
+enterprise · concept · [Czech study](https://svanda.tech/projekty/diplomatenpass-online/)
+- 2026-08-04 · source-verified · historical-source-review · 0ed0b0c6140b
+
+### [SCH-EKONOM digitální cockpit](https://svanda.tech/en/projects/sch-ekonom-klientsky-portal/)
+
+enterprise · prototype · [Czech study](https://svanda.tech/projekty/sch-ekonom-klientsky-portal/)
+- 2026-08-04 · source-verified · historical-source-review · f8d3ea0f98af
+
+### [Vojta Žižka](https://svanda.tech/en/projects/vojta-zizka/)
+
+enterprise · prototype · [Czech study](https://svanda.tech/projekty/vojta-zizka/)
+- 2026-08-04 · source-verified · historical-source-review · ef7b1ec
+
+### [Jaroš Reko](https://svanda.tech/en/projects/jaros-reko/)
+
+enterprise · unknown · [Czech study](https://svanda.tech/projekty/jaros-reko/)
+- 2026-08-04 · source-verified · historical-source-review · 514b7ef
+
+### [Jaroš Design](https://svanda.tech/en/projects/jaros-design/)
+
+enterprise · unknown · [Czech study](https://svanda.tech/projekty/jaros-design/)
+- 2026-08-04 · source-verified · historical-source-review · 0cad6d2
+
+### [Jaroš Správa](https://svanda.tech/en/projects/jaros-sprava/)
+
+enterprise · unknown · [Czech study](https://svanda.tech/projekty/jaros-sprava/)
+- 2026-08-04 · source-verified · historical-source-review · c6c9134
+
+### [Purify Clinic](https://svanda.tech/en/projects/purify-clinic/)
+
+enterprise · concept · [Czech study](https://svanda.tech/projekty/purify-clinic/)
+- 2026-08-04 · source-verified · historical-source-review · 19b4448a28a4
+
+### [Enhanced Web Scraper](https://svanda.tech/en/projects/enhanced-web-scraper/)
+
+components · prototype · [Czech study](https://svanda.tech/projekty/enhanced-web-scraper/)
+- 2026-08-04 · source-verified · historical-source-review · 081699a5c6e7
+
+### [Hotel Scraper](https://svanda.tech/en/projects/hotel-scraper/)
+
+components · unknown · [Czech study](https://svanda.tech/projekty/hotel-scraper/)
+- undated · unverified · no-dated-review
+
+### [HiveBeast Control Center](https://svanda.tech/en/projects/hivebeast-control-center/)
+
+tools · unknown · [Czech study](https://svanda.tech/projekty/hivebeast-control-center/)
+- undated · unverified · no-dated-review
+
+### [FamilyPlanner](https://svanda.tech/en/projects/family-planner/)
+
+products · prototype · [Czech study](https://svanda.tech/projekty/family-planner/)
+- 2026-08-04 · source-verified · historical-source-review · ac879f88a9b3
+
+### [EndlessDuško / RunAway](https://svanda.tech/en/projects/runaway/)
+
+creative · prototype · [Czech study](https://svanda.tech/projekty/runaway/)
+- 2026-10-05 · source-verified · historical-source-review · d8573a98b736
+
+### [JavaRPG](https://svanda.tech/en/projects/java-rpg/)
+
+creative · prototype · [Czech study](https://svanda.tech/projekty/java-rpg/)
+- 2026-08-04 · source-verified · historical-source-review · 3f1f951a73db
+
+### [D&D Game](https://svanda.tech/en/projects/dnd-game/)
+
+creative · concept · [Czech study](https://svanda.tech/projekty/dnd-game/)
+- 2026-08-04 · source-verified · historical-source-review · f0c26a76c201
+
+### [CounterStrike Web Game](https://svanda.tech/en/projects/counterstrike-web-game/)
+
+creative · unknown · [Czech study](https://svanda.tech/projekty/counterstrike-web-game/)
+- undated · unverified · no-dated-review
+
+### [SVCI / Štvanci](https://svanda.tech/en/projects/svci-stvanci/)
+
+creative · production · [Czech study](https://svanda.tech/projekty/svci-stvanci/)
+- 2026-08-04 · source-verified · historical-source-review · 29c4e0df76d4
+
+### [JavaScript Showcase](https://svanda.tech/en/projects/javascript-showcase/)
+
+creative · unknown · [Czech study](https://svanda.tech/projekty/javascript-showcase/)
+- 2026-08-04 · source-verified · historical-source-review · d51380cef79b
+
+### [GARGANTUA](https://svanda.tech/en/projects/gargantua/)
+
+creative · unknown · [Czech study](https://svanda.tech/projekty/gargantua/)
+- 2026-08-04 · source-verified · historical-source-review · 3665db8039f1
+
+### [Tatooine Living Architecture](https://svanda.tech/en/projects/tatooine-living-architecture/)
+
+flagship · prototype · [Czech study](https://svanda.tech/projekty/tatooine-living-architecture/)
+- 2026-08-04 · source-verified · historical-source-review · 1f74fc5885d4
+- 2026-10-14 · source-verified · additional-source-inspection
+
+### [Autonomní finanční centrum](https://svanda.tech/en/projects/autonomni-financni-centrum/)
+
+enterprise · prototype · [Czech study](https://svanda.tech/projekty/autonomni-financni-centrum/)
+- 2026-08-04 · source-verified · historical-source-review · a8124d7a457c
+
+### [Dotace](https://svanda.tech/en/projects/dotace/)
+
+enterprise · production · [Czech study](https://svanda.tech/projekty/dotace/)
+- 2026-08-04 · source-verified · historical-source-review · 477c71aa26cf
+
+### [Investor Radar](https://svanda.tech/en/projects/investori/)
+
+enterprise · production · [Czech study](https://svanda.tech/projekty/investori/)
+- 2026-08-04 · source-verified · historical-source-review · 7d073d30a2d9
+
+### [PostAutomaton](https://svanda.tech/en/projects/postautomaton/)
+
+components · alpha · [Czech study](https://svanda.tech/projekty/postautomaton/)
+- 2026-08-04 · source-verified · historical-source-review · cc1dcfed35fa
+
+### [JobRadar](https://svanda.tech/en/projects/jobradar/)
+
+products · unknown · [Czech study](https://svanda.tech/projekty/jobradar/)
+- 2026-10-15 · source-verified · committed-source-only · 256022c975866dc27cc6210e4e31f1c15d7ab0b1
+
+### [PRAUT//ARENA](https://svanda.tech/en/projects/praut-arena/)
+
+creative · production · [Czech study](https://svanda.tech/projekty/praut-arena/)
+- 2026-08-04 · source-verified · historical-source-review · 3665db8039f1
+
+### [AgenticDev](https://svanda.tech/en/projects/agenticdev/)
+
+flagship · alpha · [Czech study](https://svanda.tech/projekty/agenticdev/)
+- 2026-10-05 · source-verified · historical-source-review · 202d5c79be51
+
+### [Fantastic Future / generátor podcastů](https://svanda.tech/en/projects/fantastic-future/)
+
+enterprise · unknown · [Czech study](https://svanda.tech/projekty/fantastic-future/)
+- 2026-10-05 · source-verified · historical-source-review · b670d2e4d0f5
+
+### [EPT Connectors / automatizovaná recepce](https://svanda.tech/en/projects/ept-connectors-recepce/)
+
+enterprise · unknown · [Czech study](https://svanda.tech/projekty/ept-connectors-recepce/)
+- 2026-10-05 · source-verified · historical-source-review · a50434e7bfe3
