@@ -1,7 +1,7 @@
-:HL["/_next/static/css/a24e87698e6f5183.css","style"]
-:HL["/_next/static/css/6035bba950d812a3.css","style"]
+:HL["/_next/static/css/f147d3fd8410f2d3.css","style"]
+:HL["/_next/static/css/36fc559d967a063e.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"ai-spin-that-shit","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"projekty","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(cs)","h":131120,"c":"$Q2"}]]
-0:{"b":"G1_ukIvUiF6qSa4mGr__8","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"CYgKfLvYwAZ_fu5w3Q_Bg","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
