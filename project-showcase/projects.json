@@ -79,8 +79,8 @@
     "category": "Produkt",
     "categoryKey": "Produkt",
     "description": "PostHub byl SaaS pro plánování a tvorbu firemního obsahu s kontextem značky, personami, redakčním workflow a správou předplatného.",
-    "benefits": "Tým může navázat návrhy na firemní DNA a cílové publikum, upravit obsah a před publikací jej lidsky schválit. Zakladatel popisuje historický provoz v řádu měsíců a stovek klientů; rozsah není nezávisle ověřenou provozní metrikou.",
-    "buildStory": "Zdrojový audit dokládá víceuživatelskou architekturu s Angular frontendem, Django API, PostgreSQL/pgvector a Redis/Celery workery. Datový model odděloval organizace, firmy, kontext značky a generovací úlohy; billing používal podepsané Stripe webhooky a evidenci zpracovaných událostí. Historický provoz popisuje zakladatel; aktuální dostupnost tím není doložena.",
+    "benefits": "Tým mohl navázat návrhy na firemní DNA a cílové publikum, upravit obsah a před publikací jej lidsky schválit. Zakladatel popisuje historický provoz v řádu měsíců a stovek klientů; rozsah není nezávisle ověřenou provozní metrikou.",
+    "buildStory": "Zdrojový audit dokládá víceuživatelskou architekturu s Angular frontendem, Django API, PostgreSQL/pgvector a Redis/Celery workery. Datový model odděloval organizace, firmy, kontext značky a generovací úlohy; billing používal podepsané Stripe webhooky a evidenci zpracovaných událostí.",
     "technologies": [
       "Angular",
       "Django",
@@ -113,7 +113,7 @@
     "runtimeVerification": {
       "state": "not-recorded",
       "checkedAt": null,
-      "label": "Současný provoz nebyl součástí této revize ověřen."
+      "label": "Hlášení vlastníka není součástí historické revize zdroje."
     },
     "hosting": "Služba není dostupná · potvrzeno vlastníkem 2026-12-23",
     "role": "Architektura a full-stack vývoj",
@@ -126,7 +126,7 @@
       {
         "id": "posthub-historic-scale",
         "text": "Zakladatel uvádí historické měsíce provozu a stovky klientů.",
-        "limit": "Nezávislý anonymizovaný provozní záznam a současná dostupnost nejsou zveřejněné.",
+        "limit": "Nezávislý anonymizovaný provozní záznam není zveřejněný.",
         "sourceKind": "owner-testimony",
         "sourceCommit": null,
         "observedAt": "2026-10-05"
@@ -157,7 +157,7 @@
     "category": "Produkt",
     "categoryKey": "Produkt",
     "description": "Záznamník.pro přebíral firemní telefonní hovory a převáděl jejich obsah na strukturovaný požadavek pro následnou práci týmu.",
-    "benefits": "Pracovník může přehledněji určit, kdo volal, co potřebuje a zda je nutné rychle reagovat. Soukromé telefonní čísla, přepisy a klientské záznamy se ve veřejné studii nezveřejňují.",
+    "benefits": "Pracovník mohl určit, kdo volal, co potřebuje a zda je nutné rychle reagovat. Soukromá telefonní čísla, přepisy a klientské záznamy se ve veřejné studii nezveřejňují.",
     "buildStory": "Navrhl jsem službu s Django REST API, PostgreSQL, Celery/Redis a Angular rozhraním; telefonní vrstva propojuje Twilio a konverzačního agenta ElevenLabs. Auditovaný zdrojový checkout se lišil od nasazené revize, proto zdrojové testy ani implementaci nepovažuji za důkaz přesné parity s produkcí. SLA a úplná funkčnost všech notifikačních kanálů nejsou doložené.",
     "technologies": [
       "Django REST Framework",
@@ -191,7 +191,7 @@
     "runtimeVerification": {
       "state": "not-recorded",
       "checkedAt": null,
-      "label": "Současný provoz nebyl součástí této revize ověřen."
+      "label": "Hlášení vlastníka není součástí historické revize zdroje."
     },
     "hosting": "Služba není dostupná · potvrzeno vlastníkem 2026-12-23",
     "role": "Architektura a full-stack integrace",
@@ -218,7 +218,7 @@
     "repositoryAudit": {
       "verifiedAt": "2026-08-04",
       "commit": "d8f684ecaf6e",
-      "maturity": "Živý produkt s oddělenou produkční revizí",
+      "maturity": "Při auditu se nasazený produkt lišil od zdrojové revize",
       "facts": [
         "Česká AI telefonní sekretářka třídí zmeškané hovory, naléhavost a strukturované požadavky.",
         "Architektura propojuje Django/DRF, PostgreSQL, Celery/Redis, Angular, Twilio a ElevenLabs.",

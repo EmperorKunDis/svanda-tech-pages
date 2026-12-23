@@ -164,6 +164,62 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://svanda.tech/case-studies/emperor-dev/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/case-studies/emperor-dev/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/case-studies/emperor-dev/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://svanda.tech/case-studies/agentic-video-factory/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/case-studies/agentic-video-factory/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/case-studies/agentic-video-factory/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://svanda.tech/case-studies/agentic-crm/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/case-studies/agentic-crm/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/case-studies/agentic-crm/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://svanda.tech/case-studies/agentic-call-center/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/case-studies/agentic-call-center/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/case-studies/agentic-call-center/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/case-studies/emperor-dev/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/case-studies/emperor-dev/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/case-studies/emperor-dev/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/case-studies/agentic-video-factory/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/case-studies/agentic-video-factory/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/case-studies/agentic-video-factory/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/case-studies/agentic-crm/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/case-studies/agentic-crm/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/case-studies/agentic-crm/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/case-studies/agentic-call-center/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/case-studies/agentic-call-center/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/case-studies/agentic-call-center/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://svanda.tech/en/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/" />
