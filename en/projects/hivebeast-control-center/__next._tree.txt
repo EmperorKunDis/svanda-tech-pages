@@ -1,7 +1,7 @@
 :HL["/_next/static/css/a24e87698e6f5183.css","style"]
-:HL["/_next/static/css/9d240b8a13bbbefa.css","style"]
+:HL["/_next/static/css/4eae3bb03ac3ac5f.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"hivebeast-control-center","s":["agenticdev"]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"en","h":131184,"c":"$Q2"}]]
-0:{"b":"_MnPqj5ynrpRRc3egVi42","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"r4I9kpUpO4qrLPtPN77LW","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
