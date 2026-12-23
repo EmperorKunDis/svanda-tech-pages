@@ -1,7 +1,7 @@
 :HL["/_next/static/css/a24e87698e6f5183.css","style"]
-:HL["/_next/static/css/9d240b8a13bbbefa.css","style"]
+:HL["/_next/static/css/6035bba950d812a3.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"ucebnice-ai","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"projekty","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(cs)","h":131120,"c":"$Q2"}]]
-0:{"b":"TGmGn1lHSbLWLWk9ui5bl","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"G1_ukIvUiF6qSa4mGr__8","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
