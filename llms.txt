@@ -7,6 +7,10 @@ Target roles: AI Systems Architect, AI Technical Lead, Agentic Systems Engineer,
 Languages: Czech, English, German.
 [LinkedIn](https://www.linkedin.com/in/martin-%C5%A1vanda-b8491a264/) · [GitHub](https://github.com/EmperorKunDis) · martin@svanda.tech
 
+## Engineering at scale
+[Decisions, incident analysis and competency matrix](https://svanda.tech/en/engineering/evidence/)
+- PostHub — Why is HTTP 200 insufficient? · An invalid signature returns 400. A known ID receives 200. A new event enters a transaction. If the handler raises a caught exception, the code marks the record failed and still returns 200. Billing reconciliation therefore needs the record state too.
+
 ## Structured data
 
 - [profile](https://svanda.tech/ai-profile/profile.json)

@@ -29,6 +29,13 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://svanda.tech/engineering/evidence/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/evidence/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/evidence/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://svanda.tech/verification/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/verification/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/verification/" />
@@ -265,6 +272,13 @@
 <loc>https://svanda.tech/en/case-studies/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/case-studies/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/case-studies/" />
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/evidence/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/evidence/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/evidence/" />
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
