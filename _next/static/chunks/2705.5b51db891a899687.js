@@ -1,0 +1,1 @@
+(()=>{"use strict";self.onmessage=({data:e})=>self.postMessage(function(e,r){if(!Number.isInteger(r)||r<0||r>1e3)throw RangeError();switch(e){case"expiry":return r<10?"ACCEPT":"EXPIRED";case"timing":return r<=5?"OK":"+"+(r-5)+" s";case"retry":if(r>0&&r<=6)return 60*2**(r-1)+" s"}throw RangeError()}(e.model,e.input))})(),_N_E={};

@@ -1,7 +1,8 @@
 :HL["/_next/static/css/2471bc21f2f67d0a.css","style"]
-:HL["/_next/static/css/7d1cfe56e900f4df.css","style"]
+:HL["/_next/static/css/be6d61e42bf9e2fa.css","style"]
+:HL["/_next/static/css/c3565fca780153a7.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"jaros-reko","s":["agenticdev"]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"en","h":131184,"c":"$Q2"}]]
-0:{"b":"maYWg2PknEdcF8E3jyekF","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"8PbhoeBCQZ_Z0ztBubvny","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
