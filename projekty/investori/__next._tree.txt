@@ -1,8 +1,8 @@
 :HL["/_next/static/css/0ce35806fcc2d0a7.css","style"]
 :HL["/_next/static/css/2c0f861575c19d55.css","style"]
-:HL["/_next/static/css/e50c46736c735e3d.css","style"]
+:HL["/_next/static/css/ba2337ec305d7627.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"investori","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"projekty","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(cs)","h":131120,"c":"$Q2"}]]
-0:{"b":"rVSu8zOUTmgZY7rIZY-nY","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"Lkvd6kgtXZbwakLLbAsK6","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
