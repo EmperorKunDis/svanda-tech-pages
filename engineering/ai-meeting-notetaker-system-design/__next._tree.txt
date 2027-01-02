@@ -1,8 +1,8 @@
 :HL["/_next/static/css/0ce35806fcc2d0a7.css","style"]
 :HL["/_next/static/css/c565dd09cb6e2c9e.css","style"]
-:HL["/_next/static/css/4080c0d83f370136.css","style"]
+:HL["/_next/static/css/e50c46736c735e3d.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"ai-meeting-notetaker-system-design","s":["evidence"]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"engineering","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(cs)","h":131120,"c":"$Q2"}]]
-0:{"b":"traCEsLxqqQA97au2KWGp","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"jQHr6JlyqzV5lM3dWSkL4","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

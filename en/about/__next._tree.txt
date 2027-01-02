@@ -1,7 +1,7 @@
 :HL["/_next/static/css/0ce35806fcc2d0a7.css","style"]
-:HL["/_next/static/css/4080c0d83f370136.css","style"]
+:HL["/_next/static/css/e50c46736c735e3d.css","style"]
 :HL["/images/martin/martin-09.webp","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"about","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"en","h":112,"c":"$Q2"}]]
-0:{"b":"traCEsLxqqQA97au2KWGp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"jQHr6JlyqzV5lM3dWSkL4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
