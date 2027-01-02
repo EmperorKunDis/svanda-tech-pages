@@ -1,7 +1,7 @@
 :HL["/_next/static/css/0ce35806fcc2d0a7.css","style"]
-:HL["/_next/static/css/4080c0d83f370136.css","style"]
+:HL["/_next/static/css/e50c46736c735e3d.css","style"]
 :HL["/_next/static/css/2c0f861575c19d55.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"projects","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"en","h":112,"c":"$Q2"}]]
-0:{"b":"-MRVZyIxBWNIuEHOb6zoV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"02fTiP3zQpDt1Ik1G_kFH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
