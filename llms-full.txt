@@ -71,7 +71,7 @@ References describe dated source inspections, historical deployments, or illustr
 - [Záznamník.pro](https://svanda.tech/projekty/zaznamnik-pro/): Phone assistant architecture connecting Twilio and ElevenLabs with Django REST Framework, PostgreSQL, Celery/Redis and Angular. The workflow turns calls into structured requests.
 - [M.I.K.E.](https://svanda.tech/projekty/mike/): Local macOS voice-assistant alpha combining speech recognition, Ollama inference, and speech synthesis. See the case study for the verified revision and runtime limits.
 - [PostHub](https://svanda.tech/projekty/posthub/): Brand-aware content product with organization and brand context, human review, and separate background worker paths. Historical CI and deployment evidence are explicitly dated.
-- [SCH-EKONOM digital cockpit](https://svanda.tech/projekty/sch-ekonom-klientsky-portal/): Next.js, React and TypeScript frontend prototype for accounting workflows, documents, and views by role. Uses demo data; no production backend or ERP integration is established by this prototype.
+- [SCH-EKONOM digital cockpit](https://svanda.tech/projekty/sch-ekonom-klientsky-portal/): Martin designed, built and deployed the accounting application on the client’s server. It connects documents, deadlines and approvals across roles. The separate public demo uses fictional data.
 - [MedVision](https://svanda.tech/projekty/ai-drg-auditor-medvision/): Healthcare interface atlas covering multiple roles and workflows. A frontend prototype, not proof of clinical deployment, OCR, DRG auditing, or certification.
 - [Dotace](https://svanda.tech/projekty/dotace/): Python source adapters, normalization, deduplication, and validation feed a searchable public grants dataset and scheduled static publishing.
 - [JobRadar](https://svanda.tech/projekty/jobradar/): Python, FastAPI, Pydantic and SQLite workflow for job intake, decision history, and a limited read-only view. Current operation is not inferred from the source audit.
@@ -214,10 +214,10 @@ enterprise · unknown · [Czech study](https://svanda.tech/projekty/pj-group-eko
 enterprise · concept · [Czech study](https://svanda.tech/projekty/diplomatenpass-online/)
 - 2026-08-04 · source-verified · historical-source-review · 0ed0b0c6140b
 
-### [SCH-EKONOM digitální cockpit](https://svanda.tech/en/projects/sch-ekonom-klientsky-portal/)
+### [SCH-EKONOM](https://svanda.tech/en/projects/sch-ekonom-klientsky-portal/)
 
-enterprise · prototype · [Czech study](https://svanda.tech/projekty/sch-ekonom-klientsky-portal/)
-- 2026-08-04 · source-verified · historical-source-review · f8d3ea0f98af
+enterprise · production on the client’s server · public example listed separately · [Czech study](https://svanda.tech/projekty/sch-ekonom-klientsky-portal/)
+- 2026-08-04 · source-verified · public-demo · f8d3ea0f98af
 
 ### [Vojta Žižka](https://svanda.tech/en/projects/vojta-zizka/)
 

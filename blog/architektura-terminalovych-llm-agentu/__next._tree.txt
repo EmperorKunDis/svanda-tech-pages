@@ -1,8 +1,8 @@
 :HL["/_next/static/css/0ce35806fcc2d0a7.css","style"]
-:HL["/_next/static/css/c3565fca780153a7.css","style"]
+:HL["/_next/static/css/e50c46736c735e3d.css","style"]
 :HL["/_next/static/css/334a5e5c582845e7.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"architektura-terminalovych-llm-agentu","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"blog","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":"(cs)","h":131120,"c":"$Q2"}]]
-0:{"b":"4ZQcEweKXErIZJqIA2-Sl","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"3t1jbsfeekNBR0YhbOvVP","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

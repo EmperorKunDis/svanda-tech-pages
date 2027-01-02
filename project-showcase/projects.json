@@ -982,6 +982,79 @@
     "internalReview": null
   },
   {
+    "sourceId": "31",
+    "slug": "sch-ekonom-klientsky-portal",
+    "title": "SCH-EKONOM",
+    "category": "Produkt",
+    "categoryKey": "Produkt",
+    "description": "SCH-EKONOM propojuje doklady, termíny a schvalování v česko-německé účetní kanceláři. Aplikace běží na serveru klienta.",
+    "benefits": "Majitel vidí, kde hrozí prodlení, účetní má u případu potřebné doklady a klient ví, co dodat.",
+    "technologies": [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "GitHub Pages"
+    ],
+    "techBreakdown": [
+      {
+        "part": "Frontend",
+        "items": [
+          "Next.js 16",
+          "React 19",
+          "TypeScript",
+          "Tailwind CSS"
+        ]
+      },
+      {
+        "part": "Nástroje & DevOps",
+        "items": [
+          "GitHub Pages"
+        ]
+      }
+    ],
+    "status": "Klientská aplikace pro účetní kancelář",
+    "phase": "V provozu u klienta",
+    "projectType": {
+      "code": "product",
+      "label": "Klientská aplikace pro účetní kancelář"
+    },
+    "runtimeVerification": {
+      "state": "not-recorded",
+      "checkedAt": null,
+      "label": "Veřejná ukázka pracuje s fiktivními doklady a nemá přístup ke klientským datům."
+    },
+    "hosting": "Aplikace běží na serveru klienta. Veřejně je dostupná samostatná ukázka.",
+    "role": "Samostatný návrh, vývoj celé aplikace a nasazení na serveru klienta",
+    "reviewedAt": "2026-08-04",
+    "qualification": {
+      "ready": true,
+      "missing": []
+    },
+    "claims": [],
+    "source": "Veřejný repozitář",
+    "profileUrl": "https://svanda.tech/projekty/sch-ekonom-klientsky-portal/",
+    "onePagerUrl": "https://svanda.tech/project-showcase/sch-ekonom-klientsky-portal/",
+    "webUrl": "https://sch.praut.cz/",
+    "githubUrl": "https://github.com/EmperorKunDis/schekonom-web",
+    "repositoryAudit": {
+      "verifiedAt": "2026-08-04",
+      "commit": "f8d3ea0f98af",
+      "maturity": "Veřejná ukázka rozhraní SCH-EKONOM",
+      "facts": [
+        "Web kanceláře představuje účetnictví, mzdy, daňové a přeshraniční poradenství.",
+        "V ukázce portálu lze přejít od klienta k úkolům, dokumentům, rizikům a schvalování.",
+        "GitHub Actions sestaví statickou verzi veřejné ukázky."
+      ],
+      "limitations": [
+        "Veřejná ukázka pracuje s lokálními daty a je oddělená od účetnictví klienta.",
+        "Přihlášení do ukázky neotevírá účty klientů.",
+        "U této revize veřejné ukázky pokrývá CI sestavení a publikování. Automatizované testy v ní chybějí."
+      ]
+    },
+    "internalReview": null
+  },
+  {
     "sourceId": "32",
     "slug": "vojta-zizka",
     "title": "Vojta Žižka",
@@ -2102,7 +2175,7 @@
     "categoryKey": "Produkt",
     "description": "Datovaná revize zdroje odděluje sběr nabídek, pracovní stav, zaznamenané rozhodnutí a omezenou read-only prezentaci. Současná veřejná instalace nebyla ověřena.",
     "benefits": "Pracovní stav a zaznamenané oprávnění jsou oddělené od veřejné projekce.",
-    "buildStory": "Prohlédnutý commit obsahuje lokální Python/FastAPI systém se SQLite, transakčními rozhodnutími nad konkrétní verzí nabídky a omezenou veřejnou API projekcí. To není doklad aktuálního nasazení, úspěšného odeslání ani přesnosti posouzení.",
+    "buildStory": "Uchazeč se může vrátit k verzi nabídky, o které rozhodl. Když se inzerát změní, původní souhlas se na nové znění automaticky nepřenese.",
     "technologies": [
       "Python",
       "FastAPI",
@@ -2132,13 +2205,11 @@
       "label": "Současný provoz nebyl součástí této revize ověřen."
     },
     "hosting": "Veřejný popis neveřejného projektu",
-    "role": "Konkrétní osobní role není touto kontrolou zdroje doložena.",
+    "role": "Samostatný návrh a vývoj sběru nabídek, rozhodování a veřejného přehledu.",
     "reviewedAt": "2026-10-15",
     "qualification": {
-      "ready": false,
-      "missing": [
-        "role"
-      ]
+      "ready": true,
+      "missing": []
     },
     "claims": [],
     "source": "Neveřejný zdrojový kód",
