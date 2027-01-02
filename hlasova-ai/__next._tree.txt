@@ -1,6 +1,6 @@
 :HL["/_next/static/css/0ce35806fcc2d0a7.css","style"]
-:HL["/_next/static/css/e50c46736c735e3d.css","style"]
+:HL["/_next/static/css/57f3858f1f71b881.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"topic","t":"d","k":"hlasova-ai","s":["_not-found","_global-error","JobRadar","about","admin","ai","blog","case-studies","compare","contact","desktop","engineering","experience","hry","now","projekty","reference","soukromi","verification","videa","zivotopis","ai-profile","build-info.json","data","en","llms-full.txt","llms.txt","manifest.webmanifest","robots.txt","rss.xml","sitemap.xml"]},"h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(cs)","h":48,"c":"$Q2"}]]
-0:{"b":"gkmjDA0qTUwIpoWPCOrno","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"J6Y3xziNWwYmlgy-mmHRT","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

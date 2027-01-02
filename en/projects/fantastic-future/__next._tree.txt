@@ -1,8 +1,8 @@
 :HL["/_next/static/css/0ce35806fcc2d0a7.css","style"]
 :HL["/_next/static/css/2c0f861575c19d55.css","style"]
-:HL["/_next/static/css/e50c46736c735e3d.css","style"]
+:HL["/_next/static/css/57f3858f1f71b881.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"fantastic-future","s":["agenticdev"]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"en","h":131184,"c":"$Q2"}]]
-0:{"b":"gkmjDA0qTUwIpoWPCOrno","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"J6Y3xziNWwYmlgy-mmHRT","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
