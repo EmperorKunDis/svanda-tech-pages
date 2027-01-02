@@ -332,6 +332,916 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://svanda.tech/engineering/conversational-ai-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/conversational-ai-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/conversational-ai-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/conversational-ai-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/conversational-ai-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/conversational-ai-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/rag-pipeline-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/rag-pipeline-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/rag-pipeline-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/rag-pipeline-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/rag-pipeline-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/rag-pipeline-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/ai-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/ai-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/llm-inference-serving-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-inference-serving-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-inference-serving-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/llm-inference-serving-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-inference-serving-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-inference-serving-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/recommendation-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/recommendation-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/recommendation-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/recommendation-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/recommendation-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/recommendation-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/vector-database-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/vector-database-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/vector-database-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/vector-database-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/vector-database-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/vector-database-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/semantic-search-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/semantic-search-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/semantic-search-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/semantic-search-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/semantic-search-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/semantic-search-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/llm-gateway-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-gateway-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-gateway-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/llm-gateway-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-gateway-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-gateway-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/llm-cache-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-cache-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-cache-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/llm-cache-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-cache-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-cache-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/fine-tuning-pipeline-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/fine-tuning-pipeline-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/fine-tuning-pipeline-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/fine-tuning-pipeline-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/fine-tuning-pipeline-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/fine-tuning-pipeline-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/feature-store-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/feature-store-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/feature-store-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/feature-store-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/feature-store-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/feature-store-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/content-moderation-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/content-moderation-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/content-moderation-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/content-moderation-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/content-moderation-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/content-moderation-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/ai-coding-assistant-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-coding-assistant-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-coding-assistant-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/ai-coding-assistant-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-coding-assistant-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-coding-assistant-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/multi-agent-orchestration-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/multi-agent-orchestration-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/multi-agent-orchestration-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/multi-agent-orchestration-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/multi-agent-orchestration-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/multi-agent-orchestration-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/llm-eval-observability-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-eval-observability-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-eval-observability-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/llm-eval-observability-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-eval-observability-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-eval-observability-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/guardrails-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/guardrails-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/guardrails-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/guardrails-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/guardrails-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/guardrails-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/text-to-image-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/text-to-image-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/text-to-image-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/text-to-image-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/text-to-image-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/text-to-image-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/speech-to-text-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/speech-to-text-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/speech-to-text-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/speech-to-text-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/speech-to-text-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/speech-to-text-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/text-to-speech-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/text-to-speech-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/text-to-speech-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/text-to-speech-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/text-to-speech-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/text-to-speech-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/voice-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/voice-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/voice-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/voice-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/voice-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/voice-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/ai-answer-engine-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-answer-engine-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-answer-engine-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/ai-answer-engine-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-answer-engine-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-answer-engine-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/embeddings-service-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/embeddings-service-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/embeddings-service-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/embeddings-service-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/embeddings-service-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/embeddings-service-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/reranking-service-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/reranking-service-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/reranking-service-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/reranking-service-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/reranking-service-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/reranking-service-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/graph-rag-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/graph-rag-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/graph-rag-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/graph-rag-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/graph-rag-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/graph-rag-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/multimodal-rag-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/multimodal-rag-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/multimodal-rag-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/multimodal-rag-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/multimodal-rag-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/multimodal-rag-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/agent-memory-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/agent-memory-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/agent-memory-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/agent-memory-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/agent-memory-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/agent-memory-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/code-sandbox-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/code-sandbox-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/code-sandbox-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/code-sandbox-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/code-sandbox-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/code-sandbox-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/llm-router-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-router-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-router-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/llm-router-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/llm-router-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/llm-router-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/batch-inference-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/batch-inference-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/batch-inference-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/batch-inference-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/batch-inference-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/batch-inference-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/synthetic-data-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/synthetic-data-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/synthetic-data-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/synthetic-data-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/synthetic-data-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/synthetic-data-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/rlhf-pipeline-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/rlhf-pipeline-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/rlhf-pipeline-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/rlhf-pipeline-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/rlhf-pipeline-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/rlhf-pipeline-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/document-ai-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/document-ai-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/document-ai-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/document-ai-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/document-ai-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/document-ai-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/chatgpt-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/chatgpt-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/chatgpt-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/chatgpt-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/chatgpt-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/chatgpt-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/computer-use-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/computer-use-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/computer-use-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/computer-use-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/computer-use-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/computer-use-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/deep-research-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/deep-research-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/deep-research-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/deep-research-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/deep-research-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/deep-research-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/ai-meeting-notetaker-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-meeting-notetaker-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-meeting-notetaker-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/ai-meeting-notetaker-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-meeting-notetaker-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-meeting-notetaker-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/text-to-video-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/text-to-video-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/text-to-video-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/text-to-video-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/text-to-video-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/text-to-video-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/ai-tutor-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-tutor-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-tutor-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/ai-tutor-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-tutor-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-tutor-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/code-review-bot-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/code-review-bot-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/code-review-bot-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/code-review-bot-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/code-review-bot-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/code-review-bot-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/agent-control-plane-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/agent-control-plane-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/agent-control-plane-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/agent-control-plane-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/agent-control-plane-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/agent-control-plane-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/model-registry-mlops-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/model-registry-mlops-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/model-registry-mlops-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/model-registry-mlops-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/model-registry-mlops-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/model-registry-mlops-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/gpu-cluster-scheduler-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/gpu-cluster-scheduler-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/gpu-cluster-scheduler-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/gpu-cluster-scheduler-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/gpu-cluster-scheduler-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/gpu-cluster-scheduler-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/data-labeling-platform-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/data-labeling-platform-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/data-labeling-platform-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/data-labeling-platform-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/data-labeling-platform-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/data-labeling-platform-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/prompt-mgmt-ab-platform-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/prompt-mgmt-ab-platform-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/prompt-mgmt-ab-platform-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/prompt-mgmt-ab-platform-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/prompt-mgmt-ab-platform-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/prompt-mgmt-ab-platform-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/realtime-translation-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/realtime-translation-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/realtime-translation-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/realtime-translation-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/realtime-translation-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/realtime-translation-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/ai-ad-creative-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-ad-creative-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-ad-creative-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/ai-ad-creative-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-ad-creative-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-ad-creative-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/multi-tenant-ai-saas-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/multi-tenant-ai-saas-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/multi-tenant-ai-saas-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/multi-tenant-ai-saas-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/multi-tenant-ai-saas-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/multi-tenant-ai-saas-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/email-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/email-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/email-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/email-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/email-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/email-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/sales-crm-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/sales-crm-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/sales-crm-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/sales-crm-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/sales-crm-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/sales-crm-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/support-resolution-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/support-resolution-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/support-resolution-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/support-resolution-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/support-resolution-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/support-resolution-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/ci-test-gen-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ci-test-gen-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ci-test-gen-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/ci-test-gen-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ci-test-gen-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ci-test-gen-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/personal-knowledge-assistant-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/personal-knowledge-assistant-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/personal-knowledge-assistant-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/personal-knowledge-assistant-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/personal-knowledge-assistant-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/personal-knowledge-assistant-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/edge-inference-fleet-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/edge-inference-fleet-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/edge-inference-fleet-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/edge-inference-fleet-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/edge-inference-fleet-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/edge-inference-fleet-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/ai-video-dubbing-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-video-dubbing-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-video-dubbing-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/ai-video-dubbing-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/ai-video-dubbing-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/ai-video-dubbing-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/on-prem-llm-deployment-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/on-prem-llm-deployment-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/on-prem-llm-deployment-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/on-prem-llm-deployment-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/on-prem-llm-deployment-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/on-prem-llm-deployment-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/secure-document-ingestion-and-rag-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/secure-document-ingestion-and-rag-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/secure-document-ingestion-and-rag-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/secure-document-ingestion-and-rag-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/secure-document-ingestion-and-rag-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/secure-document-ingestion-and-rag-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/agent-payment-gateway-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/agent-payment-gateway-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/agent-payment-gateway-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/agent-payment-gateway-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/agent-payment-gateway-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/agent-payment-gateway-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/mcp-security-gateway-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/mcp-security-gateway-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/mcp-security-gateway-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/mcp-security-gateway-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/mcp-security-gateway-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/mcp-security-gateway-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/agentic-browser-security-gateway-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/agentic-browser-security-gateway-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/agentic-browser-security-gateway-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/agentic-browser-security-gateway-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/agentic-browser-security-gateway-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/agentic-browser-security-gateway-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/hybrid-edge-cloud-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/hybrid-edge-cloud-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/hybrid-edge-cloud-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/hybrid-edge-cloud-agent-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/hybrid-edge-cloud-agent-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/hybrid-edge-cloud-agent-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/rl-environment-farm-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/rl-environment-farm-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/rl-environment-farm-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/rl-environment-farm-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/rl-environment-farm-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/rl-environment-farm-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/claude-skills-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/claude-skills-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/claude-skills-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/claude-skills-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/claude-skills-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/claude-skills-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/lovable-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/lovable-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/lovable-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/lovable-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/lovable-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/lovable-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/jev-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/jev-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/jev-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/jev-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/jev-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/jev-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/engineering/cursor-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/cursor-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/cursor-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://svanda.tech/en/engineering/cursor-system-design/</loc>
+<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/engineering/cursor-system-design/" />
+<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/engineering/cursor-system-design/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://svanda.tech/projekty/mike/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/mike/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/mike/" />

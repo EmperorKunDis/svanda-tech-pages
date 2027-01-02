@@ -1,0 +1,491 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+f:"ViewportBoundary"
+10:I[484,[],"$f"]
+12:"MetadataBoundary"
+13:I[484,[],"$12"]
+14:"$Sreact.suspense"
+16:I[7123,[],"default",1]
+:HL["/_next/static/css/0ce35806fcc2d0a7.css","style"]
+:HL["/_next/static/css/c565dd09cb6e2c9e.css","style"]
+:HL["/_next/static/css/c3565fca780153a7.css","style"]
+4:X
+6:T5a0,[{"@context":"https://schema.org","@type":"WebSite","@id":"https://svanda.tech/#website","name":"Martin Švanda — AI Systems Architect & Technical Lead","url":"https://svanda.tech/","description":"Propojuji hlasové asistenty s firemními systémy. U agentů řeším, kdo smí převzít úkol a jak bezpečně pokračovat po výpadku.","inLanguage":"cs","author":{"@id":"https://svanda.tech/#person"}},{"@context":"https://schema.org","@type":"Person","@id":"https://svanda.tech/#person","name":"Martin Švanda","url":"https://svanda.tech","email":"mailto:martin@svanda.tech","image":"https://svanda.tech/images/martin-svanda.png","knowsLanguage":["Čeština","Angličtina","Němčina"],"jobTitle":"Chief Technology Officer","worksFor":{"@id":"https://svanda.tech/#organization"},"sameAs":["https://github.com/EmperorKunDis","https://www.linkedin.com/in/martin-%C5%A1vanda-b8491a264/","https://www.youtube.com/@MartinSvandaDeveloper"]},{"@context":"https://schema.org","@type":"Organization","@id":"https://svanda.tech/#organization","name":"Praut s.r.o.","url":"https://www.praut.cz","description":"Praut s.r.o. pomáhá firmám digitalizovat, automatizovat a zefektivňovat procesy pomocí umělé inteligence a moderních informačních systémů. Propojujeme firemní data, komunikaci, administrativu a každodenní pracovní postupy s důrazem na bezpečnost, ochranu dat a možnost provozu přímo v infrastruktuře zákazníka."}]d:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Le","p":false,"v":null}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"deep-research-agent-system-design","s":["evidence"]},"h":66048,"d":{"r":"$Lc","p":false,"v":"$4"},"c":"$Qd"}]]
+9:[["children",{"s":"engineering","h":131584,"d":{"r":"$La","p":false,"v":"$4"},"c":"$Qb"}]]
+5:[["children",{"s":"(cs)","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0ce35806fcc2d0a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"cs","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/favicon-ms.svg"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              (function () {\n                try {\n                  var mode = localStorage.getItem('portfolio-appearance-mode') || 'auto';\n                  if (!['light', 'dark', 'auto'].includes(mode)) mode = 'auto';\n                  var resolved = mode === 'auto'\n                    ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')\n                    : mode;\n                  document.documentElement.dataset.appearance = mode;\n                  document.documentElement.dataset.theme = resolved;\n                  document.documentElement.style.colorScheme = resolved;\n                } catch (_) {\n                  document.documentElement.dataset.appearance = 'auto';\n                }\n              })();\n            "}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$6"}}],"$L7"]}],"$L8"]}]]}],"p":false,"v":null},"c":"$Q9"}]]
+0:{"P":null,"c":["","engineering","deep-research-agent-system-design",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"4ZQcEweKXErIZJqIA2-Sl"}
+18:"static/chunks/3510-f621103dba65ac18.js"
+19:"static/chunks/437-8dc3297a440c1ac0.js"
+1a:"static/chunks/app/(cs)/layout-d9a81ab1ee3cec6d.js"
+1b:I[7126,["3510","$18","437","$19","901","$1a"],"default"]
+1d:I[484,[],"OutletBoundary"]
+4:C
+17:T47e,
+              (function() {
+                const removeAttr = (el) => {
+                  if (el.removeAttribute) {
+                    el.removeAttribute('bis_skin_checked');
+                  }
+                };
+                const observer = new MutationObserver((mutations) => {
+                  mutations.forEach((m) => {
+                    if (m.type === 'attributes' && m.attributeName === 'bis_skin_checked') {
+                      removeAttr(m.target);
+                    }
+                    if (m.addedNodes) {
+                      m.addedNodes.forEach((n) => {
+                        if (n.nodeType === 1) {
+                          removeAttr(n);
+                          n.querySelectorAll('[bis_skin_checked]').forEach(removeAttr);
+                        }
+                      });
+                    }
+                  });
+                });
+                observer.observe(document.documentElement, {
+                  childList: true,
+                  subtree: true,
+                  attributes: true,
+                  attributeFilter: ['bis_skin_checked']
+                });
+              })();
+            7:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$17"}}]
+8:["$","body",null,{"suppressHydrationWarning":true,"children":[["$","$L1b",null,{}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+c:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:["$","$1","c",{"children":["$L1c",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c565dd09cb6e2c9e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/c3565fca780153a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+1f:"static/chunks/8500-107859ed31978aa3.js"
+20:"static/chunks/9999-9082ba85c332f539.js"
+21:"static/chunks/app/(cs)/engineering/%5Bslug%5D/page-623b18781c098ff5.js"
+22:I[1977,["8500","$1f","9999","$20","2402","$21"],"default"]
+23:I[1265,["8500","$1f","9999","$20","2402","$21"],"default"]
+24:I[5966,["8500","$1f","9999","$20","2402","$21"],"Share"]
+25:I[5966,["8500","$1f","9999","$20","2402","$21"],"default"]
+26:T49d,The plan has to survive being read by something that did not write it, so write it as structured records — one record per sub-question, carrying a stable id — rather than prose the lead re-derives each round. Ids are what let a later round point at the same lane an earlier round filed its claims under, and what gives a re-run something to diff against; a decomposition that quietly rewords itself between rounds makes every comparison across rounds meaningless. The subtler job is deciding what travels into each record. The original question carries constraints the sub-questions do not — at our scale, we are on Postgres today — and a worker never sees anything but its own brief, so a constraint left behind in the phrasing reaches no lane at all and comes back as five lanes of well-researched, mildly wrong evidence. Copy it in at decomposition time. And the failure you cannot see is a plan that misses a dimension outright: every lane covered, the budget under, every citation verified, and the report confidently incomplete, with nothing anywhere in the trace to flag it. Which is why putting the plan in front of the user before dispatch is worth the extra turn.27:T453,Fan-out looks free and is not. Concurrency is bounded by the search API's rate limit and by spend, not by the number of sub-questions, so the lead is really a scheduler — a dispatch queue with a concurrency cap — rather than a loop that launches everything at once and finds the ceiling as 429s halfway through a round. Isolation also changes what a failure looks like on the way out. A worker that times out, loops, or returns nothing does not error the request: it produces a thin lane, which is exactly what an honestly researched dead end produces too. Nothing in the evidence tells those apart, and they want opposite responses — retry the crashed lane, but write the material here is genuinely scarce about the real one. So a worker's terminal state is recorded as a fact about the run, stored beside its claims rather than inferred from how few of them there are. Each brief also has to name its neighbours, so a worker that turns up somebody else's sub-question hands the thread over instead of following it: two workers half-answering one lane pay twice and leave both halves looking staffed.28:T41e,The tool layer lies more often than it errors. A fetch returns 200 with a body that is a consent wall, a JavaScript shell, a paywall preview or a not-found page the site renders as content, and a worker will extract clean, well-formed claims out of any of them — attributed to a real URL on a real domain, and sourced from a cookie banner. Nothing about that request looks wrong afterwards. So the fetch layer owes the worker a check on what came back before extraction runs, and a lane that cannot get past it should say the document was unreachable rather than quietly settle for the snippet it already had. The layer owes one more thing: a cache keyed by URL that holds the retrieved text, not a pointer to it. Lane boundaries partition the questions, not the web — one good review article is legitimately relevant to two lanes — and step 7 re-reads cited sources after the draft exists. Holding the text means each retrieval is paid for once, and it is what makes the trace replayable at all; a stored URL replays whatever that page says today.29:T442,The evidence store is the only place workers who share no context meet, so its defining property is concurrent writers, not size. Make it append-only: no worker edits or deletes another's claim, and a correction is a new row that supersedes the old one. That removes write coordination between lanes entirely — nothing to lock, nothing to merge — and it keeps the trace able to show what the report was built from at the moment it was written, which an edited row destroys. Then validate the schema at write time. A claim written without its quote costs nothing when it lands and surfaces three steps later as something nobody can check, and the repair is not an edit: it is a worker sent back to a source it finished reading rounds ago. Confidence deserves a definition rather than a number. Make it a property of the claim-source relation — the source states this directly, implies it, or the worker inferred it — because the honesty pass only ever asks whether a source supports a sentence, and an inferred claim cannot pass that question however sure the worker felt writing it.2a:T419,A report long enough to be worth reading does not fit in one generation, and the store is bigger than the draft. So synthesis runs section by section, each one handed the claims for its lane and nothing from the others — the context discipline the workers used, applied at write time. That buys quality and creates one new problem: the seams. Sections written independently repeat each other, hedge the same finding two different ways, and build toward a conclusion nobody wrote. So a final pass reads the whole draft, and that pass may cut and rewrite, never add. A sentence it introduces carries no claim id, so nothing downstream can resolve it and it gets cut a step later, after you have paid to write it. Emitting citations as resolvable claim ids rather than prose attributions pays a second time when a follow-up round lands: the ids say which sections were built on the lane that just changed, so those get re-rendered and the rest of the draft is left alone. Without them, one more round on one lane means writing the whole report again.2b:T4dc,Two things nobody builds until they have been burned by them. The first is that this pass is the only diagnosis the system ever produces, and only if it records which of two comparisons failed. A citation has three parts — the sentence, the stored claim with its quote, and the source — so a failure is either the sentence having moved away from the claim it cites or the claim having never been supported by the source it names. One verdict per citation collapses those together, and they want opposite repairs: rewrite the sentence, or send that lane back to the source. Split the failures that way, by lane and by domain, and the number stops being a score and starts naming the step to go and fix. Second, a verifier that passes everything is indistinguishable from a verifier that is broken, and the symptom of a prompt regression here is silence: every citation approved, every report shipped, trust quietly gone. So plant known-unsupported pairs and confirm they still fail. The last note is budgetary. This is one call per citation, parallel and individually cheap but real in aggregate, and it runs after the research spend — reserve it up front, or the honesty pass becomes the thing that gets dropped when a question runs long.1c:["$","div",null,{"className":"base_page__cpWF_","lang":"cs","children":[["$","a",null,{"className":"base_skip__WkPWM","href":"#info-main","children":"Přejít na obsah"}],["$","$L22",null,{"lang":"cs","alternateHref":"/en/engineering/deep-research-agent-system-design/"}],["$","main",null,{"className":"base_main__w4_w8","id":"info-main","children":[["$","div",null,{"className":"reader_crumb__MVByb","children":[["$","a",null,{"href":"/engineering/#catalog","children":[["$","$L23",null,{"ref":"$undefined","iconNode":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]],"className":"lucide-arrow-left","size":17}]," AI engineering"]}],["$","span",null,{"children":"/"}],["$","span",null,{"children":["35"," · ","Agents"]}],["$","$L24",null,{"lang":"cs"}]]}],["$","div",null,{"className":"reader_intro__6Kfgv","children":[["$","header",null,{"children":[["$","p",null,{"className":"base_mono__JPl8V","children":["Pokročilé"," ","· ",9," ","kroků"]}],["$","h1",null,{"children":["Agent pro hloubkové rešerše",["$","span",null,{"children":"."}]]}],["$","p",null,{"children":"Vedoucí agent rozdělí téma mezi další agenty. Porovná jejich poznámky, zadá pátrání po chybějících informacích a při psaní zprávy prověří citace."}],["$","p",null,{"className":"reader_note__yHVPE","children":"Český průvodce · technické materiály Vibe Engines v angličtině"}]]}],["$","aside",null,{"className":"reader_scope__O4g9O","children":[["$","p",null,{"className":"base_mono__JPl8V","children":"Zadání"}],["$","h2",null,{"children":"Jak poznat, kdy má další hledání ještě smysl?"}],false,["$","dl",null,{"children":[["$","div","komponent",{"children":[["$","dt",null,{"children":"komponent"}],["$","dd",null,{"children":9}]]}],["$","div","spojení",{"children":[["$","dt",null,{"children":"spojení"}],["$","dd",null,{"children":11}]]}],["$","div","poruchy",{"children":[["$","dt",null,{"children":"poruchy"}],["$","dd",null,{"children":2}]]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"Cíle a parametry příkladu"}],["$","ul",null,{"lang":"en","children":[["$","li","0",{"children":"Decompose first: the plan is the rubric everything audits against"}],["$","li","1",{"children":"Evidence store: atomic claims paired with sources, always"}],["$","li","2",{"children":"Citation check: every claim re-verified against its source"}]]}],["$","p",null,{"children":"Hodnoty patří k výukovému příkladu."}],["$","ul",null,{"lang":"en","children":[["$","li","0",{"children":["1 lane"," · ","per sub-researcher"]}],["$","li","1",{"children":["clean window"," · ","per lane"]}],["$","li","2",{"children":["findings up"," · ","never transcripts"]}]]}]]}]]}]]}],["$","$L25",null,{"lang":"cs","lesson":{"nodes":{"user":{"x":30,"y":300,"w":160,"h":72,"type":"client","label":"User","sub":"asks a hard question","tag":"client","step":0,"desc":"Asks something no single search answers: \"compare the top 5 vector DBs for our scale and recommend one, with evidence.\""},"lead":{"x":246,"y":296,"w":186,"h":80,"type":"gateway","label":"Research Lead","sub":"plan · delegate","tag":"backend","step":1,"desc":"The orchestrating agent: decomposes the question, spawns sub-researchers, watches for gaps, and decides when the evidence is sufficient."},"subs":{"x":484,"y":160,"w":190,"h":68,"type":"service","label":"Sub-Researchers","sub":"parallel · isolated","tag":"service","step":2,"desc":"Worker agents, each owning one sub-question with its own clean context. They search, read, and return findings — not transcripts."},"search":{"x":740,"y":160,"w":200,"h":66,"type":"cache","label":"Search / Fetch","sub":"web · docs · APIs","tag":"service","step":3,"desc":"The tool layer: search engines, site fetchers, internal doc stores, structured APIs. Every result carries its source URL."},"notes":{"x":484,"y":296,"w":190,"h":68,"type":"data","label":"Evidence Store","sub":"claims + sources","tag":"store","step":4,"desc":"The shared notebook: atomic claims, each paired with its source, confidence and timestamp. The report is built from this, not from memory."},"budget":{"x":246,"y":434,"w":186,"h":62,"type":"service","label":"Depth Budget","sub":"rounds · tokens · $","tag":"service","step":5,"desc":"Caps research rounds, token spend and wall-clock time. Research has diminishing returns; the budget decides when good enough is enough."},"synth":{"x":484,"y":434,"w":190,"h":64,"type":"service","label":"Synthesizer","sub":"draft with citations","tag":"service","step":6,"desc":"Writes the report from the evidence store — every claim traced to a stored source, contradictions surfaced rather than smoothed over."},"verify":{"x":740,"y":434,"w":200,"h":64,"type":"service","label":"Citation Check","sub":"claims ↔ sources","tag":"service","step":7,"desc":"The honesty pass: re-reads each cited source and confirms it supports the sentence citing it. Unsupported claims get cut or re-researched."},"bus":{"x":246,"y":566,"w":694,"h":52,"type":"bus","label":"Trace / Evals","sub":"every search · every claim","tag":"bus","step":5,"desc":"Full record of queries, sources, notes and drafts — for debugging, cost tracking, and evaluating research quality over time."}},"edges":[{"id":"e1","from":"user","to":"lead","step":1},{"id":"e2","from":"lead","to":"subs","step":2},{"id":"e3","from":"subs","to":"search","step":3},{"id":"e4","from":"search","to":"subs","step":3},{"id":"e5","from":"subs","to":"notes","step":4},{"id":"e6","from":"notes","to":"lead","step":5},{"id":"e7","from":"lead","to":"budget","step":5},{"id":"e8","from":"notes","to":"synth","step":6},{"id":"e9","from":"synth","to":"verify","step":7},{"id":"e10","from":"lead","to":"bus","step":5},{"id":"e11","from":"lead","to":"user","step":8}],"stages":[{"kicker":"The big idea","title":"Search answers queries. Research answers questions.","problem":"\"What's the capital of France?\" is a search. \"Which vector database should we bet on, and why?\" is research: it decomposes into dozens of sub-questions, needs sources that disagree to be reconciled, and ends in a cited report — not a snippet. Every major lab shipped a \"deep research\" agent for exactly this gap. What has to exist between a search box and a trustworthy report?","solution":"An orchestrated crew: a lead agent that plans and delegates, parallel sub-researchers with clean contexts, a shared evidence store of claims-with-sources, a budget that ends the loop, and a synthesis pass whose citations are verified, not decorative. Picture an editor with a team of reporters. The editor splits the story into questions. Each reporter chases one and files notes with their sources, and a fact-checker confirms every quote before print.","concept":{"t":"How to read this","b":"Each step opens with a real design decision — make the call before seeing what ships. Watch the crew grow, hover any box, replay the flow. At the end, poison a source and watch the hygiene machinery fight back. Hit Begin."},"flow":[],"cs":"Vymezte výzkumnou otázku a určete, které její části vyžadují samostatné hledání."},{"kicker":"Step 1 · The skeleton","title":"A lead that plans, not a loop that wanders","problem":"Hand the whole question to one agent with a search tool and it wanders: chases the first interesting thread, forgets half the question, and declares victory when the context fills. Research needs structure before it needs searches. What's the first component?","predict":{"q":"The user asks a broad, hard question. What happens first?","o":[{"t":"Start searching immediately — data first, structure later.","w":"Unplanned search produces a random walk through the internet. The agent burns its budget on whatever the first results made interesting, not what the question needs."},{"t":"A lead agent decomposes the question into sub-questions and a coverage plan.","w":"\"Compare vector DBs\" becomes: performance benchmarks, pricing, operational maturity, ecosystem, migration cost — a checklist the rest of the system executes and audits against."},{"t":"Ask the user to break the question down themselves.","w":"Decomposition is the research skill. Making the user do it is making the user the researcher."}]},"solution":"The Research Lead owns the question: it decomposes it into sub-questions, decides what \"covered\" looks like, and delegates. Planning first turns an open-ended wander into an auditable checklist — and gives every later component something to measure against.","why":"$26","concept":{"t":"Decompose, then search","b":"The plan is the rubric. Without it you can't detect gaps, can't parallelize, and can't know when you're done. With it, research becomes a coverage problem — and coverage problems are engineerable."},"flow":["user","lead"],"cs":"Vedoucímu agentovi svěřte rozklad otázky a přípravu plánu pokrytí všech témat."},{"kicker":"Step 2 · Divide the question","title":"Parallel sub-researchers, isolated contexts","problem":"Five sub-questions, each needing dozens of searches and long documents read. Serially, that's slow. In one shared context, it's worse than slow: benchmarks drown pricing, pricing drowns ecosystem, and the window rots before the report starts. How is the work split?","predict":{"q":"How should the five sub-questions be worked?","o":[{"t":"One agent handles them in sequence.","w":"Slow, and each sub-question inherits the context debris of the previous ones. By sub-question four, the window is a landfill."},{"t":"One agent with all five in a shared context.","w":"The sub-questions contaminate each other — retrieved pricing pages distract benchmark reasoning, and the window overflows long before coverage."},{"t":"Parallel sub-researchers, each owning one sub-question with its own clean context.","w":"Isolation is the point: each worker reads deeply within its lane and returns distilled findings. Fan-out buys speed; clean windows buy quality."}]},"solution":"The lead spawns Sub-Researchers — one per sub-question, each with a fresh, task-scoped context. They run in parallel, dig deep in their lane, and report back findings. This is the isolate operation of context engineering, applied as an org chart.","why":"$27","concept":{"t":"Isolation as quality control","b":"Sub-agents aren't just parallelism — they're context hygiene. Each window holds one question's material, so depth in one lane never crowds out another. The lead reads conclusions, not raw research."},"stats":[["1 lane","per sub-researcher"],["clean window","per lane"],["findings up","never transcripts"]],"flow":["lead","subs"],"cs":"Dílčí otázky rozdělte mezi souběžně pracující agenty s odděleným kontextem."},{"kicker":"Step 3 · The grind","title":"Search, read, note — repeat","problem":"Inside one lane, what does a sub-researcher actually do? First results are rarely the answer: the good benchmark is on page two of a blog linked from a forum post. One-shot retrieval produces one-shot understanding.","predict":{"q":"How does a sub-researcher work its sub-question?","o":[{"t":"One search, summarize the top 5 snippets.","w":"That’s a search engine with extra steps. Snippets are teasers; the substance lives inside documents the first query didn’t even surface."},{"t":"An iterative loop: search, open and READ promising sources, extract claims, refine the next query from what was learned.","w":"Each round’s findings sharpen the next round’s queries — the agent follows leads like a human researcher, going deeper as its understanding compounds."},{"t":"Fetch 100 pages at once and dump them into the context.","w":"Breadth without reading is noise, and 100 pages is a context-rot machine. Reading and distilling per-source is what turns pages into evidence."}]},"solution":"Each worker runs the search-read-note loop: query the Search/Fetch tools, open the promising results, read them properly, extract claims, and let each finding refine the next query. Depth comes from iteration — queries get smarter as understanding compounds.","why":"$28","concept":{"t":"Reading is the moat","b":"The difference between shallow and deep research agents is literally whether they open the documents. Snippet-skimmers plateau at page-one consensus; readers find the primary source three links deep."},"flow":["subs","search"],"cs":"Po přečtení slibných zdrojů zaznamenejte zjištění a podle nich zpřesněte další dotaz."},{"kicker":"Step 4 · Write it down","title":"The evidence store: claims, with receipts","problem":"A worker just read thirty pages. What flows upward — and what survives the loop? Raw transcripts overflow every window, and \"I remember reading somewhere that…\" is how hallucinated citations are born.","predict":{"q":"What does a sub-researcher persist from its reading?","o":[{"t":"The full text of everything it read.","w":"Terabytes of context nobody re-reads. Storage isn’t the problem — attention is. Raw text buries the claims the report needs."},{"t":"Atomic claims, each paired with its exact source, confidence and date.","w":"\"Vendor X p99 = 12ms at 10M vectors — [benchmark URL, 2026-03]\" is usable, checkable and compact. The report gets built FROM this store, so citations are structural, not decorative."},{"t":"A one-paragraph vibe summary per source.","w":"Summaries lose the pairing between specific claims and specific sources — exactly the linkage the citation checker needs later."}]},"solution":"Workers write to a shared Evidence Store: atomic claims, each with source URL, quote, confidence and timestamp. Contradictions become visible (two claims, same topic, different numbers), and the eventual report can only say what the store can back.","why":"$29","concept":{"t":"Claims + sources, atomically","b":"Pairing every claim with its receipt at write time is what makes verification possible at read time. Break the pairing anywhere and citations degrade into vibes with URLs attached."},"flow":["subs","notes"],"cs":"Ke každému jednotlivému tvrzení uložte přesný zdroj, datum a odhad jistoty."},{"kicker":"Step 5 · Know when to stop","title":"Gap-driven iteration, under a budget","problem":"Research never feels finished — there's always one more source. Meanwhile every round costs real tokens and real minutes. Who decides between \"keep digging\" and \"we know enough\"?","predict":{"q":"When does the research loop end?","o":[{"t":"When the sub-researchers stop finding new pages.","w":"The internet never runs out of pages. Novelty-exhaustion is a stopping rule for crawlers, not researchers."},{"t":"After a fixed number of searches.","w":"Question difficulty varies wildly — a fixed count starves hard questions and gold-plates easy ones. The budget should be a ceiling, not the plan."},{"t":"The lead audits the evidence against the coverage plan, dispatches another round only for real gaps — inside a hard budget.","w":"Gap-driven iteration: \"pricing lane is thin, benchmarks conflict — one more targeted round.\" The depth budget (rounds, tokens, dollars) caps it regardless."}]},"solution":"Between rounds, the Lead reads the evidence store against its plan: covered, thin, or conflicting? Real gaps trigger targeted follow-up rounds; the Depth Budget — rounds, tokens, wall-clock, dollars — hard-caps the whole affair, with everything logged to the Trace.","why":"A budget an agent is asked to respect in its prompt is not a budget. Tell a model it has spent enough and it will reason its way to one more round for a good cause, so the accounting belongs in the harness that dispatches tool calls and meters tokens, with the lead reading the remaining balance as an input to its next decision rather than being trusted to subtract. The ceiling itself belongs in the request, not the config: the same architecture has to serve a question worth a quick sweep and a question worth a long dig, and depth is the one knob a user should actually feel. Which forces the part teams skip — every point in the loop has to be shippable. Running out of budget cannot be an error, because the ceiling exists precisely to be hit. The terminal state is a report written from whatever the store holds, with the thin lanes named inside it: we found little on migration cost is a useful sentence and an honest one. A system that can only produce output after full coverage has a budget in name only.","concept":{"t":"Diminishing returns are measurable","b":"Round one moves the report enormously; round four barely. Auditing coverage between rounds turns \"when to stop\" from a feeling into a measurement — and the budget makes overruns impossible, not just unlikely."},"env":[["coverage audit","each round: covered / thin / conflicting per lane"],["targeted follow-ups","new rounds only for real gaps"],["hard budget","rounds + tokens + $ + wall-clock ceilings"],["full trace","every query and claim, replayable"]],"flow":["notes","lead","budget"],"cs":"Zbývající rozpočet využijte na dohledání mezer, které odhalí porovnání s plánem."},{"kicker":"Step 6 · Write the report","title":"Synthesis from evidence, not from memory","problem":"Time to write. The tempting shortcut: hand the model the question and let it write from everything it \"learned along the way.\" That's how you get a beautiful report with claims nobody actually found.","predict":{"q":"What does the synthesizer write FROM?","o":[{"t":"The model’s memory of the research process.","w":"Context memory blurs what was read with what was inferred. Claims mutate in transit; citations attach to the wrong facts."},{"t":"The evidence store — every sentence traceable to stored claims and sources.","w":"The report is a rendering of the store: structure from the coverage plan, claims from the evidence, disagreements surfaced explicitly with both sources shown."},{"t":"The top 10 sources, re-read start to finish.","w":"Re-reading raw sources at synthesis time re-introduces the context overload the whole pipeline was built to avoid — and drops the other forty sources on the floor."}]},"solution":"The Synthesizer drafts the report from the Evidence Store: the coverage plan gives the structure, stored claims give the substance, and every sentence carries its citation. Where sources conflict, the report says so — presenting both, with dates and authority, instead of silently averaging.","why":"$2a","concept":{"t":"Reports are renderings","b":"Treat the report as a view over the evidence database, not a creative act. Anything the store can’t support doesn’t belong on the page — which is exactly what makes the next step enforceable."},"flow":["notes","synth"],"cs":"Při psaní závěrečné zprávy propojte každé tvrzení s konkrétním záznamem ze zdrojů."},{"kicker":"Step 7 · The honesty pass","title":"Verify every citation actually says that","problem":"The draft cites forty sources. Models are excellent at producing citations that look right — real URLs, plausible attributions — that don't quite say what the sentence claims. Ship that, and one wrong citation poisons trust in the other thirty-nine.","predict":{"q":"The draft is written and cited. Ship it?","o":[{"t":"Yes — the citations came from the evidence store.","w":"Claims drift during writing: numbers get rounded, hedges get dropped, \"one benchmark shows\" becomes \"benchmarks show.\" The last mile is where honesty leaks."},{"t":"Run a citation-verification pass: re-check each cited source against the sentence citing it.","w":"A separate check re-reads the stored quote (or the live source) and asks one question per citation: does this actually support this sentence? Failures get cut, weakened, or re-researched."},{"t":"Have the same model that wrote it double-check itself in the same context.","w":"The author grading its own claims, holding the same context that produced the drift — a rubber stamp. Verification wants fresh eyes and a narrow question."}]},"solution":"The Citation Check walks every claim-citation pair with a narrow prompt: does the source support the sentence? Unsupported claims are cut or sent back for another research round. Only then does the report — with its now-load-bearing citations — go to the user.","why":"$2b","concept":{"t":"Verification is a separate job","b":"Generation optimizes for coherence; verification optimizes for truth. Splitting them — different pass, clean context, one narrow question at a time — is the same generator-verifier gap that powers every serious eval pipeline."},"stats":[["every citation","independently re-checked"],["fail → cut","or re-research, never ship"],["trust","is the product"]],"flow":["synth","verify"],"cs":"Vraťte se ke každé citaci a porovnejte její význam s výslednou formulací."},{"kicker":"The payoff","title":"You built a deep research agent","finale":true,"problem":"From a search box to a research organization: a lead that decomposes and audits, parallel sub-researchers with clean contexts, an iterative search-read-note grind, an evidence store of claims-with-receipts, gap-driven rounds under a hard budget, synthesis rendered from evidence, and citations that survive an independent check.","solution":"Now poison a source and watch the hygiene stack respond — source tracking, contradiction surfacing, authority weighting, and the citation check that refuses to let confident nonsense reach the report.","recap":[["Decompose first","the plan is the rubric everything audits against"],["Sub-researchers","parallel lanes, isolated contexts, findings up"],["Search-read-note","iterate; reading documents is the moat"],["Evidence store","atomic claims paired with sources, always"],["Gap-driven rounds","audit coverage, follow up only real gaps"],["Depth budget","rounds/tokens/$ ceilings end the endless"],["Synthesis = rendering","the report is a view over the evidence"],["Citation check","every claim re-verified against its source"]],"pokes":[{"q":"Sub-researchers report \"findings,\" not transcripts, to the lead. What gets lost, and is that ever a problem?","a":"Nuance and hedges can get lost — a finding like \"Qdrant is faster\" compresses away \"faster on this specific benchmark, under these conditions, per one source.\" That’s a real cost, which is why findings still carry pointers back to the evidence store’s atomic claims rather than being pure prose summaries: the lead reads the compressed version to plan, but the synthesizer and citation checker still work from the uncompressed claims with their sources attached."},{"q":"Two sources disagree on a number — one benchmark says 12ms p99, another says 40ms. What does the report actually say?","a":"It surfaces the disagreement rather than picking a winner or averaging: \"Reported p99 latency ranges from 12ms to 40ms depending on benchmark methodology and hardware [source A, source B].\" Averaging would manufacture a number nobody measured; silently picking one hides real uncertainty. The evidence store’s claim-source pairing is what makes a contradiction visible in the first place — you can only surface a conflict you can see."},{"q":"How does \"authority weighting\" actually judge a source without a hardcoded whitelist of trusted domains?","a":"Signals like citation density (how often other credible sources reference this one), recency, whether it’s a primary source (the benchmark itself) versus a secondary aggregator repeating it, and consistency with the broader evidence set — a source claiming something no other independent source corroborates gets weighted down even without being on any blocklist. It’s closer to a trust score than a fixed list, which is what lets it handle domains nobody pre-registered."},{"q":"The citation check fails one claim that three different report sentences all cited. What happens?","a":"All three sentences get flagged, not just the first one found — because the underlying evidence store claim is what failed verification, and every sentence deriving from it inherits the same problem. This is another payoff of claims being atomic and centrally stored: a single bad claim is traceable to every place it was used, instead of needing to be caught three separate times."},{"q":"How would a \"watch this topic and update me\" mode change this architecture?","a":"The evidence store would need staleness tracking per claim (when was this last confirmed?), and instead of one synthesis pass, the lead would periodically re-run the coverage audit against fresh searches, flagging claims whose sources have since been contradicted or updated — turning the citation-verification pass from a one-time gate into a recurring freshness check on a live report."}],"cs":"Vyberte závěr zprávy a sledujte jeho původ až k jednotlivým nalezeným pasážím."}],"faults":[{"node":"search","label":"poison a source","labelOn":"clean the sources","incident":"poisoned source · caught by citation check, never quoted","failFlow":["lead","subs","search"],"fromStep":3,"note":"A confident, wrong source just entered the pipeline. SEO spam (pages written to game search rankings, not to inform), a stale blog post, a hallucinated \"fact\" repeated across content farms — and a naive agent will quote it beautifully, with a citation. Watch the defenses: sub-researchers record where every claim came from, the evidence store keeps claims paired with sources so contradictions become visible, cross-checking triggers extra searches when sources disagree, authority weighting discounts low-quality domains, and the citation-verification pass re-reads each cited source to confirm it actually says what the report claims. Research quality is source hygiene, industrialized."},{"node":"budget","label":"blow the budget on one lane","labelOn":"rebalance the budget","incident":"one lane overspends · capped, budget reallocated to thin lanes","failFlow":["subs","notes","lead"],"fromStep":5,"note":"One sub-researcher found a controversial claim and won’t let go. Every new source triggers three more searches to resolve a disagreement that may never fully resolve — meanwhile the pricing and ecosystem lanes sit untouched, starved of budget they needed. Watch the defense: the lead’s coverage audit tracks spend per lane, not just in total, and a lane burning tokens with diminishing marginal findings gets capped and reallocated to the thin lanes — the depth budget isn’t just a global ceiling, it’s a fairness mechanism across sub-questions."}],"trace":{"req":"research question · decompose","hit":"source fetched · claim extracted","miss":"evidence stored · claim + source","degraded":"poisoned source · flagged, citation check cuts it"}}}],"$L2c","$L2d"]}],"$L2e"]}]
+2c:["$","section",null,{"className":"reader_reading__HTD0E","id":"questions","children":[["$","div",null,{"className":"reader_bookmark__da0GC","children":[["$","span",null,{"className":"base_mono__JPl8V","children":"Vibe Engines / EN"}],["$","h2",null,{"children":"Otázky k návrhu"}],"$undefined"]}],["$","div",null,{"children":[[["$","details","0",{"lang":"en","children":[["$","summary",null,{"children":"Sub-researchers report \"findings,\" not transcripts, to the lead. What gets lost, and is that ever a problem?"}],["$","p",null,{"children":"Nuance and hedges can get lost — a finding like \"Qdrant is faster\" compresses away \"faster on this specific benchmark, under these conditions, per one source.\" That’s a real cost, which is why findings still carry pointers back to the evidence store’s atomic claims rather than being pure prose summaries: the lead reads the compressed version to plan, but the synthesizer and citation checker still work from the uncompressed claims with their sources attached."}]]}],["$","details","1",{"lang":"en","children":[["$","summary",null,{"children":"Two sources disagree on a number — one benchmark says 12ms p99, another says 40ms. What does the report actually say?"}],["$","p",null,{"children":"It surfaces the disagreement rather than picking a winner or averaging: \"Reported p99 latency ranges from 12ms to 40ms depending on benchmark methodology and hardware [source A, source B].\" Averaging would manufacture a number nobody measured; silently picking one hides real uncertainty. The evidence store’s claim-source pairing is what makes a contradiction visible in the first place — you can only surface a conflict you can see."}]]}],["$","details","2",{"lang":"en","children":[["$","summary",null,{"children":"How does \"authority weighting\" actually judge a source without a hardcoded whitelist of trusted domains?"}],["$","p",null,{"children":"Signals like citation density (how often other credible sources reference this one), recency, whether it’s a primary source (the benchmark itself) versus a secondary aggregator repeating it, and consistency with the broader evidence set — a source claiming something no other independent source corroborates gets weighted down even without being on any blocklist. It’s closer to a trust score than a fixed list, which is what lets it handle domains nobody pre-registered."}]]}],["$","details","3",{"lang":"en","children":[["$","summary",null,{"children":"The citation check fails one claim that three different report sentences all cited. What happens?"}],["$","p",null,{"children":"All three sentences get flagged, not just the first one found — because the underlying evidence store claim is what failed verification, and every sentence deriving from it inherits the same problem. This is another payoff of claims being atomic and centrally stored: a single bad claim is traceable to every place it was used, instead of needing to be caught three separate times."}]]}],["$","details","4",{"lang":"en","children":[["$","summary",null,{"children":"How would a \"watch this topic and update me\" mode change this architecture?"}],["$","p",null,{"children":"The evidence store would need staleness tracking per claim (when was this last confirmed?), and instead of one synthesis pass, the lead would periodically re-run the coverage audit against fresh searches, flagging claims whose sources have since been contradicted or updated — turning the citation-verification pass from a one-time gate into a recurring freshness check on a live report."}]]}]],["$","h2",null,{"children":"Další materiály"}],["$","details",null,{"children":["$L2f","$L30"]}],"$L31","$L32","$L33","$L34",["$L35"]]}]]}]
+2d:["$","div",null,{"className":"reader_next__fumRW","children":[["$","a",null,{"href":"/engineering/#catalog","children":[["$","$L23",null,{"ref":"$undefined","iconNode":"$1c:props:children:2:props:children:0:props:children:0:props:children:0:props:iconNode","className":"lucide-arrow-left","size":17}],"Všechny návrhy"]}],["$","a",null,{"href":"/engineering/ai-meeting-notetaker-system-design/","children":["Zápis z porady s AI"," ",["$","$L23",null,{"ref":"$undefined","iconNode":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]],"className":"lucide-arrow-right","size":20}]]}]]}]
+2e:["$","footer",null,{"className":"base_footer__2B5pO","children":[["$","p",null,{"children":["Výukové materiály podle"," ",["$","a",null,{"href":"https://vibeengines.com/ai-system-design/deep-research-agent-system-design","target":"_blank","rel":"noopener noreferrer","lang":"en","children":"Vibe Engines ↗"}]]}],["$","nav",null,{"aria-label":"Další obsah","children":[["$","a",null,{"href":"/case-studies/","children":"Práce"}],["$","a",null,{"href":"/zivotopis/","children":"Životopis"}],["$","a",null,{"href":"/contact/","children":["Kontakt"," ↗"]}]]}]]}]
+3b:I[27,["8500","$1f","9999","$20","2402","$21"],"default"]
+3c:I[4697,["8500","$1f","9999","$20","2402","$21"],"default"]
+2f:["$","summary",null,{"children":"Příklad od vstupu po výstup"}]
+30:["$","div",null,{"lang":"en","children":[["$","h3",null,{"children":"Worked example: “which vector database should we bet on?”, from question to cited report"}],["$","p",null,{"children":"Compare the top 5 vector databases for our scale, we are on Postgres today, and recommend one. Budget, cap and failure counts are illustrative."}],["$","div",null,{"role":"region","aria-label":"Worked example: “which vector database should we bet on?”, from question to cited report","tabIndex":0,"className":"reader_table__jUDSJ","children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","0",{"scope":"col","children":"Step"}],["$","th","1",{"scope":"col","children":"Where"}],["$","th","2",{"scope":"col","children":"What happens"}],["$","th","3",{"scope":"col","children":"Numbers"}]]}]}],["$","tbody",null,{"children":[["$","tr","0",{"children":[["$","td","0",{"children":"1"}],["$","td","1",{"children":"Research Lead"}],["$","td","2",{"children":"Writes 5 sub-question records with stable ids (benchmarks, pricing, operational maturity, ecosystem, migration cost), copies both constraints into every brief, and shows the user the plan."}],["$","td","3",{"children":"5 lanes"}]]}],["$","tr","1",{"children":[["$","td","0",{"children":"2"}],["$","td","1",{"children":"Sub-Researchers"}],["$","td","2",{"children":"A dispatch queue starts lanes under a cap, each in a fresh context."}],["$","td","3",{"children":"3 at once (illustrative)"}]]}],["$","tr","2",{"children":[["$","td","0",{"children":"3"}],["$","td","1",{"children":"Search / Fetch"}],["$","td","2",{"children":"One benchmarks-lane fetch returns 200 with a consent wall and is rejected before extraction. A review article is cached by URL; the ecosystem lane reuses its text."}],["$","td","3",{"children":"1 page rejected, 1 fetch saved"}]]}],["$","tr","3",{"children":[["$","td","0",{"children":"4"}],["$","td","1",{"children":"Evidence Store"}],["$","td","2",{"children":"Appends rows: one benchmark states p99 12 ms, another 40 ms, each with quote, URL, date and \"states directly\". The conflict is visible."}],["$","td","3",{"children":"append-only, 0 edits"}]]}],["$","tr","4",{"children":[["$","td","0",{"children":"5"}],["$","td","1",{"children":"Research Lead + Depth Budget"}],["$","td","2",{"children":"Round 1 audit: benchmarks conflict, migration cost thin, 3 lanes covered. Round 2 goes to those 2 lanes only; reading the harness's remaining balance, the lead stops there."}],["$","td","3",{"children":"5 + 2 = 7 lane runs, 2 of 3 rounds"}]]}],["$","tr","5",{"children":[["$","td","0",{"children":"6"}],["$","td","1",{"children":"Synthesizer"}],["$","td","2",{"children":"One section per lane, citing claim ids. Latency reads \"12 to 40 ms depending on method\" with both sources, never an average."}],["$","td","3",{"children":"5 sections"}]]}],["$","tr","6",{"children":[["$","td","0",{"children":"7"}],["$","td","1",{"children":"Citation Check"}],["$","td","2",{"children":"Re-checks every citation in a clean context. One drifted (\"one benchmark shows\" became \"benchmarks show\") and is rewritten; one unsupported claim is cut."}],["$","td","3",{"children":"40 checks, 38 pass (illustrative)"}]]}],["$","tr","7",{"children":[["$","td","0",{"children":"8"}],["$","td","1",{"children":"Research Lead → User"}],["$","td","2",{"children":"The recommendation, with the thin migration lane named, not hidden."}],["$","td","3",{"children":"1 report"}]]}]]}]]}]}],[["$","p","0",{"children":"Cost is dominated by reading in rows 3 and 4: every opened document is tokens, and that is the price of depth. Wall-clock time is set by rounds, because lanes run in parallel and rounds do not, so this run takes about two slowest-lane times plus synthesis. Both row-7 failures came from verified rows: the drift Step 7 exists to catch. At 10× the questions, the first thing to break is the search API's rate limit, not the model. That is why the lead is a scheduler with a concurrency cap, not a loop that discovers the ceiling as errors halfway through a round (Step 2). The honesty pass also grows with citations, one call each, so its budget is reserved up front or it gets dropped first (Step 7)."}]]]}]
+31:["$","details",null,{"children":[["$","summary",null,{"children":"Požadavky a kompromisy"}],["$","ul",null,{"lang":"en","children":[["$","li","0",{"children":"Decompose: break a broad, hard question into sub-questions and a coverage plan."}],["$","li","1",{"children":"Research in parallel: spawn a sub-researcher per sub-question, each with its own clean context."}],["$","li","2",{"children":"Search, read, note: iterate — open promising sources, read them, extract claims, refine the next query."}],["$","li","3",{"children":"Cite the report: synthesize from an evidence store so every sentence traces to a stored source."}],["$","li","4",{"children":"Verify citations: re-check each cited source against the sentence citing it before shipping."}]]}],["$","dl",null,{"lang":"en","children":[["$","div","0",{"children":[["$","dt",null,{"children":"Structure before searching, not a random walk"}],["$","dd",null,{"children":"The research lead decomposes the question into sub-questions and a coverage plan, turning an open-ended wander into an auditable checklist."}]]}],["$","div","1",{"children":[["$","dt",null,{"children":"Depth in one lane never crowds out another"}],["$","dd",null,{"children":"Parallel sub-researchers each own one sub-question in a fresh, task-scoped context and report distilled findings, not raw transcripts."}]]}],["$","div","2",{"children":[["$","dt",null,{"children":"Real depth, not page-one snippet-skimming"}],["$","dd",null,{"children":"Each worker runs a search-read-note loop — open and read promising sources, extract claims, refine the next query — so queries sharpen as understanding compounds."}]]}],["$","div","3",{"children":[["$","dt",null,{"children":"Checkable citations, not vibes with URLs"}],["$","dd",null,{"children":"Workers persist atomic claims each paired with source, quote, confidence and date, so contradictions are visible and the report can only say what the store backs."}]]}],["$","div","4",{"children":[["$","dt",null,{"children":"Know when to stop, and bound the cost"}],["$","dd",null,{"children":"Between rounds the lead audits coverage against the plan and dispatches follow-ups only for real gaps, inside a hard budget of rounds, tokens, dollars and wall-clock."}]]}],["$","div","5",{"children":[["$","dt",null,{"children":"The final report stays honest"}],["$","dd",null,{"children":"A separate citation check re-reads each cited source with one narrow question — does it support the sentence? — cutting or re-researching unsupported claims."}]]}]]}],["$","dl",null,{"lang":"en","children":[["$","div","0",{"children":[["$","dt",null,{"children":"A lead that decomposes first over start searching immediately"}],["$","dd",null,{"children":"Unplanned search is a random walk that burns the budget on the first interesting thread. The plan is the rubric — without it you can’t detect gaps, parallelize, or know when you’re done."}]]}],["$","div","1",{"children":[["$","dt",null,{"children":"Parallel sub-researchers, isolated contexts over one agent with all sub-questions in a shared context"}],["$","dd",null,{"children":"A shared window lets sub-questions contaminate each other — pricing pages distract benchmark reasoning — and overflows before coverage. Isolation buys quality; fan-out buys speed."}]]}],["$","div","2",{"children":[["$","dt",null,{"children":"Atomic claims paired with sources over full text (or a vibe summary per source)"}],["$","dd",null,{"children":"Raw text buries the claims and floods attention; a per-source summary loses the claim-to-source pairing. Pairing every claim with its receipt at write time is what makes verification possible at read time."}]]}],["$","div","3",{"children":[["$","dt",null,{"children":"Gap-driven iteration under a hard budget over a fixed number of searches"}],["$","dd",null,{"children":"Question difficulty varies wildly, so a fixed count starves hard questions and gold-plates easy ones, and \"stop when no new pages\" never terminates. Auditing coverage plus a budget ceiling ends the endless."}]]}],"$L36"]}]]}]
+32:["$","details",null,{"children":[["$","summary",null,{"children":"Jak návrh vysvětlit na pohovoru"}],["$","dl",null,{"lang":"en","children":[["$","div","0",{"children":[["$","dt",null,{"children":"Pin down what we owe at the end"}],["$","dd",null,{"children":"I'd start by settling what the user gets handed, because that decides the shape. They don't want a page that probably contains the answer; they want a recommendation they can act on, with every sentence checkable against something we read. That isn't a search problem with more steps. The unit of work isn't a query; it's a question that has to be broken up, chased down several lanes at once, then defended. So what I'd draw is a small research organisation: something that plans, workers who dig, a place the findings live, and a pass at the end that tries to knock the report over."}]]}],["$","div","1",{"children":[["$","dt",null,{"children":"A lead that writes the plan down first"}],["$","dd",null,{"children":"The first component is a lead agent, and the first thing it does is not search. It reads the question and sets out what a defensible answer would have to cover — in writing, before we spend a token, for two reasons. It's the only thing the rest of the run can be measured against, and it's the cheapest moment in the system to be wrong: a bad plan costs seconds now and the whole budget later. Skip it and the agent follows the first promising thread and stops when it runs out of room, and I can't tell a finished report from an abandoned one."}]]}],["$","div","2",{"children":[["$","dt",null,{"children":"One worker per lane, each in its own head"}],["$","dd",null,{"children":"Then the lead hands each of those out to its own worker, with its own fresh context, and they run at the same time. If I'm pushed on why not one context, my answer isn't mainly speed. One window holding every lane ends up with each lane's material tugging at the reasoning on the others, and it fills well before the question is answered. Doing them one after another has the same problem more slowly: by the fourth lane the window still carries everything the first three read. What comes back up is what a worker concluded; the reading stays down in the lane."}]]}],["$","div","3",{"children":[["$","dt",null,{"children":"Inside a lane: search, open it, read it"}],["$","dd",null,{"children":"Inside one lane it's a loop. Search, decide which results are worth opening, actually open and read them, write down what they claim, and let that shape the next query. The reading is what I'd defend hardest — it's the difference between this and a summariser, because the number that settles the question is usually several links in, inside a document the first query never returned. I wouldn't fix that by pulling in a big pile of pages at once, because that relocates the problem into the window. Each source is read and reduced to claims before the next one is fetched."}]]}],["$","div","4",{"children":[["$","dt",null,{"children":"Claims with receipts, written at the time"}],["$","dd",null,{"children":"What every worker writes goes to one shared store, the piece I'd spend the most time on. A row is one claim, its source, the words in that source that carry it, how directly the source says it, and when. Full text would be storing what nobody re-reads. One summary per source is worse: it throws away which sentence of ours rests on which source, and that link is what I need later. Then two sources disagreeing show up as two rows side by side, and the report gets a hard edge: it can say what the rows carry, nothing past it."}]]}],"$L37","$L38","$L39","$L3a"]}]]}]
+33:["$","details",null,{"children":[["$","summary",null,{"children":["Otázky k procvičení"," · ",5]}],[["$","$L3b","0",{"question":{"q":"Why do sub-researchers get isolated contexts?","o":["Cheaper API calls","So each lane’s deep reading never crowds out another’s — context hygiene plus parallel speed","Security requirements"],"a":1,"w":"Isolation is the \"isolate\" operation of context engineering: one sub-question’s material per window, distilled findings upward."},"practice":true}],["$","$L3b","1",{"question":{"q":"What lives in the evidence store?","o":["Atomic claims paired with their exact sources, confidence and dates","One summary per website","Full text of every page read"],"a":0,"w":"Claim-source pairing at write time is what makes citations checkable at ship time."},"practice":true}],["$","$L3b","2",{"question":{"q":"When does the research loop stop?","o":["After exactly ten searches","When no new pages turn up","When the lead’s coverage audit finds no real gaps — or the hard budget runs out"],"a":2,"w":"Gap-driven iteration measures coverage against the plan; the depth budget caps rounds, tokens and dollars regardless."},"practice":true}],["$","$L3b","3",{"question":{"q":"The citation-verification pass exists because…","o":["Users click links","Claims drift during writing — a separate narrow check confirms each source supports its sentence","It improves SEO"],"a":1,"w":"Generation optimizes coherence, not truth. Fresh-context verification of each claim-citation pair is what keeps the report honest."},"practice":true}],["$","$L3b","4",{"question":{"q":"One sub-researcher chases a rabbit hole while other lanes stay thin. What corrects it?","o":["The lead audits spend per lane and reallocates the depth budget away from diminishing-returns lanes toward starved ones","The sub-researcher with the most sources wins","Nothing — more research is always better"],"a":0,"w":"The depth budget is a fairness mechanism across sub-questions, not just a global ceiling — coverage audits catch a lane consuming budget without proportional findings."},"practice":true}]]]}]
+34:["$","details",null,{"children":[["$","summary",null,{"children":"Hlavní principy a pojmy"}],["$","ul",null,{"lang":"en","children":[["$","li","0",{"children":"Decompose first — the plan is the rubric everything audits against"}],["$","li","1",{"children":"Sub-researchers — parallel lanes, isolated contexts, findings up"}],["$","li","2",{"children":"Search-read-note — iterate; reading documents is the moat"}],["$","li","3",{"children":"Evidence store — atomic claims paired with sources, always"}],["$","li","4",{"children":"Gap-driven rounds — audit coverage, follow up only real gaps"}],["$","li","5",{"children":"Depth budget — rounds/tokens/$ ceilings end the endless"}],["$","li","6",{"children":"Synthesis = rendering — the report is a view over the evidence"}],["$","li","7",{"children":"Citation check — every claim re-verified against its source"}]]}],["$","dl",null,{"lang":"en","children":[["$","div","0",{"children":[["$","dt",null,{"children":"How to read this"}],["$","dd",null,{"children":"Each step opens with a real design decision — make the call before seeing what ships. Watch the crew grow, hover any box, replay the flow. At the end, poison a source and watch the hygiene machinery fight back. Hit Begin."}]]}],["$","div","1",{"children":[["$","dt",null,{"children":"Decompose, then search"}],["$","dd",null,{"children":"The plan is the rubric. Without it you can't detect gaps, can't parallelize, and can't know when you're done. With it, research becomes a coverage problem — and coverage problems are engineerable."}]]}],["$","div","2",{"children":[["$","dt",null,{"children":"Isolation as quality control"}],["$","dd",null,{"children":"Sub-agents aren't just parallelism — they're context hygiene. Each window holds one question's material, so depth in one lane never crowds out another. The lead reads conclusions, not raw research."}]]}],["$","div","3",{"children":[["$","dt",null,{"children":"Reading is the moat"}],["$","dd",null,{"children":"The difference between shallow and deep research agents is literally whether they open the documents. Snippet-skimmers plateau at page-one consensus; readers find the primary source three links deep."}]]}],["$","div","4",{"children":[["$","dt",null,{"children":"Claims + sources, atomically"}],["$","dd",null,{"children":"Pairing every claim with its receipt at write time is what makes verification possible at read time. Break the pairing anywhere and citations degrade into vibes with URLs attached."}]]}],["$","div","5",{"children":[["$","dt",null,{"children":"Diminishing returns are measurable"}],["$","dd",null,{"children":"Round one moves the report enormously; round four barely. Auditing coverage between rounds turns \"when to stop\" from a feeling into a measurement — and the budget makes overruns impossible, not just unlikely."}]]}],["$","div","6",{"children":[["$","dt",null,{"children":"Reports are renderings"}],["$","dd",null,{"children":"Treat the report as a view over the evidence database, not a creative act. Anything the store can’t support doesn’t belong on the page — which is exactly what makes the next step enforceable."}]]}],["$","div","7",{"children":[["$","dt",null,{"children":"Verification is a separate job"}],["$","dd",null,{"children":"Generation optimizes for coherence; verification optimizes for truth. Splitting them — different pass, clean context, one narrow question at a time — is the same generator-verifier gap that powers every serious eval pipeline."}]]}]]}]]}]
+3d:T4b3f,# Deduplicating research findings by CLAIM instead of by URL, and counting
+# corroboration by ORIGIN instead of by source. A fetch cache keyed by URL
+# (step 3) stops the agent paying twice for the same page; it says nothing about
+# the same claim arriving from five different pages. This file runs one ranked
+# candidate queue twice under one fetch budget - once deduping by URL, once by
+# normalized claim - then counts corroboration over the URL run's own rows two
+# ways. Every number below is computed from the corpus, not quoted.
+import re
+
+BUDGET = 14      # <- change this first. At 20 both runs hold the same 13 claims.
+SATURATION = 2   # consecutive fetches whose claim we already held before a lane is demoted
+
+LANES = ("benchmarks", "pricing", "operations", "ecosystem")
+
+# --- the claim normalizer -------------------------------------------------
+# HONEST SIMPLIFICATION: a real pipeline extracts the atomic claim of step 4
+# with a model call, which returns (entity, metric, value, qualifier, polarity)
+# and can read an attribution anywhere in the prose. This stand-in is a
+# deterministic parser over the same shape: it canonicalizes units, magnitudes
+# and price forms and drops hedges ("roughly", "comes in at"), so "12 ms at 10M
+# vectors" and "roughly 12ms when serving 10 million vectors" land on one key.
+# It is NOT a bag of words. Three things it does that sorted-token matching
+# cannot, each of which is a way a real extractor gets a claim WRONG:
+#   1. entity and metric are named fields, so "Qdrant p99 12ms" and "Pinecone
+#      p99 12ms" never collapse into one another;
+#   2. the entity is bound inside the CLAUSE that carries the metric, so
+#      "Unlike Qdrant, Pinecone p99 latency is 31 ms" keys to pinecone. Taking
+#      the first entity in the sentence would have keyed it to qdrant - and
+#      landed it on top of a genuine Qdrant measurement, manufacturing a
+#      corroboration out of a comparison;
+#   3. the key carries POLARITY, so a page refuting the number does not key
+#      identically to a page asserting it. Without that field a refutation is
+#      counted as a corroborating source AND as an extra independent origin,
+#      which inverts the finding this file exists to print.
+# What it still does NOT do, stated rather than hidden: if the metric's clause
+# names no entity but the sentence names two ("Pinecone is slower than Qdrant:
+# p99 latency is 31 ms"), it drops the claim to None rather than guess.
+ENTITIES = ("qdrant", "milvus", "pinecone", "weaviate", "pgvector")
+
+# Longest phrase first, so "p99 latency" wins over a bare "latency" and "costs"
+# is never read as the shorter "cost" sitting inside it.
+METRICS = (
+    ("p99 latency", "p99_latency"),
+    ("client libraries", "client_libraries"),
+    ("cold start", "cold_start"),
+    ("uptime", "uptime"),
+    ("recall", "recall"),
+    ("costs", "monthly_cost"),
+    ("cost", "monthly_cost"),
+)
+SCALES = {"k": 1000, "thousand": 1000, "m": 1000000, "million": 1000000}
+UNITS = {"ms": "ms", "millisecond": "ms", "milliseconds": "ms",
+         "s": "s", "sec": "s", "second": "s", "seconds": "s"}
+NEGATIONS = {"not", "never", "isn't", "aren't", "doesn't", "no"}
+ATTRIB = ("as reported by", "according to", "reported by", "per", "via")
+
+
+def _tokens(text):
+    out = []
+    for raw in text.lower().split():
+        t = raw.strip(".,:;!?()\"'")
+        if t.endswith("'s"):
+            t = t[:-2]
+        if t:
+            out.append(t)
+    return out
+
+
+def _clauses(text):
+    # A sentence is read clause by clause so the entity, the value and the
+    # magnitude all come from the SAME clause as the metric. This is what stops
+    # a comparative sentence binding its number to the entity it is compared
+    # against; it also drops the "according to X" prefix out of the claim.
+    return [_tokens(seg) for seg in re.split(r"[,;:]", text)]
+
+
+def _metric(toks):
+    padded = " " + " ".join(toks) + " "
+    for phrase, name in METRICS:
+        if " " + phrase + " " in padded:
+            return name
+    return None
+
+
+def _scale(toks):
+    # "10M vectors" / "10 million vectors" -> 10000000. The tokens that spelled
+    # the magnitude are returned so the value scan below cannot mistake the 10
+    # in "at 10 million vectors" for the measurement itself.
+    for i, t in enumerate(toks):
+        m = re.match(r"^(\d+)(k|m)$", t)
+        if m:
+            return int(m.group(1)) * SCALES[m.group(2)], {i}
+        if t.isdigit() and i + 1 < len(toks) and toks[i + 1] in SCALES:
+            return int(t) * SCALES[toks[i + 1]], {i, i + 1}
+    return None, set()
+
+
+def _value(toks):
+    for i, t in enumerate(toks):
+        # "$70 per month", "$70/mo" and "$70/month" are the same price, so all
+        # three normalize to "$70/mo" rather than one of them silently failing
+        # to parse and taking the whole claim down with it.
+        m = re.match(r"^\$(\d+(?:\.\d+)?)/(mo|month|months)$", t)
+        if m:
+            return "$" + m.group(1) + "/mo"
+        if re.match(r"^\$\d+(\.\d+)?$", t):
+            return t + "/mo" if set(toks[i + 1:i + 3]) & {"month", "mo"} else t
+        if re.match(r"^\d+(\.\d+)?%$", t):
+            return t
+        m = re.match(r"^(\d+(?:\.\d+)?)([a-z]+)?$", t)
+        if m:
+            num, unit = m.group(1), m.group(2)
+            if unit is None and i + 1 < len(toks) and toks[i + 1] in UNITS:
+                return num + UNITS[toks[i + 1]]   # "12 ms"
+            if unit in UNITS:
+                return num + UNITS[unit]          # "12ms"
+            if unit is None:
+                return num                        # "0.82", "9"
+    return None
+
+
+def claim_key(text):
+    """STEP 1 - one sentence -> one atomic claim, or None if it carries none.
+    None is the ORDINARY case: most prose on a fetched page states no atomic,
+    checkable claim, so every caller has to handle it."""
+    clauses = _clauses(text)
+    for toks in clauses:
+        metric = _metric(toks)
+        if metric:
+            break
+    else:
+        return None
+    # The entity comes from the metric's own clause. Only if that clause names
+    # none do we widen to the sentence - and then only when the sentence names
+    # exactly one, so an ambiguous comparison drops rather than mis-binds.
+    ents = sorted({t for t in toks if t in ENTITIES})
+    if not ents:
+        ents = sorted({t for c in clauses for t in c if t in ENTITIES})
+    if len(ents) != 1:
+        return None
+    scale, used = _scale(toks)
+    value = _value([t for i, t in enumerate(toks) if i not in used])
+    if not value:
+        return None
+    polarity = "not" if NEGATIONS & set(toks) else "is"
+    return (ents[0], metric, value, scale, polarity)
+
+
+def attributed_to(text):
+    """STEP 2a - lineage signal one: the source names where it got the number.
+    Real research prose does this constantly, and it is the cheapest independence
+    signal there is. Only a leading attribution is read here; a model extractor
+    finds it mid-sentence too."""
+    low = " ".join(_tokens(text))
+    for phrase in ATTRIB:
+        if low.startswith(phrase + " "):
+            nxt = low[len(phrase) + 1:].split(" ")[0]
+            if "." in nxt:
+                return nxt
+    return None
+
+
+def wording(text):
+    """STEP 2b - lineage signal two: the sentence with any attribution prefix
+    removed. Content farms paste the sentence and drop the credit, so stripping
+    the prefix is exactly what makes the copy-paste visible."""
+    low = " ".join(_tokens(text))
+    for phrase in ATTRIB:
+        if low.startswith(phrase + " "):
+            rest = low[len(phrase) + 1:].split(" ", 1)
+            if "." in rest[0] and len(rest) > 1:
+                low = rest[1]
+            break
+    return low
+
+
+def domain_of(url):
+    return url.split("/")[0]
+
+
+# --- the corpus -----------------------------------------------------------
+# One question ("which vector database should we bet on"), decomposed into the
+# four lanes of step 1. `traces_to` is the TRUE original of each claim and is
+# read by nothing except the audit at the bottom of this file.
+#
+# The ranking is a realistic pathology, not a stacked deck: a much-quoted
+# benchmark number gets restated on high-traffic sites that outrank the lab that
+# measured it, so the redundancy clusters at the top of one lane. Two limits of
+# that setup, measured and stated rather than argued away:
+#   - the saving needs the redundancy to fall INSIDE the budget window. Keep
+#     every row and move the benchmarks block to ranks 10-20: same rows, same
+#     clustering, same budget, and the gap collapses to +0 claims / +0 lanes,
+#     because the URL run never reaches the copies either. A syndicated cluster
+#     the agent never gets to costs it nothing, which is correct, and is why the
+#     headline is a budget-window quantity rather than a constant.
+#   - redundancy spread evenly over four lanes would trip the consecutive-miss
+#     rule later or not at all; this run does not measure that case.
+# What the gap does NOT depend on: corpus size (duplicate every row, 20 -> 40,
+# and it holds at +2 claims / +2 lanes) or a tuned constant (add five more
+# restatements and it widens to +7 / +3). That is the signature of a mechanism,
+# not of a stacked deck.
+def _d(lane, url, text, traces_to=None):
+    return {"lane": lane, "url": url, "text": text, "traces_to": traces_to or domain_of(url)}
+
+CANDIDATES = [
+    # benchmarks - one lab measured two numbers; five other pages restate them.
+    _d("benchmarks", "devnews.io/qdrant-p99",
+       "According to bench-lab.org, Qdrant's p99 latency comes in at 12 ms with 10 million vectors.",
+       "bench-lab.org"),
+    # Not every fetched page yields a claim. A methodology note is a perfectly
+    # ordinary thing to rank second in a benchmarks lane and carries no number.
+    _d("benchmarks", "bench-lab.org/method",
+       "This note explains how bench-lab.org measures p99 latency across engines."),
+    _d("benchmarks", "vectorwire.example/vdb-explainer",
+       "Every vendor in this space will tell you their engine is the fastest one."),
+    _d("benchmarks", "vectorwire.example/qdrant-speed",
+       "Qdrant clocks a p99 latency of roughly 12ms when serving 10 million vectors.",
+       "bench-lab.org"),
+    _d("benchmarks", "techdaily.example/vector-recall",
+       "According to bench-lab.org, Milvus recall is 0.82 at 10M vectors.",
+       "bench-lab.org"),
+    _d("benchmarks", "bench-lab.org/vdb-2026",
+       "Qdrant p99 latency is 12 ms at 10M vectors."),
+    _d("benchmarks", "feedbot.example/v/551",
+       "Milvus recall is 0.82 at 10M vectors.",
+       "bench-lab.org"),
+    _d("benchmarks", "bench-lab.org/recall-2026",
+       "Milvus recall is 0.82 at 10M vectors."),
+    _d("benchmarks", "aggregator.example/f/8812",
+       "Qdrant p99 latency is 12 ms at 10M vectors.",
+       "bench-lab.org"),
+    # A page that REFUTES the most-restated number in the lane.
+    _d("benchmarks", "vdbskeptic.example/qdrant-rerun",
+       "Qdrant p99 latency is not 12 ms at 10M vectors; our rerun puts it far higher."),
+    _d("benchmarks", "vectorbench.dev/pinecone-bench",
+       "Pinecone p99 latency is 31 ms at 10M vectors."),
+    # pricing
+    _d("pricing", "pinecone.io/pricing", "Pinecone costs $70 per month on the standard plan."),
+    _d("pricing", "qdrant.tech/pricing", "Qdrant Cloud costs $25 per month on the starter plan."),
+    _d("pricing", "weaviate.io/pricing", "Weaviate costs $95/mo on the standard plan."),
+    # operations
+    _d("operations", "status.milvus.io/history", "Milvus reported 99.9% uptime over the last quarter."),
+    _d("operations", "qdrant.tech/docs/cold-start", "Qdrant cold start takes 8 s on a warm image."),
+    _d("operations", "status.pinecone.io/history", "Pinecone reported 99.95% uptime over the last quarter."),
+    # ecosystem
+    _d("ecosystem", "qdrant.tech/docs/clients", "Qdrant ships 9 official client libraries."),
+    _d("ecosystem", "weaviate.io/docs/clients", "Weaviate ships 6 official client libraries."),
+    _d("ecosystem", "milvus.io/docs/clients", "Milvus ships 11 official client libraries."),
+]
+
+
+def research(mode, budget):
+    """STEP 3 - the same scheduler, the same queue, the same budget, run twice.
+    The ONLY difference is what "we already have this" means:
+      mode='url'    a fetch is redundant only if the URL was fetched before, so
+                    no fetch is ever redundant and no lane ever saturates.
+      mode='claim'  a fetch is redundant if its claim is already in the store,
+                    which is the signal - and the only signal - that a lane has
+                    stopped paying. Two in a row and the lane is demoted.
+    Note the ordering: a copy fetched before the original makes the ORIGINAL the
+    redundant one. The store does not care which page said it first."""
+    store, fetched, seen_urls, taken = {}, [], set(), set()
+    misses = {lane: 0 for lane in LANES}
+    demoted, redundant, noclaim = set(), 0, 0
+
+    while len(fetched) < budget:
+        pick = None
+        # Highest-ranked candidate from a live lane; if every live lane is
+        # exhausted, fall back to the demoted ones rather than leave budget
+        # unspent. Demotion is a reordering, not a delete.
+        for allow_demoted in (False, True):
+            for i, d in enumerate(CANDIDATES):
+                if i in taken or d["url"] in seen_urls:
+                    continue
+                if not allow_demoted and mode == "claim" and d["lane"] in demoted:
+                    continue
+                pick = i
+                break
+            if pick is not None:
+                break
+        if pick is None:
+            break
+
+        doc = CANDIDATES[pick]
+        taken.add(pick)
+        seen_urls.add(doc["url"])
+        fetched.append(pick)
+
+        key = claim_key(doc["text"])
+        if key is None:
+            # A page the extractor cannot key is NEUTRAL, and this is the most
+            # ordinary input in the queue. It never enters the store - keying it
+            # under None would make the second claimless page a "duplicate" of
+            # the first - it is not counted as a re-read, and it does not touch
+            # the saturation counter in either direction. So prose can never
+            # demote a lane: the only thing that can is a claim we already hold,
+            # which is precisely the thing being argued for.
+            noclaim += 1
+            continue
+        if key in store:
+            # Counted in BOTH runs with the same normalizer so the columns are
+            # comparable - but the URL run cannot see this number about itself.
+            # That blindness is the whole finding, not a detail of the toy.
+            redundant += 1
+            misses[doc["lane"]] += 1
+            if mode == "claim" and misses[doc["lane"]] >= SATURATION:
+                demoted.add(doc["lane"])
+        else:
+            misses[doc["lane"]] = 0
+        store.setdefault(key, []).append(pick)
+
+    lanes_hit = {CANDIDATES[i]["lane"] for rows in store.values() for i in rows}
+    return {"mode": mode, "fetches": len(fetched), "redundant": redundant,
+            "noclaim": noclaim, "store": store, "lanes": len(lanes_hit)}
+
+
+def origins(rows):
+    """STEP 4 - independent origins behind one claim, by union-find over DOMAINS.
+    Two domains join when one attributes the other, or when their sentences are
+    identical once the attribution prefix is stripped. Two pages from the same
+    domain are one node for free, which is correct: a site quoting itself is not
+    a second measurement."""
+    parent = {}
+
+    def find(x):
+        parent.setdefault(x, x)
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[ra] = rb
+
+    for i in rows:
+        dom = domain_of(CANDIDATES[i]["url"])
+        find(dom)
+        named = attributed_to(CANDIDATES[i]["text"])
+        if named:
+            union(dom, named)
+    for a in rows:
+        for b in rows:
+            if a < b and wording(CANDIDATES[a]["text"]) == wording(CANDIDATES[b]["text"]):
+                union(domain_of(CANDIDATES[a]["url"]), domain_of(CANDIDATES[b]["url"]))
+    return len({find(x) for x in sorted(parent)})
+
+
+def label(key):
+    entity, metric, value, scale, polarity = key
+    neg = "NOT " if polarity == "not" else ""
+    return "%s %s %s%s" % (entity, metric, neg, value) + (" @%d" % scale if scale else "")
+
+
+URL_RUN = research("url", BUDGET)
+CLAIM_RUN = research("claim", BUDGET)
+# Corroboration counted over the URL run's OWN rows, so the two counting rules
+# are compared on identical evidence and the scheduling difference above cannot
+# leak into this table.
+ORIGINS = {k: origins(rows) for k, rows in URL_RUN["store"].items()}
+REPORTED = sorted((k for k, rows in URL_RUN["store"].items()
+                   if len(rows) > 1 or k[4] == "not"), key=label)
+
+print("%d candidate sources, %d lanes, budget %d fetches - a lane is demoted after %d consecutive re-reads"
+      % (len(CANDIDATES), len(LANES), BUDGET, SATURATION))
+print()
+print("%-16s %8s %10s %9s %16s %14s"
+      % ("dedupe by", "fetches", "re-reads", "no claim", "distinct claims", "lanes covered"))
+for run in (URL_RUN, CLAIM_RUN):
+    print("%-16s %8d %10s %9d %16d %14s"
+          % (run["mode"], run["fetches"], "%d of %d" % (run["redundant"], run["fetches"]),
+             run["noclaim"], len(run["store"]), "%d of %d" % (run["lanes"], len(LANES))))
+print()
+print("corroboration over the same %d rows the URL run collected:" % URL_RUN["fetches"])
+print("  %-38s %8s %8s   %s" % ("claim", "sources", "origins", "reads as"))
+for key in REPORTED:
+    n, o = len(URL_RUN["store"][key]), ORIGINS[key]
+    reads = ("refutes the row above - polarity keeps it out" if key[4] == "not"
+             else "corroborated" if o > 1 else "single-origin - verify (step 7)")
+    print("  %-38s %8d %8d   %s" % (label(key), n, o, reads))
+print()
+wrong = [(k, ORIGINS[k], len({CANDIDATES[i]["traces_to"] for i in URL_RUN["store"][k]}))
+         for k in REPORTED]
+if any(c != t for _, c, t in wrong):
+    print("audit against the corpus's true lineage, which nothing above reads:")
+for key, counted, truth in wrong:
+    if counted == truth:
+        continue
+    escapee = [domain_of(CANDIDATES[i]["url"]) for i in URL_RUN["store"][key]
+               if not attributed_to(CANDIDATES[i]["text"])
+               and all(wording(CANDIDATES[i]["text"]) != wording(CANDIDATES[j]["text"])
+                       for j in URL_RUN["store"][key] if j != i)]
+    print("  %s counted %d origins, truth is %d." % (label(key), counted, truth))
+    print("  %s restated the number in its own words and named nobody, so" % ", ".join(escapee))
+    print("  neither signal reaches it. Paraphrase is the residual, printed not hidden.")
+
+# The demoted lane is a real cost, not a free win: 'pinecone p99_latency 31ms'
+# sits behind five restatements, and the claim run never comes back for it.
+# Demotion trades deep originals for lanes of coverage.
+missing = sorted(set(URL_RUN["store"]) - set(CLAIM_RUN["store"]), key=label)
+print()
+print("the cost of demoting a lane: the claim run never comes back for %s."
+      % ", ".join(label(k) for k in missing))35:["$","details","0",{"children":[["$","summary",null,{"children":["Cvičení v Pythonu",""," · ",["$","span",null,{"lang":"en","children":"The three sources that are one source"}]]}],["$","p",null,{"lang":"en","children":"A research agent works a ranked queue of candidate sources under a fixed fetch budget, and a lot of that queue is the same claim restated — plus a lot of prose carrying no claim at all. This file runs the same queue, scheduler and budget twice — deduping by URL, then by normalized claim — prints what each run holds when the budget runs out, then counts corroboration over the URL run's own rows both ways. Change BUDGET at the top, hit Run, and watch the gap open and close."}],["$","ol",null,{"lang":"en","className":"reader_notes__zl6PM","children":[["$","li","0",{"children":"The fetch cache of step 3 is keyed by URL, so it pays for each page once — and the four pages carrying one benchmark number are four different pages. Same 14 fetches: 7 distinct claims deduping by URL, 9 deduping by claim."}],["$","li","1",{"children":"Claim dedupe is also the only signal that a lane has stopped paying: by URL, no fetch is ever redundant, so no lane can ever saturate. Two consecutive re-reads demote the benchmarks lane and the budget flows to the thin ones step 5's coverage audit is looking for — 2 of 4 lanes covered becomes 4 of 4."}],["$","li","2",{"children":"Two of the 14 rows are ordinary prose with no extractable claim. They are counted in their own column and are neutral: not a re-read, not a new claim, and they never touch the saturation counter — so only a duplicate claim can ever demote a lane."}],["$","li","3",{"children":"Over the same 14 rows, counting sources says a Milvus recall figure is backed by 3. Counting independent origins says 1 — two of them attribute the third or paste its sentence verbatim. That is why confidence belongs on the claim-source relation (step 4), not on a row count. A 4th row refutes the Qdrant latency figure, and only the polarity field in the key keeps it from being filed as a corroborating source."}],["$","li","4",{"children":"The residual is printed rather than hidden: one page restated the latency figure in its own words and credited nobody, so it still counts as a second origin. Neither signal — attribution, nor identical wording — reaches a paraphrase."}]]}],["$","div",null,{"className":"reader_exampleCode__LFL7J","children":[["$","$L3c",null,{"lang":"cs"}],["$","pre",null,{"tabIndex":0,"lang":"en","aria-label":"The three sources that are one source","children":["$","code",null,{"children":"$3d"}]}]]}],"$L3e"]}]
+36:["$","div","4",{"children":[["$","dt",null,{"children":"An independent citation-verification pass over trusting citations because they came from the evidence store"}],["$","dd",null,{"children":"Claims drift during writing — numbers rounded, hedges dropped, \"one benchmark shows\" becomes \"benchmarks show.\" A fresh-context check of each claim-citation pair catches the last-mile leak a self-grade won’t."}]]}]
+37:["$","div","5",{"children":[["$","dt",null,{"children":"Deciding the run is over"}],["$","dd",null,{"children":"Stopping needs a rule, and the two obvious ones are both wrong. Run until nothing new turns up and you never stop. Fix the number of searches and you spend the same on a question that's nearly answered and one that isn't. So between rounds the lead takes the plan back over the store and decides, lane by lane, whether it has enough, too little, or a real conflict, then sends another round only where there's a hole worth paying for. Over that sits a ceiling on rounds, tokens, money and wall-clock: the audit picks where the next spend goes, the ceiling guarantees a last round."}]]}]
+38:["$","div","6",{"children":[["$","dt",null,{"children":"Write the report off the store"}],["$","dd",null,{"children":"The report gets written from those rows rather than the model's recollection of the run, section at a time, so no one generation holds the whole store. Where two sources genuinely disagree I'd show both with their dates instead of splitting the difference into a number nobody measured — an average reads more confident than either source deserves. Sections written separately need a pass over the seams, and that pass gets one rule: it can cut and rewrite, it can't introduce a sentence. Anything it adds arrives with nothing behind it."}]]}]
+39:["$","div","7",{"children":[["$","dt",null,{"children":"Then try to knock it over"}],["$","dd",null,{"children":"Then I wouldn't ship it. I'd run one more pass over every cited sentence, in a clean context, asking one narrow thing: does this source hold this sentence up? It has to be separate, because the model that wrote the sentence still holds the context that produced it and will wave its own work through. What I'm hunting is small movement between the row and the sentence — a figure tidied up, a qualifier dropped, one study becoming the literature. Whatever fails gets cut, weakened, or sent back for another round, and only then does it go out."}]]}]
+3a:["$","div","8",{"children":[["$","dt",null,{"children":"Close on the trade-off"}],["$","dd",null,{"children":"So the trade-off I'd name is cost against trust. Separate contexts per lane, opening documents instead of skimming results, and a check on every citation all cost more than one agent with a search tool. That difference is the price of a report somebody can act on rather than re-verify. With more time I'd push on two things. The sources we can't reach — internal docs, anything behind a login — which is more a permissions problem than a research one. And how we'd evaluate it at all: a set of questions where we already know what a complete answer covers, so we can find out whether the coverage audit ever catches a dimension the plan missed, or only confirms what the plan thought of."}]]}]
+3e:["$","a",null,{"href":"https://vibeengines.com/ai-system-design/deep-research-agent-system-design","target":"_blank","rel":"noopener noreferrer","children":["Spustit cvičení na Vibe Engines"," ↗"]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#000000","media":"(prefers-color-scheme: dark)"}],["$","meta","3",{"name":"theme-color","content":"#f5f5f7","media":"(prefers-color-scheme: light)"}]]
+3f:I[6869,[],"IconMark"]
+15:[["$","title","0",{"children":"Agent pro hloubkové rešerše · AI engineering | Martin Švanda"}],["$","meta","1",{"name":"description","content":"Vedoucí agent rozdělí téma mezi další agenty. Porovná jejich poznámky, zadá pátrání po chybějících informacích a při psaní zprávy prověří citace."}],["$","meta","2",{"name":"application-name","content":"Martin Švanda — AI Systems Architect & Technical Lead"}],["$","link","3",{"rel":"author","href":"https://svanda.tech"}],["$","meta","4",{"name":"author","content":"Martin Švanda"}],["$","link","5",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"generator","content":"Next.js"}],["$","meta","7",{"name":"keywords","content":"Martin Švanda,portfolio,AgenticDev,AI,LLM,Praut,CTO,softwarová architektura"}],["$","meta","8",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","9",{"name":"creator","content":"Martin Švanda"}],["$","meta","10",{"name":"publisher","content":"Martin Švanda"}],["$","meta","11",{"name":"robots","content":"index, follow"}],["$","meta","12",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","13",{"name":"category","content":"technologie"}],["$","meta","14",{"name":"classification","content":"Profesní portfolio"}],["$","link","15",{"rel":"canonical","href":"https://svanda.tech/engineering/deep-research-agent-system-design/"}],["$","link","16",{"rel":"alternate","hrefLang":"cs","href":"https://svanda.tech/engineering/deep-research-agent-system-design/"}],["$","link","17",{"rel":"alternate","hrefLang":"en","href":"https://svanda.tech/en/engineering/deep-research-agent-system-design/"}],["$","meta","18",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","19",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","20",{"name":"apple-mobile-web-app-title","content":"Martin Švanda — AI Systems Architect & Technical Lead"}],["$","meta","21",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","22",{"property":"og:title","content":"Agent pro hloubkové rešerše · AI engineering"}],["$","meta","23",{"property":"og:description","content":"Vedoucí agent rozdělí téma mezi další agenty. Porovná jejich poznámky, zadá pátrání po chybějících informacích a při psaní zprávy prověří citace."}],["$","meta","24",{"property":"og:url","content":"https://svanda.tech/engineering/deep-research-agent-system-design/"}],["$","meta","25",{"property":"og:site_name","content":"Martin Švanda — AI Systems Architect & Technical Lead"}],["$","meta","26",{"property":"og:locale","content":"cs_CZ"}],["$","meta","27",{"property":"og:image","content":"https://svanda.tech/portfolio-og.png"}],["$","meta","28",{"property":"og:image:width","content":"1920"}],["$","meta","29",{"property":"og:image:height","content":"1080"}],["$","meta","30",{"property":"og:image:alt","content":"Martin Švanda — AI a LLM systémy, softwarová architektura"}],["$","meta","31",{"property":"og:type","content":"website"}],["$","meta","32",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","33",{"name":"twitter:title","content":"Agent pro hloubkové rešerše · AI engineering"}],["$","meta","34",{"name":"twitter:description","content":"Vedoucí agent rozdělí téma mezi další agenty. Porovná jejich poznámky, zadá pátrání po chybějících informacích a při psaní zprávy prověří citace."}],["$","meta","35",{"name":"twitter:image","content":"https://svanda.tech/portfolio-og.png"}],["$","meta","36",{"name":"twitter:image:alt","content":"Martin Švanda — AI a LLM systémy, softwarová architektura"}],["$","meta","37",{"name":"twitter:image:width","content":"1920"}],["$","meta","38",{"name":"twitter:image:height","content":"1080"}],["$","link","39",{"rel":"shortcut icon","href":"/favicon-ms.svg"}],["$","link","40",{"rel":"icon","href":"/favicon-ms.svg"}],["$","$L3f","41",{}]]
+1e:null

@@ -1,0 +1,613 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+f:"ViewportBoundary"
+10:I[484,[],"$f"]
+12:"MetadataBoundary"
+13:I[484,[],"$12"]
+14:"$Sreact.suspense"
+16:I[7123,[],"default",1]
+:HL["/_next/static/css/0ce35806fcc2d0a7.css","style"]
+:HL["/_next/static/css/c565dd09cb6e2c9e.css","style"]
+:HL["/_next/static/css/c3565fca780153a7.css","style"]
+4:X
+6:T5a0,[{"@context":"https://schema.org","@type":"WebSite","@id":"https://svanda.tech/#website","name":"Martin Švanda — AI Systems Architect & Technical Lead","url":"https://svanda.tech/","description":"Propojuji hlasové asistenty s firemními systémy. U agentů řeším, kdo smí převzít úkol a jak bezpečně pokračovat po výpadku.","inLanguage":"cs","author":{"@id":"https://svanda.tech/#person"}},{"@context":"https://schema.org","@type":"Person","@id":"https://svanda.tech/#person","name":"Martin Švanda","url":"https://svanda.tech","email":"mailto:martin@svanda.tech","image":"https://svanda.tech/images/martin-svanda.png","knowsLanguage":["Čeština","Angličtina","Němčina"],"jobTitle":"Chief Technology Officer","worksFor":{"@id":"https://svanda.tech/#organization"},"sameAs":["https://github.com/EmperorKunDis","https://www.linkedin.com/in/martin-%C5%A1vanda-b8491a264/","https://www.youtube.com/@MartinSvandaDeveloper"]},{"@context":"https://schema.org","@type":"Organization","@id":"https://svanda.tech/#organization","name":"Praut s.r.o.","url":"https://www.praut.cz","description":"Praut s.r.o. pomáhá firmám digitalizovat, automatizovat a zefektivňovat procesy pomocí umělé inteligence a moderních informačních systémů. Propojujeme firemní data, komunikaci, administrativu a každodenní pracovní postupy s důrazem na bezpečnost, ochranu dat a možnost provozu přímo v infrastruktuře zákazníka."}]d:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Le","p":false,"v":null}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"ai-coding-assistant-system-design","s":["evidence"]},"h":66048,"d":{"r":"$Lc","p":false,"v":"$4"},"c":"$Qd"}]]
+9:[["children",{"s":"engineering","h":131584,"d":{"r":"$La","p":false,"v":"$4"},"c":"$Qb"}]]
+5:[["children",{"s":"(cs)","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0ce35806fcc2d0a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"cs","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/svg+xml","href":"/favicon-ms.svg"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"\n              (function () {\n                try {\n                  var mode = localStorage.getItem('portfolio-appearance-mode') || 'auto';\n                  if (!['light', 'dark', 'auto'].includes(mode)) mode = 'auto';\n                  var resolved = mode === 'auto'\n                    ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')\n                    : mode;\n                  document.documentElement.dataset.appearance = mode;\n                  document.documentElement.dataset.theme = resolved;\n                  document.documentElement.style.colorScheme = resolved;\n                } catch (_) {\n                  document.documentElement.dataset.appearance = 'auto';\n                }\n              })();\n            "}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$6"}}],"$L7"]}],"$L8"]}]]}],"p":false,"v":null},"c":"$Q9"}]]
+0:{"P":null,"c":["","engineering","ai-coding-assistant-system-design",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$4"},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"4ZQcEweKXErIZJqIA2-Sl"}
+18:"static/chunks/3510-f621103dba65ac18.js"
+19:"static/chunks/437-8dc3297a440c1ac0.js"
+1a:"static/chunks/app/(cs)/layout-d9a81ab1ee3cec6d.js"
+1b:I[7126,["3510","$18","437","$19","901","$1a"],"default"]
+1d:I[484,[],"OutletBoundary"]
+4:C
+17:T47e,
+              (function() {
+                const removeAttr = (el) => {
+                  if (el.removeAttribute) {
+                    el.removeAttribute('bis_skin_checked');
+                  }
+                };
+                const observer = new MutationObserver((mutations) => {
+                  mutations.forEach((m) => {
+                    if (m.type === 'attributes' && m.attributeName === 'bis_skin_checked') {
+                      removeAttr(m.target);
+                    }
+                    if (m.addedNodes) {
+                      m.addedNodes.forEach((n) => {
+                        if (n.nodeType === 1) {
+                          removeAttr(n);
+                          n.querySelectorAll('[bis_skin_checked]').forEach(removeAttr);
+                        }
+                      });
+                    }
+                  });
+                });
+                observer.observe(document.documentElement, {
+                  childList: true,
+                  subtree: true,
+                  attributes: true,
+                  attributeFilter: ['bis_skin_checked']
+                });
+              })();
+            7:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$17"}}]
+8:["$","body",null,{"suppressHydrationWarning":true,"children":[["$","$L1b",null,{}],["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+a:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+c:["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+e:["$","$1","c",{"children":["$L1c",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c565dd09cb6e2c9e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/c3565fca780153a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}]
+1f:"static/chunks/8500-107859ed31978aa3.js"
+20:"static/chunks/9999-9082ba85c332f539.js"
+21:"static/chunks/app/(cs)/engineering/%5Bslug%5D/page-623b18781c098ff5.js"
+22:I[1977,["8500","$1f","9999","$20","2402","$21"],"default"]
+23:I[1265,["8500","$1f","9999","$20","2402","$21"],"default"]
+24:I[5966,["8500","$1f","9999","$20","2402","$21"],"Share"]
+25:I[5966,["8500","$1f","9999","$20","2402","$21"],"default"]
+26:T499,The cancel in this loop is easy to describe and easy to fake. Cancelling in the editor stops the ghost text appearing; it does not stop the tokens being generated. Unless the abort is propagated all the way into the inference request, you keep paying in full for suggestions nobody will ever see. It is worth being precise about what counts as invalidation, too, because a loop that only watches keystrokes is wrong in the ordinary cases: the developer switches file, presses undo, or moves the caret with the mouse, and the request in flight now describes a position that no longer exists. Then the measurement trap, which is what hides all of this. Latency measured inside the Completion Service excludes every request you cancelled, so the percentile on the dashboard looks excellent while the developer sits watching nothing appear. The number that matters is client-side: from the typing pause to painted ghost text, counting the debounce, the network and the render. Carry a per-document sequence number as well, so a response that wins the race against its own cancellation is still discarded on arrival — cancellation is best-effort, but validating at arrival is not.27:T45d,Two things about the packer surprise people who have only read about it. First, fill-in-the-middle is a wire format at serving time, not only a property of the model: each family has its own sentinel tokens and its own ordering of the two halves, and emitting them wrong raises no error anywhere. The model reads your markers as ordinary text and quietly reverts to predicting left to right. Completions get a little worse and nothing says why, which is part of the true cost of changing models — you rewrite and re-test the packer too. Second, the packer runs inside the budget it exists to protect. A ranking pass that opens and tokenizes files at request time has already spent the latency it was trying to save, so the inputs have to be kept warm and updated as the developer edits, leaving the request itself closer to a lookup than a gather. The dial worth arguing about is the split between the two halves: the lines immediately after the cursor constrain the completion far more than a page of them does, so the suffix takes the smaller share and gets cut at a structural boundary rather than a token count.28:T494,The unit you index is the decision that matters, and it is not a token count. Code chunked every N tokens cuts functions in half, and half a function is close to unretrievable: the signature that would have matched the query is in the other chunk. Split on parsed structure — function, method, class — and keep the enclosing signature and the file path inside the chunk text, so a retrieved body still says what it is. Then decide what is in scope, because a working tree is not a codebase. It also holds vendored dependencies, build output and generated clients, and retrieval that surfaces machine-written code is worse than no retrieval, since the completion copying it looks entirely reasonable in review. Ignore rules are the cheap first filter and they are wrong about generated code that is committed, so expect to maintain an explicit exclusion list. Last, run the two halves of the index on different clocks: a symbol map can be rebuilt from the file that just saved and should be, because being offered the old name after a rename reads as the tool being broken, while re-embedding is batched work that trails the edit and nothing downstream notices the lag.29:T446,The deadline is usually lost in the queue, not in the forward pass. Inline traffic is bursty — a whole company types during the same hours — and the continuous batching that makes the model affordable buys throughput by paying in queueing delay. A request that has already spent most of its budget waiting will produce a suggestion nobody sees, so admission control belongs in front of the model: put the deadline on the request and reject anything that cannot make it rather than enqueueing it. Shedding load here is unusually cheap, because the work being shed was worthless anyway. The other knob that belongs in the request rather than the config is where to stop. The model has no idea it was asked for one line; left alone it writes the rest of the function, and a block long enough that it has to be read before it can be accepted is a different product from a completion. A stop policy — end of statement, end of block, a hard cap on new tokens — is a per-language judgement, and it is a cost lever as well, because the tokens you never generate are the only ones that are free.2a:T477,The debounce interval is the number here that gets tuned by feel and then quietly forgotten. Too short and you pay for keystrokes in the middle of a word; too long and the suggestion lands after the developer has committed to typing the line themselves, which reads as the assistant being useless rather than merely slow. It is also not one number — a pause that means thinking in a verbose language means nothing in a terse one. The cache has a subtler problem: its key is whatever the packer emitted, which makes the packer and the cache one component in practice. Anything nondeterministic in the pack — iteration order over open tabs, an absolute path that differs per machine, a recent-edit list naming a file that was not actually sent — turns one cursor position into two keys, and the hit rate collapses with no failure to point at. So sort the inputs, hash the packed prompt, and put the packer and model versions inside that hash. Otherwise a rollout ships while the previous model’s completions keep being served from cache, and a change to either one becomes a flush you have to plan rather than a deploy you can roll back.2b:T4b2,Retention is the expensive half of this, and it does not live on the server. Knowing whether accepted code survived means tracking the inserted range through every later edit — the developer types above it, reformats the file, renames a variable inside it — which is range-mapping work in the plugin, not a query you write afterwards. The window has to be chosen rather than assumed, too: still present at the next save is a different metric from still present at the next commit, and the two disagree most sharply on exactly the suggestions you care about. It also has to be content-free. You are measuring what happened to somebody’s private source, so the telemetry carries ranges, hashes and counts, never the code. And the denominator deserves as much argument as the numerator. A suggestion painted for an instant and wiped by the next keystroke was never really offered: count it as shown and every latency improvement reads as a quality regression, exclude it and a slow path has somewhere to hide. Write that boundary down and version it, because moving it later moves the headline number further than most model changes do, and nobody reading the chart six months on will know it moved.2c:T42d,A redactor has two error directions and only one of them gets discussed. A missed credential is the loud failure. The quiet one is the false positive: the filter strips a constant that merely looked like a token, the model now sees a hole where a value was, and it completes against the hole — the same starvation this page's chaos button demonstrates, in miniature, on one line. So redact to a typed placeholder rather than deleting: something that still says string, still says assigned here, still parses. The model keeps the shape and loses only the secret. Then accept the bind that creates. You cannot log what you redacted in order to debug the redactor, so tuning runs on hashes, counters and a synthetic corpus of planted credentials instead of on production examples — budget for building that, because someone will ask you to explain a false positive and you will have nothing to look at. And resolve consent and retention server-side per request: the client is a plugin the developer can edit, so an organization's policy cannot be a value it sends you.1c:["$","div",null,{"className":"base_page__cpWF_","lang":"cs","children":[["$","a",null,{"className":"base_skip__WkPWM","href":"#info-main","children":"Přejít na obsah"}],["$","$L22",null,{"lang":"cs","alternateHref":"/en/engineering/ai-coding-assistant-system-design/"}],["$","main",null,{"className":"base_main__w4_w8","id":"info-main","children":[["$","div",null,{"className":"reader_crumb__MVByb","children":[["$","a",null,{"href":"/engineering/#catalog","children":[["$","$L23",null,{"ref":"$undefined","iconNode":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]],"className":"lucide-arrow-left","size":17}]," AI engineering"]}],["$","span",null,{"children":"/"}],["$","span",null,{"children":["13"," · ","LLM"]}],["$","$L24",null,{"lang":"cs"}]]}],["$","div",null,{"className":"reader_intro__6Kfgv","children":[["$","header",null,{"children":[["$","p",null,{"className":"base_mono__JPl8V","children":["Pokročilé"," ","· ",10," ","kroků"]}],["$","h1",null,{"children":["Asistent pro psaní kódu",["$","span",null,{"children":"."}]]}],["$","p",null,{"children":"Vývojář píše a návrh musí dorazit dřív, než se kód změní. Editor spojí okolí kurzoru se souvisejícími soubory a při dalším úhozu zruší zastaralý požadavek."}],["$","p",null,{"className":"reader_note__yHVPE","children":"Český průvodce · technické materiály Vibe Engines v angličtině"}]]}],["$","aside",null,{"className":"reader_scope__O4g9O","children":[["$","p",null,{"className":"base_mono__JPl8V","children":"Zadání"}],["$","h2",null,{"children":"Které části repozitáře potřebuje model pro jediný řádek?"}],false,["$","dl",null,{"children":[["$","div","komponent",{"children":[["$","dt",null,{"children":"komponent"}],["$","dd",null,{"children":10}]]}],["$","div","spojení",{"children":[["$","dt",null,{"children":"spojení"}],["$","dd",null,{"children":10}]]}],["$","div","poruchy",{"children":[["$","dt",null,{"children":"poruchy"}],["$","dd",null,{"children":2}]]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"Cíle a parametry příkladu"}],["$","ul",null,{"lang":"en","children":[["$","li","0",{"children":"Latency-bound: debounce, cancel, stream — a late completion is worthless"}],["$","li","1",{"children":"Latency tricks: debounce + cancel + cache beat brute-force hardware"}],["$","li","2",{"children":"The failure: too little context → confident, hallucinated code, silently"}]]}],["$","p",null,{"children":"Hodnoty patří k výukovému příkladu."}],["$","ul",null,{"lang":"en","children":[["$","li","0",{"children":["fill-in-the-middle"," · ","prefix + suffix"]}],["$","li","1",{"children":["open tabs + imports"," · ","local context"]}],["$","li","2",{"children":["token budget"," · ","rank by relevance"]}]]}]]}]]}]]}],["$","$L25",null,{"lang":"cs","lesson":{"nodes":{"editor":{"x":30,"y":280,"w":160,"h":74,"type":"client","label":"Editor","sub":"IDE plugin","tag":"client","step":1,"desc":"The IDE extension. It watches the cursor, debounces keystrokes, requests completions, renders ghost-text suggestions, and reports whether the developer accepted them."},"gateway":{"x":250,"y":280,"w":186,"h":82,"type":"gateway","label":"Completion Svc","sub":"orchestrator","tag":"backend","step":1,"desc":"Orchestrates a completion under a tight latency budget: assemble context, call the model, cache, and stream a suggestion back — cancelling in-flight work the moment the developer keeps typing."},"context":{"x":250,"y":128,"w":186,"h":60,"type":"service","label":"Context Builder","sub":"prefix · suffix","tag":"service","step":2,"desc":"Assembles the prompt from the cursor’s prefix and suffix (fill-in-the-middle), open tabs, imports and recent edits — packing the most relevant signal into a small token budget."},"retrieval":{"x":490,"y":150,"w":186,"h":64,"type":"service","label":"Repo Retrieval","sub":"relevant snippets","tag":"service","step":3,"desc":"Finds code elsewhere in the repo relevant to the cursor — via embeddings and a symbol index — so completions know about functions and types defined in other files."},"index":{"x":730,"y":150,"w":180,"h":64,"type":"data","label":"Code Index","sub":"embeddings + symbols","tag":"store","step":3,"desc":"A background-built index of the repository: embedded chunks for semantic search plus a symbol/definition map, kept fresh as files change."},"model":{"x":490,"y":270,"w":186,"h":72,"type":"service","label":"Code Model","sub":"fill-in-the-middle","tag":"model","step":4,"desc":"A code-specialized LLM trained for fill-in-the-middle: given prefix + suffix + context, predict the span between. Tuned for low latency and streaming."},"cache":{"x":490,"y":392,"w":186,"h":60,"type":"cache","label":"Completion Cache","sub":"prefix keyed","tag":"cache","step":5,"desc":"Reuses completions for identical (or prefix-matching) context so common spots return instantly without a model call — a big latency win in tight edit loops."},"telemetry":{"x":730,"y":270,"w":180,"h":64,"type":"data","label":"Acceptance Data","sub":"accept-rate","tag":"store","step":6,"desc":"Logs shown-vs-accepted suggestions and retention. Acceptance rate is the north-star quality metric — offline benchmarks don’t capture real usefulness."},"chat":{"x":730,"y":392,"w":180,"h":60,"type":"service","label":"Agent / Chat","sub":"multi-file","tag":"model","step":7,"desc":"The heavier mode: chat and agentic edits that read multiple files, run tools (tests, search), and propose diffs — a slower, deliberate loop distinct from inline completion."},"guard":{"x":250,"y":440,"w":186,"h":60,"type":"service","label":"Secret Filter","sub":"privacy","tag":"service","step":8,"desc":"Redacts secrets/PII from outgoing context, honors code-retention/training consent, and filters suggestions for leaked secrets or license-risky verbatim copies."}},"edges":[{"id":"e1","from":"editor","to":"gateway","step":1},{"id":"e2","from":"gateway","to":"context","step":2},{"id":"e3","from":"context","to":"retrieval","step":3},{"id":"e4","from":"retrieval","to":"index","step":3},{"id":"e5","from":"context","to":"model","step":4},{"id":"e6","from":"gateway","to":"cache","step":5},{"id":"e7","from":"model","to":"gateway","step":4},{"id":"e8","from":"gateway","to":"telemetry","step":6},{"id":"e9","from":"gateway","to":"chat","step":7},{"id":"e10","from":"gateway","to":"guard","step":8}],"stages":[{"kicker":"The big idea","title":"Autocomplete that understands your code","problem":"A coding assistant suggests the next lines as you type. To feel magical it must be three things at once: fast (a suggestion in a few hundred milliseconds, or the developer has moved on), context-aware (it knows this file, this repo, these imports), and right enough that accepting saves time instead of introducing bugs. Those three fight each other — more context and a bigger model mean more latency. How do you build inline completion that’s fast and grounded?","solution":"An AI coding assistant is a latency-obsessed retrieval + inference system: assemble the tightest useful context (cursor prefix/suffix, open tabs, retrieved repo snippets), feed a code-specialized model doing fill-in-the-middle, and stream a suggestion back — all under a strict time budget, measured by whether developers accept it. Think of a partner reading over your shoulder and finishing your sentence: the hint only helps if it lands before you have typed the words yourself.","concept":{"t":"How to read this","b":"Each step opens with a real design decision — you make the call before I show you what ships. Watch the diagram grow, hover any box, replay the flow. At the end, starve the context to feel the assistant’s quiet failure. Hit Begin."},"flow":[],"cs":"Při doplňování kódu zohledněte rozepsanou funkci i způsob práce v projektu."},{"kicker":"Step 1 · The skeleton","title":"Keystroke to suggestion, on a deadline","problem":"The developer types; you have a few hundred milliseconds to show a useful completion before it’s stale. What’s the request path, and what makes it different from a normal API call?","predict":{"q":"What defines the shape of an inline-completion request?","o":[{"t":"A blocking call that returns when the model is done.","w":"Blindly blocking means slow suggestions arrive after the developer has typed past them. Completion is latency-bounded and cancellable — stale work must be abandoned."},{"t":"A debounced, cancellable request to a completion service that streams a suggestion under a latency budget.","w":"The editor debounces keystrokes, sends context to a completion service, and streams back a suggestion — cancelling in-flight requests the instant the developer keeps typing so only fresh work completes."},{"t":"Recompute on every single keystroke with no cancellation.","w":"Firing (and finishing) a request per keystroke floods the model and wastes compute on suggestions already invalidated. You debounce and cancel."}]},"solution":"The Editor debounces keystrokes and sends the cursor context to the Completion Service, which streams a suggestion back under a tight latency budget and cancels in-flight requests as soon as the developer types more. Everything downstream is engineered around that deadline — a completion that’s late is worthless.","why":"$26","concept":{"t":"Latency is the product","b":"Unlike batch AI, inline completion is judged in milliseconds. Debounce, cancellation, and streaming aren’t optimizations — they’re the core UX. The whole system is shaped by \"fast enough to accept before you’d have typed it yourself.\""},"flow":["editor","gateway"],"cs":"Po krátké pauze v psaní odešlete požadavek a návrh zobrazujte průběžně."},{"kicker":"Step 2 · What to send","title":"Context assembly and fill-in-the-middle","problem":"The model needs to know what you’re writing — but you can’t send the whole repo, and you have a small token budget. And unlike chat, code has text after the cursor too. What context do you assemble?","predict":{"q":"What’s the right context for completing at the cursor?","o":[{"t":"Only the text before the cursor.","w":"Ignoring the code after the cursor (the suffix) makes completions that don’t fit what follows. Code models use fill-in-the-middle: prefix and suffix both matter."},{"t":"The entire repository, every time.","w":"The whole repo blows the token budget and the latency budget. You send a small, curated slice — the most relevant signal, not everything."},{"t":"Cursor prefix + suffix (fill-in-the-middle), plus open tabs, imports, and recent edits — within a token budget.","w":"The Context Builder packs the highest-signal context: the prefix and suffix around the cursor (FIM), nearby open files, imports, and recent edits — fit into a small budget so the model completes into the actual surrounding code."}]},"solution":"The Context Builder assembles a fill-in-the-middle prompt — the cursor’s prefix and suffix — plus open tabs, imports, and recent edits, packed into a small token budget by relevance. FIM lets the model complete a span that fits both what came before and after the cursor, which plain left-to-right prompting can’t do.","why":"$27","concept":{"t":"Signal per token","b":"With a tight budget, context assembly is a ranking problem: get the most useful bytes in. Prefix/suffix and nearby files are the base; the next step widens the lens to the whole repo without blowing the budget."},"stats":[["fill-in-the-middle","prefix + suffix"],["open tabs + imports","local context"],["token budget","rank by relevance"]],"flow":["editor","gateway","context","model"],"cs":"Modelu předejte kód před kurzorem i za ním a související úpravy."},{"kicker":"Step 3 · Know the whole repo","title":"Repo-aware retrieval (RAG for code)","problem":"The function you’re calling is defined in another file the model has never seen. Local context alone makes the model guess its signature — and guess wrong. How does completion learn about the rest of the codebase?","predict":{"q":"How does the assistant know about code defined elsewhere in the repo?","o":[{"t":"Retrieve relevant snippets from a repo index (embeddings + symbols) and add them to the context.","w":"A background-built index (semantic embeddings plus a symbol/definition map) lets the assistant pull the definitions and usages relevant to the cursor into the prompt. That is retrieval-augmented generation (RAG) applied to your codebase."},{"t":"Fine-tune a model per repository nightly.","w":"Per-repo fine-tuning is slow, expensive, and stale between runs. Retrieval gives fresh, precise repo knowledge at request time without training."},{"t":"Only complete using the current file.","w":"Single-file completion is exactly what makes the model hallucinate cross-file APIs. Real assistants retrieve from the whole repo — the failure this page’s chaos button demonstrates."}]},"solution":"Repo Retrieval pulls the snippets most relevant to the cursor from a Code Index — embedded chunks for semantic matches plus a symbol index for exact definitions/usages — and folds them into the context. It’s RAG for code: the model completes against the functions and types that actually exist in this repo, not plausible inventions.","why":"$28","concept":{"t":"Grounding beats guessing","b":"Retrieval is what turns \"statistically likely code\" into \"code that fits your project.\" The index is built and refreshed in the background; the more relevant it makes the context, the fewer hallucinated symbols — the core quality lever."},"stats":[["embeddings","semantic snippets"],["symbol index","exact definitions"],["RAG for code","ground in the repo"]],"flow":["context","retrieval","index"],"cs":"V indexu repozitáře vyhledejte definice symbolů a příklady jejich použití."},{"kicker":"Step 4 · The model that fills the gap","title":"A code-specialized, streaming model","problem":"Now the context is assembled. What model turns it into a suggestion, and why not just use a general chat model?","predict":{"q":"What kind of model serves inline code completion best?","o":[{"t":"The biggest general chat model available.","w":"The largest models are too slow for a sub-second inline budget and aren’t trained for fill-in-the-middle. Inline completion favors smaller, code-specialized, FIM-tuned models."},{"t":"A code-specialized model trained for fill-in-the-middle, tuned for low latency and streaming.","w":"A model trained on code with a FIM objective completes the span between prefix and suffix accurately, and a smaller/optimized variant meets the latency budget while streaming tokens as they generate."},{"t":"A rules-based template engine.","w":"Templates can’t generalize to arbitrary code and context. The value is a learned model that adapts to your prefix, suffix, and retrieved repo context."}]},"solution":"A code-specialized model trained for fill-in-the-middle generates the completion, tuned for low latency and token streaming. Inline completion often uses a smaller/faster model than chat, because meeting the deadline matters more than a marginally better suggestion that arrives too late. (Heavier reasoning lives in the chat/agent mode, step 7.)","why":"$29","concept":{"t":"Right-size the model to the deadline","b":"There isn’t one model — inline wants fast + FIM; agentic chat wants powerful + multi-step. Matching model to mode is how you hit both the latency bar and the hard-task bar."},"stats":[["code-specialized","trained on code + FIM"],["low latency","fits the budget"],["streaming","tokens as generated"]],"flow":["context","model","gateway"],"cs":"Zvolte model, který umí doplňovat mezery v kódu a rychle vracet návrhy."},{"kicker":"Step 5 · Win the milliseconds","title":"Debounce, cancel, cache","problem":"Even a fast model plus retrieval can blow the budget if you call it carelessly. The developer is typing quickly, invalidating requests constantly. How do you keep latency (and cost) down in a tight edit loop?","predict":{"q":"What keeps completion fast and cheap under rapid typing?","o":[{"t":"A bigger GPU fleet, brute force.","w":"More hardware helps throughput but doesn’t fix wasted work on stale requests or repeated identical contexts. The wins are algorithmic: debounce, cancel, cache."},{"t":"Send every keystroke and keep all responses.","w":"That maximizes wasted compute and shows suggestions the developer has already typed past. You must suppress and cancel invalidated work."},{"t":"Debounce keystrokes, cancel superseded requests, and cache completions by context.","w":"Wait for a typing pause (debounce), cancel any in-flight request the moment new input arrives, and serve a Completion Cache hit when the context repeats — cutting both latency and model spend."}]},"solution":"Cut latency and cost with three levers: debounce keystrokes to avoid firing mid-type, cancel superseded requests so only fresh work finishes, and a Completion Cache keyed on context so repeated cursor positions return instantly. In a fast edit loop these do more for perceived speed than any hardware upgrade.","why":"$2a","concept":{"t":"Don’t compute what you’ll throw away","b":"Most in-flight completions get invalidated by the next keystroke. Debounce + cancel stop paying for them; caching reuses the ones that recur. Latency is won by not doing work as much as by doing it fast."},"stats":[["debounce","fire on a pause"],["cancel","abandon stale requests"],["cache","instant on repeats"]],"flow":["editor","gateway","cache"],"cs":"Při změně textu zrušte zastaralé požadavky a shodné návrhy využijte znovu."},{"kicker":"Step 6 · Measure what matters","title":"Acceptance rate, not benchmarks","problem":"Is the assistant actually good? Offline code benchmarks say one thing, but the only judgment that counts is whether developers keep your suggestions. How do you measure real quality?","predict":{"q":"What’s the north-star quality metric for a coding assistant?","o":[{"t":"Score on a public code benchmark.","w":"Benchmarks are a proxy that doesn’t capture real-world context, languages, or usefulness in a live editor. They can look great while acceptance is poor."},{"t":"Acceptance rate (and retention of accepted code) from live telemetry.","w":"Track shown-vs-accepted suggestions and whether accepted code survives — the direct measure of usefulness, and the signal you optimize context, model, and latency against."},{"t":"Total suggestions generated.","w":"Volume says nothing about quality; a flood of ignored suggestions is worse than a few accepted ones. Acceptance is the metric."}]},"solution":"Log acceptance data: suggestions shown vs accepted, and whether accepted code is retained (not immediately deleted). Acceptance rate is the north-star — it captures real usefulness that offline benchmarks miss, and it’s what you A/B test context strategies, models, and latency budgets against.","why":"$2b","concept":{"t":"The developer is the eval","b":"Every accept/reject is a live label on suggestion quality in real context. Acceptance-rate telemetry turns the editor into a continuous evaluation harness — far more honest than any static benchmark."},"stats":[["accept-rate","shown vs accepted"],["retention","did it survive?"],["A/B","optimize against it"]],"flow":["gateway","telemetry"],"cs":"Sledujte, kolik návrhů vývojáři přijmou a kolik jich v kódu ponechají."},{"kicker":"Step 7 · Beyond the next line","title":"Agentic chat and multi-file edits","problem":"Inline completion suggests the next span, but developers also want \"add tests for this,\" \"refactor across these files,\" \"why is this failing?\" — tasks that need reasoning, multiple files, and running tools. How do you support that without breaking inline latency?","predict":{"q":"How do you add multi-file, tool-using help alongside inline completion?","o":[{"t":"A separate agent/chat mode: a stronger model that reads files, runs tools, and proposes diffs.","w":"A distinct deliberate loop uses a more powerful model with a larger context, reads multiple files, runs tools (tests, search, build), and returns reviewable diffs — decoupled from the sub-second inline path."},{"t":"Make inline completion also do multi-file refactors.","w":"Heavy multi-step reasoning can’t fit the inline latency budget. Agentic tasks belong in a separate, slower mode, not the ghost-text path."},{"t":"Route everything through one model and one path.","w":"Inline and agentic have opposite constraints (fast+small vs powerful+multi-step). Splitting modes is what lets each meet its own bar."}]},"solution":"Add a separate Agent / Chat mode: a stronger model with a larger context that reads multiple files, runs tools (tests, search, build), and proposes reviewable diffs in a deliberate loop — decoupled from the latency-bound inline path. Same retrieval and privacy plumbing, different model and cadence. (This is the agent loop from the AI-agent design, specialized to code.)","why":"Running tools quietly changes what you are operating. Running the tests means executing whatever code is in that repo, so the agent loop is arbitrary code execution by construction, and the only real question is whose machine pays for it. On the developer's laptop it inherits their shell, their credentials and their cloud logins, and a test the agent was talked into writing runs with all of them. On your infrastructure you own an isolated execution environment, a real cost per task, and the problem of getting the repository there in the first place. Neither is free, and treating the choice as a deployment detail is how it gets made badly. The other thing separating a demo from a tool is what happens when a run is abandoned, because it will be — the laptop closes, the developer changes their mind. Edits must accumulate somewhere stageable and land as one reviewable unit, never streaming into files as they are produced. A half-applied refactor is worse than none, and nobody can tell which half they got.","concept":{"t":"Two modes, two budgets","b":"Inline = fast, local, ghost-text. Agentic = powerful, multi-file, diff-based. Sharing context/retrieval but splitting the models and latency budgets is how one assistant serves both \"finish this line\" and \"do this task.\""},"stats":[["separate mode","deliberate, slower"],["tools + multi-file","tests, search, diffs"],["reviewable diffs","human approves"]],"flow":["gateway","chat"],"cs":"Pro zásahy do více souborů nabídněte samostatný režim s náhledem změn."},{"kicker":"Step 8 · Handle code responsibly","title":"Privacy, secrets, and licensing","problem":"You’re shipping a company’s private source code to a model, and shipping model output back into their repo. That cuts both ways: secrets could leak out, and secrets or license-risky code could get suggested in. How do you keep it safe?","predict":{"q":"What must a coding assistant do to handle code responsibly?","o":[{"t":"Train on all customer code to improve the model.","w":"Training on customer code without explicit consent is a serious privacy and IP violation. Retention/training must be opt-in and clearly scoped."},{"t":"Nothing — code is just text.","w":"Code carries secrets (keys, tokens) and license obligations. Ignoring that leaks credentials and creates legal risk in both directions."},{"t":"Redact secrets from context, honor retention/training consent, and filter suggestions for leaked secrets and license-risky verbatim code.","w":"A Secret Filter strips credentials and PII (personally identifiable information) from outgoing context, respects code-retention and training-consent settings, and scans suggestions for leaked secrets or large verbatim copies that pose licensing risk."}]},"solution":"A Secret Filter and privacy layer: redact secrets/PII from outgoing context, honor retention and training-consent settings (don’t train on code without opt-in), and scan suggestions for leaked secrets or license-risky verbatim copies. Handling proprietary code demands guarantees in both directions — nothing sensitive leaves, nothing unsafe comes back.","why":"$2c","concept":{"t":"Trust is the moat","b":"Developers only adopt an assistant they trust with their source. Explicit consent, secret redaction, and output filtering aren’t compliance checkboxes — they’re the precondition for anyone letting the tool near a private repo."},"stats":[["redact","secrets out of context"],["consent","opt-in retention/training"],["filter output","no leaked/verbatim risk"]],"flow":["gateway","guard"],"cs":"Z kontextu odstraňte tajné údaje a návrhy zkontrolujte kvůli licenčním omezením."},{"kicker":"The payoff","title":"You built an AI coding assistant","finale":true,"problem":"From \"suggest the next lines, instantly, correctly\" to a real system: a debounced/cancellable completion service, fill-in-the-middle context assembly, repo-aware retrieval over a code index, a fast code-specialized model, latency wins from debounce/cancel/cache, acceptance-rate telemetry, a separate agentic chat mode, and a privacy/secret layer.","solution":"Now starve the context — send only the current line — and watch the model confidently complete against APIs that don’t exist: invented functions, wrong imports, guessed signatures, all syntactically perfect and all wrong. That’s why context assembly and repo retrieval are the quality engine, and why grounding beats a bigger model when the goal is code that actually runs.","recap":[["Latency-bound","debounce, cancel, stream — a late completion is worthless"],["Context builder","fill-in-the-middle prefix/suffix + open tabs + imports, on a budget"],["Repo retrieval","RAG for code — embeddings + symbol index ground completions in the repo"],["Code model","code-specialized, FIM-tuned, fast and streaming"],["Latency tricks","debounce + cancel + cache beat brute-force hardware"],["Acceptance rate","the north-star metric — the developer is the eval"],["Agent mode","a separate powerful, multi-file, tool-using, diff-based loop"],["Privacy","redact secrets, opt-in training, filter risky output — trust is the moat"],["The failure","too little context → confident, hallucinated code, silently"]],"pokes":[{"q":"Why is fill-in-the-middle a genuinely different training objective from standard left-to-right next-token prediction, not just a prompting trick?","a":"A model trained purely left-to-right learns to predict what comes next given only what came before — it has never learned to condition its generation on text that appears after the span it's producing. Simply concatenating \"prefix + suffix\" into a left-to-right prompt doesn't teach the model to actually use the suffix as a constraint; it just adds more preceding text. FIM training specifically rearranges training documents (moving a suffix span to be predicted using a reordered prefix+suffix+marker format) so the model learns, during training itself, to generate a span that's consistent with text on both sides — which is why FIM-tuned models complete meaningfully better mid-file than a general chat model given the same prefix/suffix concatenated into one prompt."},{"q":"Why maintain a completion cache keyed by context, when code context changes constantly as the developer types?","a":"Not every keystroke meaningfully changes the RELEVANT context for a given completion — a developer pausing at the same function signature repeatedly while deciding what to type, or two developers independently writing similar boilerplate against the same well-known API, can hit an identical or near-identical context. The cache doesn't need every possible context to repeat to be valuable; it needs the common ones to repeat often enough to matter, and in practice a meaningful fraction of completions are requested against contexts recently seen (the same cursor position revisited, a common pattern across a codebase) — enough for caching to be a real, cheap latency win even though most individual keystrokes do invalidate the exact previous context."},{"q":"Could acceptance rate alone be a misleading metric — is there a way for it to look good while the assistant is actually harmful?","a":"Yes — acceptance rate measures whether a developer accepted a suggestion in the moment, not whether that code was actually correct or good practice; a plausible-looking but subtly buggy completion can absolutely get accepted (especially if the developer is moving fast and trusts the tool) and only surface as a problem later, well outside the telemetry's ability to attribute it back to that suggestion. This is why retention (did the accepted code survive subsequent edits, or get quickly deleted/rewritten) is tracked alongside raw acceptance — a completion accepted then immediately reverted is a much weaker positive signal than one accepted and kept, and a mature system watches both rather than optimizing acceptance rate in isolation."},{"q":"Why does agentic chat use a \"stronger model with a larger context\" while inline completion deliberately uses a smaller, faster one — couldn't one sufficiently good model serve both?","a":"The two modes optimize for opposite things on the same underlying trade-off: inline completion needs to return a usable suggestion in a few hundred milliseconds or it's worthless (the developer has already moved on), which favors a smaller, faster, FIM-specialized model even at some accuracy cost. Agentic chat has no such hard deadline — a developer asking \"refactor across these three files\" is willing to wait several seconds or longer for a genuinely well-reasoned, multi-file result, which favors a larger, more capable model even at higher latency and cost. Using one model for both would either make inline completion too slow to be useful or make agentic chat unnecessarily shallow — matching the model to each mode's actual constraint serves both far better than a one-size-fits-all compromise."},{"q":"How would this design need to adapt for a coding assistant used across many different customers' private repositories, rather than one team's codebase?","a":"The Code Index and retrieval logic already operate per-repository in spirit (retrieval is scoped to \"this codebase\"), but a genuinely multi-tenant version needs that scoping to be an ENFORCED boundary, not just an implicit assumption — one customer's embeddings and symbol index must never be retrievable by another customer's completion requests, which is exactly the kind of independently-enforced, multiple-layer isolation described in the Multi-Tenant AI SaaS design (checked at the retrieval/index layer itself, not just trusted from whichever request came in). The Secret Filter's importance also compounds at multi-tenant scale: a leak that exposed even one customer's secrets in a shared-infrastructure product is a breach with a much larger blast radius than a single-team internal tool."}],"cs":"Vyzkoušejte, jak se návrh přizpůsobí změně kódu v jiném souboru."}],"faults":[{"node":"context","label":"starve the context","labelOn":"restore the context","incident":"context starved · plausible, hallucinated code, silently","failFlow":["editor","gateway","context","model"],"fromStep":3,"note":"You cut the context down to just the current line. Latency drops and the model still answers instantly — but now it can’t see the file’s imports, the surrounding types, or the rest of the repo. So it invents them: it calls functions that don’t exist, imports the wrong package, guesses a method signature, and confidently completes against an API that isn’t there. Every suggestion looks syntactically perfect and compiles in the model’s imagination. This is the coding assistant’s signature failure: too little context yields plausible, wrong code — silently. No error until the developer tries to run it. Recovery restores the real context — cursor prefix/suffix, open tabs, and retrieved repo snippets — so completions are grounded in the actual codebase."},{"node":"guard","label":"kill the secret filter","labelOn":"revive the secret filter","incident":"secret filter down · fails closed to local-only","failFlow":["gateway","guard"],"fromStep":8,"note":"Secret filter down. The assistant fails closed: rather than send unredacted context (which could contain a real API key or credential sitting in a nearby file) to the model, the Completion Service withholds context it can't verify is safe and falls back to local-only suggestions until the filter is healthy again. A coding assistant that leaked one customer's secret because a redaction service happened to be down would lose trust it can't easily rebuild — the same reasoning as any safety gate elsewhere in this series that guards a hard-to-reverse exposure."}],"trace":{"req":"keystroke · complete at cursor","hit":"cache hit · instant suggestion","miss":"retrieved → grounded suggestion","degraded":"context starved · confident but wrong"}}}],"$L2d","$L2e"]}],"$L2f"]}]
+2d:["$","section",null,{"className":"reader_reading__HTD0E","id":"questions","children":[["$","div",null,{"className":"reader_bookmark__da0GC","children":[["$","span",null,{"className":"base_mono__JPl8V","children":"Vibe Engines / EN"}],["$","h2",null,{"children":"Otázky k návrhu"}],"$undefined"]}],["$","div",null,{"children":[[["$","details","0",{"lang":"en","children":[["$","summary",null,{"children":"Why is fill-in-the-middle a genuinely different training objective from standard left-to-right next-token prediction, not just a prompting trick?"}],["$","p",null,{"children":"A model trained purely left-to-right learns to predict what comes next given only what came before — it has never learned to condition its generation on text that appears after the span it's producing. Simply concatenating \"prefix + suffix\" into a left-to-right prompt doesn't teach the model to actually use the suffix as a constraint; it just adds more preceding text. FIM training specifically rearranges training documents (moving a suffix span to be predicted using a reordered prefix+suffix+marker format) so the model learns, during training itself, to generate a span that's consistent with text on both sides — which is why FIM-tuned models complete meaningfully better mid-file than a general chat model given the same prefix/suffix concatenated into one prompt."}]]}],["$","details","1",{"lang":"en","children":[["$","summary",null,{"children":"Why maintain a completion cache keyed by context, when code context changes constantly as the developer types?"}],["$","p",null,{"children":"Not every keystroke meaningfully changes the RELEVANT context for a given completion — a developer pausing at the same function signature repeatedly while deciding what to type, or two developers independently writing similar boilerplate against the same well-known API, can hit an identical or near-identical context. The cache doesn't need every possible context to repeat to be valuable; it needs the common ones to repeat often enough to matter, and in practice a meaningful fraction of completions are requested against contexts recently seen (the same cursor position revisited, a common pattern across a codebase) — enough for caching to be a real, cheap latency win even though most individual keystrokes do invalidate the exact previous context."}]]}],["$","details","2",{"lang":"en","children":[["$","summary",null,{"children":"Could acceptance rate alone be a misleading metric — is there a way for it to look good while the assistant is actually harmful?"}],["$","p",null,{"children":"Yes — acceptance rate measures whether a developer accepted a suggestion in the moment, not whether that code was actually correct or good practice; a plausible-looking but subtly buggy completion can absolutely get accepted (especially if the developer is moving fast and trusts the tool) and only surface as a problem later, well outside the telemetry's ability to attribute it back to that suggestion. This is why retention (did the accepted code survive subsequent edits, or get quickly deleted/rewritten) is tracked alongside raw acceptance — a completion accepted then immediately reverted is a much weaker positive signal than one accepted and kept, and a mature system watches both rather than optimizing acceptance rate in isolation."}]]}],["$","details","3",{"lang":"en","children":[["$","summary",null,{"children":"Why does agentic chat use a \"stronger model with a larger context\" while inline completion deliberately uses a smaller, faster one — couldn't one sufficiently good model serve both?"}],"$L30"]}],"$L31"],"$L32","$L33","$L34","$L35","$L36","$L37",["$L38"]]}]]}]
+2e:["$","div",null,{"className":"reader_next__fumRW","children":[["$","a",null,{"href":"/engineering/#catalog","children":[["$","$L23",null,{"ref":"$undefined","iconNode":"$1c:props:children:2:props:children:0:props:children:0:props:children:0:props:iconNode","className":"lucide-arrow-left","size":17}],"Všechny návrhy"]}],["$","a",null,{"href":"/engineering/multi-agent-orchestration-system-design/","children":["Orchestrace více agentů"," ",["$","$L23",null,{"ref":"$undefined","iconNode":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]],"className":"lucide-arrow-right","size":20}]]}]]}]
+2f:["$","footer",null,{"className":"base_footer__2B5pO","children":[["$","p",null,{"children":["Výukové materiály podle"," ",["$","a",null,{"href":"https://vibeengines.com/ai-system-design/ai-coding-assistant-system-design","target":"_blank","rel":"noopener noreferrer","lang":"en","children":"Vibe Engines ↗"}]]}],["$","nav",null,{"aria-label":"Další obsah","children":[["$","a",null,{"href":"/case-studies/","children":"Práce"}],["$","a",null,{"href":"/zivotopis/","children":"Životopis"}],["$","a",null,{"href":"/contact/","children":["Kontakt"," ↗"]}]]}]]}]
+3d:I[27,["8500","$1f","9999","$20","2402","$21"],"default"]
+40:I[4697,["8500","$1f","9999","$20","2402","$21"],"default"]
+30:["$","p",null,{"children":"The two modes optimize for opposite things on the same underlying trade-off: inline completion needs to return a usable suggestion in a few hundred milliseconds or it's worthless (the developer has already moved on), which favors a smaller, faster, FIM-specialized model even at some accuracy cost. Agentic chat has no such hard deadline — a developer asking \"refactor across these three files\" is willing to wait several seconds or longer for a genuinely well-reasoned, multi-file result, which favors a larger, more capable model even at higher latency and cost. Using one model for both would either make inline completion too slow to be useful or make agentic chat unnecessarily shallow — matching the model to each mode's actual constraint serves both far better than a one-size-fits-all compromise."}]
+31:["$","details","4",{"lang":"en","children":[["$","summary",null,{"children":"How would this design need to adapt for a coding assistant used across many different customers' private repositories, rather than one team's codebase?"}],["$","p",null,{"children":"The Code Index and retrieval logic already operate per-repository in spirit (retrieval is scoped to \"this codebase\"), but a genuinely multi-tenant version needs that scoping to be an ENFORCED boundary, not just an implicit assumption — one customer's embeddings and symbol index must never be retrievable by another customer's completion requests, which is exactly the kind of independently-enforced, multiple-layer isolation described in the Multi-Tenant AI SaaS design (checked at the retrieval/index layer itself, not just trusted from whichever request came in). The Secret Filter's importance also compounds at multi-tenant scale: a leak that exposed even one customer's secrets in a shared-infrastructure product is a breach with a much larger blast radius than a single-team internal tool."}]]}]
+32:["$","h2",null,{"children":"Další materiály"}]
+33:["$","details",null,{"children":[["$","summary",null,{"children":"Příklad od vstupu po výstup"}],["$","div",null,{"lang":"en","children":[["$","h3",null,{"children":"Worked example: one pause after an open bracket, from keystroke to ghost text"}],["$","p",null,{"children":"In checkout.ts a developer types const total = applyDiscount( and pauses. applyDiscount is defined in pricing.ts, a file they do not have open. The config says only \"a few hundred milliseconds\", so the 300 ms budget and every number below are illustrative."}],["$","div",null,{"role":"region","aria-label":"Worked example: one pause after an open bracket, from keystroke to ghost text","tabIndex":0,"className":"reader_table__jUDSJ","children":["$","table",null,{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","0",{"scope":"col","children":"Step"}],["$","th","1",{"scope":"col","children":"Where"}],["$","th","2",{"scope":"col","children":"What happens"}],["$","th","3",{"scope":"col","children":"Numbers"}]]}]}],["$","tbody",null,{"children":[["$","tr","0",{"children":[["$","td","0",{"children":"1"}],["$","td","1",{"children":"Editor"}],["$","td","2",{"children":"Debounce fires on the pause; a per-document sequence number lets a late reply be discarded."}],["$","td","3",{"children":"75 ms debounce; seq 41"}]]}],["$","tr","1",{"children":[["$","td","0",{"children":"2"}],["$","td","1",{"children":"Completion Svc → Context Builder"}],["$","td","2",{"children":"Packs prefix, suffix (cut at a structural boundary), imports and recent edits from warm inputs."}],["$","td","3",{"children":"~10 ms; 2,048 tokens: prefix 1,200, suffix 300, retrieval 400, tabs and imports 148"}]]}],["$","tr","2",{"children":[["$","td","0",{"children":"3"}],["$","td","1",{"children":"Repo Retrieval → Code Index"}],["$","td","2",{"children":"A symbol lookup returns the real signature applyDiscount(total: number, code: string) from pricing.ts, as a parsed function chunk with its file path."}],["$","td","3",{"children":"1 exact hit, ~15 ms"}]]}],["$","tr","3",{"children":[["$","td","0",{"children":"4"}],["$","td","1",{"children":"Secret Filter"}],["$","td","2",{"children":"An open tab's API_KEY = \"…\" becomes a typed placeholder that still parses. Down, it falls back to local-only."}],["$","td","3",{"children":"1 value redacted, shape kept"}]]}],["$","tr","4",{"children":[["$","td","0",{"children":"5"}],["$","td","1",{"children":"Completion Cache"}],["$","td","2",{"children":"Hashes the sorted, packed prompt together with the packer and model versions. Nobody has completed this exact context before."}],["$","td","3",{"children":"miss"}]]}],["$","tr","5",{"children":[["$","td","0",{"children":"6"}],["$","td","1",{"children":"Code Model"}],["$","td","2",{"children":"A FIM-trained model fills the gap, with the model family's own sentinel tokens and a stop at the end of the statement. Admission control would have refused it if it could not make the deadline."}],["$","td","3",{"children":"queue + first token ~120 ms"}]]}],["$","tr","6",{"children":[["$","td","0",{"children":"7"}],["$","td","1",{"children":"Completion Svc → Editor"}],["$","td","2",{"children":"Streams subtotal, promoCode);. Sequence 41 is still current, so the editor paints it."}],["$","td","3",{"children":"40 ms network + 10 ms paint; total 270 ms of 300"}]]}],["$","tr","7",{"children":[["$","td","0",{"children":"8"}],["$","td","1",{"children":"Acceptance Data"}],["$","td","2",{"children":"Tab accepts; the plugin tracks the range to the next save, recording ranges and hashes, never code."}],["$","td","3",{"children":"shown 1, accepted 1, retained 1"}]]}]]}]]}]}],[["$","p","0",{"children":"Row 6 takes almost half the budget, and most of that is queueing, not the forward pass. That is where the deadline is lost when a whole company is typing at once. Row 3 made it right: without it the model guesses the signature, just as fast and confident. At 10× the traffic, the queue in front of the model is the first thing to break, so Step 4 puts the deadline on the request and sheds work that cannot meet it. Step 1 matters just as much: cancellation has to reach the inference request itself, or every superseded keystroke still pays for tokens nobody sees."}]]]}]]}]
+34:["$","details",null,{"children":[["$","summary",null,{"children":"Požadavky a kompromisy"}],["$","ul",null,{"lang":"en","children":[["$","li","0",{"children":"Complete inline: suggest the next span as you type, in a few hundred milliseconds."}],["$","li","1",{"children":"Assemble context: build a fill-in-the-middle prompt from cursor prefix/suffix, open tabs, imports."}],["$","li","2",{"children":"Know the repo: retrieve relevant snippets from a code index so completions use real APIs."}],["$","li","3",{"children":"Measure: log acceptance rate and retention of accepted code."}],["$","li","4",{"children":"Agentic chat: a separate mode for multi-file, tool-using edits with reviewable diffs."}]]}],["$","dl",null,{"lang":"en","children":[["$","div","0",{"children":[["$","dt",null,{"children":"A suggestion arrives before it’s stale"}],["$","dd",null,{"children":"The Completion Service streams under a tight latency budget and cancels in-flight requests the moment the developer keeps typing."}]]}],["$","div","1",{"children":[["$","dt",null,{"children":"Completions fit the surrounding code"}],["$","dd",null,{"children":"The Context Builder assembles prefix + suffix (fill-in-the-middle) plus open tabs, imports and recent edits within a token budget."}]]}],["$","div","2",{"children":[["$","dt",null,{"children":"No hallucinated cross-file APIs"}],["$","dd",null,{"children":"Repo Retrieval pulls relevant snippets from a Code Index (embeddings + symbol map) into the context — RAG for code."}]]}],["$","div","3",{"children":[["$","dt",null,{"children":"Fast and cheap under rapid typing"}],["$","dd",null,{"children":"Debounce keystrokes, cancel superseded requests, and serve a Completion Cache hit on repeated context."}]]}],["$","div","4",{"children":[["$","dt",null,{"children":"Optimize real usefulness, not benchmarks"}],["$","dd",null,{"children":"Log acceptance rate (and retention) as the north-star, A/B-testing context, model and latency budgets against it."}]]}],["$","div","5",{"children":[["$","dt",null,{"children":"Nothing sensitive leaks in or out"}],["$","dd",null,{"children":"A Secret Filter redacts secrets/PII from outgoing context, honors training consent, and scans suggestions for leaked or license-risky code."}]]}]]}],["$","dl",null,{"lang":"en","children":[["$","div","0",{"children":[["$","dt",null,{"children":"Debounce + cancel + stream over a blocking call per keystroke"}],["$","dd",null,{"children":"A blocking call returns a suggestion after the developer has typed past it. Stale work must be abandoned so only fresh work finishes — a late completion is worthless."}]]}],["$","div","1",{"children":[["$","dt",null,{"children":"Fill-in-the-middle + curated context over the whole repo, or prefix only"}],["$","dd",null,{"children":"The whole repo blows the token and latency budget; prefix-only ignores the code after the cursor. FIM plus a ranked slice fits both what precedes and follows."}]]}],["$","div","2",{"children":[["$","dt",null,{"children":"Repo retrieval (RAG for code) over per-repo fine-tuning"}],["$","dd",null,{"children":"Per-repo fine-tuning is slow, expensive, and stale between runs. Retrieval gives fresh, precise repo knowledge at request time without training."}]]}],["$","div","3",{"children":[["$","dt",null,{"children":"A code-specialized FIM model over the biggest general chat model"}],["$","dd",null,{"children":"The largest models are too slow for a sub-second inline budget and aren’t FIM-trained. Inline favors smaller, code-specialized, streaming models; heavy reasoning lives in chat mode."}]]}],["$","div","4",{"children":[["$","dt",null,{"children":"Acceptance rate from telemetry over a public code benchmark"}],["$","dd",null,{"children":"Benchmarks don’t capture real context, languages, or usefulness in a live editor, and can look great while acceptance is poor. Whether developers keep suggestions is the honest signal."}]]}]]}]]}]
+35:["$","details",null,{"children":[["$","summary",null,{"children":"Jak návrh vysvětlit na pohovoru"}],["$","dl",null,{"lang":"en","children":[["$","div","0",{"children":[["$","dt",null,{"children":"Pin down what we’re completing"}],["$","dd",null,{"children":"I’ll start by pinning scope: inline completion — the “ghost text” suggestion that appears at your cursor as you type — with chat added later as a separate mode. The number developers feel is latency: a suggestion has a few hundred milliseconds, or they’ve typed past it. The number that says we’re good is whether they accept it. More context and a bigger model both cost time, so the real question is: how do I make completion fast and grounded in their code?"}]]}],["$","div","1",{"children":[["$","dt",null,{"children":"Keystroke to suggestion, on a deadline"}],["$","dd",null,{"children":"The skeleton is thin on purpose: an editor plugin that owns the cursor, the typing pause and the painting, and a completion service that does everything else — assemble the context, call the model, stream the span back. I’d keep it thin because it multiplies; every editor we support is another copy. And this loop is unusual: most of the requests it starts are meant to die. The plugin waits for a pause rather than firing on every key, and the service abandons work in flight the moment another key lands, so what reaches the model still describes where the cursor is."}]]}],["$","div","2",{"children":[["$","dt",null,{"children":"What goes in the prompt"}],["$","dd",null,{"children":"What goes in the prompt is where I’d spend the most time, and it’s the cheapest thing to change later. The model gets the code on both sides of the cursor — prefix and suffix — and writes the span between, so a completion has to agree with the line it’s about to run into, not just the lines above. Around that I’d pack open tabs, the file’s imports and the edits just made, ranked into a small budget. Ranking is the job: recent edits say what this code is about to do, a tab open all week says nothing, and every token I keep is time the developer waits."}]]}],["$","div","3",{"children":[["$","dt",null,{"children":"Ground it in the rest of the repo"}],["$","dd",null,{"children":"Local context runs out the moment I call something defined in a file the model has never seen — it still answers, and it invents the signature. The tempting fix is to teach the model this repository directly, and I’d argue against it: that buys a model which knew the codebase when training stopped. So I’d retrieve instead, from a background-built index with two halves, because there are two questions: what is this function’s exact signature is a symbol lookup, and how does this codebase usually do this is an embedding search. One mechanism doesn’t answer both, and what I take on in exchange is an index I have to keep current."}]]}],["$","div","4",{"children":[["$","dt",null,{"children":"Right-size the model, then skip the waste"}],["$","dd",null,{"children":"For the model I’d filter on the shape of the task before the size: it’s a fill-in-the-middle job, so the first question about a candidate is whether it was trained to do that, and only then how big it can be inside the deadline. I’d take a real accuracy cost there and say so. Streaming changes which number I’d optimize — the developer reads the first line while the rest arrives, so time to the first token is what they feel. Then I’d stop paying for repeats: a cache keyed on the assembled context answers instantly when the same spot comes round."}]]}],"$L39","$L3a","$L3b","$L3c"]}]]}]
+36:["$","details",null,{"children":[["$","summary",null,{"children":["Otázky k procvičení"," · ",6]}],[["$","$L3d","0",{"question":{"q":"Inline completion is shaped above all by…","o":["Model size","A tight latency budget — a late suggestion is useless","Storage"],"a":1,"w":"Suggestions must arrive in a few hundred ms or the developer types past them; debounce, cancel, and streaming exist to hit that deadline."},"practice":true}],["$","$L3d","1",{"question":{"q":"Fill-in-the-middle context includes the code after the cursor because…","o":["Completions must fit both the prefix and the suffix around the cursor","It speeds up the model","It looks nicer"],"a":0,"w":"Code has text after the cursor; FIM lets the model complete a span consistent with what precedes and follows it."},"practice":true}],["$","$L3d","2",{"question":{"q":"Repo retrieval (RAG for code) exists to…","o":["Cache suggestions","Fine-tune per repo","Ground completions in functions/types defined elsewhere in the codebase"],"a":2,"w":"An embeddings + symbol index pulls relevant repo code into context so the model uses real APIs instead of hallucinating cross-file ones."},"practice":true}],["$","$L3d","3",{"question":{"q":"The biggest latency wins under fast typing come from…","o":["A bigger GPU fleet","Debounce, cancel superseded requests, and cache by context","A larger model"],"a":1,"w":"Most in-flight completions are invalidated by the next keystroke; not computing throwaway work beats brute-forcing it."},"practice":true}],["$","$L3d","4",{"question":{"q":"The north-star quality metric is…","o":["Acceptance rate (and retention) from live telemetry","Suggestions generated","A public code benchmark"],"a":0,"w":"Whether developers accept and keep suggestions measures real usefulness that offline benchmarks miss; it’s the A/B target."},"practice":true}],["$","$L3d","5",{"question":{"q":"Starving the model of context produces…","o":["Empty suggestions","Slower completions","Plausible but wrong code — invented APIs and signatures, silently"],"a":2,"w":"Without file/repo context the model guesses functions and imports that don’t exist; grounding via context + retrieval is the fix."},"practice":true}]]]}]
+37:["$","details",null,{"children":[["$","summary",null,{"children":"Hlavní principy a pojmy"}],["$","ul",null,{"lang":"en","children":[["$","li","0",{"children":"Latency-bound — debounce, cancel, stream — a late completion is worthless"}],["$","li","1",{"children":"Context builder — fill-in-the-middle prefix/suffix + open tabs + imports, on a budget"}],["$","li","2",{"children":"Repo retrieval — RAG for code — embeddings + symbol index ground completions in the repo"}],["$","li","3",{"children":"Code model — code-specialized, FIM-tuned, fast and streaming"}],["$","li","4",{"children":"Latency tricks — debounce + cancel + cache beat brute-force hardware"}],["$","li","5",{"children":"Acceptance rate — the north-star metric — the developer is the eval"}],["$","li","6",{"children":"Agent mode — a separate powerful, multi-file, tool-using, diff-based loop"}],["$","li","7",{"children":"Privacy — redact secrets, opt-in training, filter risky output — trust is the moat"}],["$","li","8",{"children":"The failure — too little context → confident, hallucinated code, silently"}]]}],["$","dl",null,{"lang":"en","children":[["$","div","0",{"children":[["$","dt",null,{"children":"How to read this"}],["$","dd",null,{"children":"Each step opens with a real design decision — you make the call before I show you what ships. Watch the diagram grow, hover any box, replay the flow. At the end, starve the context to feel the assistant’s quiet failure. Hit Begin."}]]}],["$","div","1",{"children":[["$","dt",null,{"children":"Latency is the product"}],["$","dd",null,{"children":"Unlike batch AI, inline completion is judged in milliseconds. Debounce, cancellation, and streaming aren’t optimizations — they’re the core UX. The whole system is shaped by \"fast enough to accept before you’d have typed it yourself.\""}]]}],["$","div","2",{"children":[["$","dt",null,{"children":"Signal per token"}],["$","dd",null,{"children":"With a tight budget, context assembly is a ranking problem: get the most useful bytes in. Prefix/suffix and nearby files are the base; the next step widens the lens to the whole repo without blowing the budget."}]]}],["$","div","3",{"children":[["$","dt",null,{"children":"Grounding beats guessing"}],["$","dd",null,{"children":"Retrieval is what turns \"statistically likely code\" into \"code that fits your project.\" The index is built and refreshed in the background; the more relevant it makes the context, the fewer hallucinated symbols — the core quality lever."}]]}],["$","div","4",{"children":[["$","dt",null,{"children":"Right-size the model to the deadline"}],["$","dd",null,{"children":"There isn’t one model — inline wants fast + FIM; agentic chat wants powerful + multi-step. Matching model to mode is how you hit both the latency bar and the hard-task bar."}]]}],["$","div","5",{"children":[["$","dt",null,{"children":"Don’t compute what you’ll throw away"}],["$","dd",null,{"children":"Most in-flight completions get invalidated by the next keystroke. Debounce + cancel stop paying for them; caching reuses the ones that recur. Latency is won by not doing work as much as by doing it fast."}]]}],["$","div","6",{"children":[["$","dt",null,{"children":"The developer is the eval"}],["$","dd",null,{"children":"Every accept/reject is a live label on suggestion quality in real context. Acceptance-rate telemetry turns the editor into a continuous evaluation harness — far more honest than any static benchmark."}]]}],["$","div","7",{"children":[["$","dt",null,{"children":"Two modes, two budgets"}],["$","dd",null,{"children":"Inline = fast, local, ghost-text. Agentic = powerful, multi-file, diff-based. Sharing context/retrieval but splitting the models and latency budgets is how one assistant serves both \"finish this line\" and \"do this task.\""}]]}],["$","div","8",{"children":["$L3e","$L3f"]}]]}]]}]
+41:T4dac,# Context packing under a hard token budget: the same toy repository packed into
+# the same window three ways, printing what each one costs and what it delivers.
+#
+# The cursor file (its prefix and suffix) is assumed to be in the window already
+# — that is fill-in-the-middle, and it is not optional. What is being rationed
+# here is everything ELSE: the rest of the repository, squeezed into whatever
+# tokens are left. That budget is the subject of the page's step 2, and what it
+# fails to carry is the page's step 3.
+
+# The simplifications, stated up front, all of them in the baseline's favour:
+#   · Files here are 20-45 lines. Real source files run three to five times
+#     longer, and only the whole-file strategy pays for that length.
+#   · tok_count charges nothing for whitespace. A real tokenizer bills every
+#     level of indentation, which again is a cost only whole files pay.
+#   · The budget below is a QUARTER of the entire repository. A real assistant
+#     packs a few thousand tokens against a repo of millions.
+#   · Relevance ranking works here partly because the cursor file imports the
+#     module by name. That is genuine — the packer really does have that line —
+#     but it is the easy case; when the symbol is re-exported or resolved
+#     dynamically, ranking gets noisier and the cheap unit matters more, not less.
+# Absolute token counts are approximate. The ratios between two packings of the
+# same text are not, and every one of the four above shortens the ratio printed.
+
+BUDGET_TOKENS = 400          # <- change this first
+
+
+# ---------------------------------------------------------------- the toy repo
+# Seven files. One of them holds the cursor and is never packed — it is the
+# prefix and suffix, and it is already in the window. The other six are what
+# the budget has to choose between.
+CURSOR_FILE = "ui/checkout.py"
+
+REPO = [
+    ("ui/checkout.py", '''
+from ui.cart import Cart
+from billing.charges import charge_card
+
+
+def complete_checkout(cart, customer_id, idempotency_key):
+    """Charge the cart total and return the receipt."""
+    total = cart.total_cents()
+    if total <= 0:
+        raise ValueError("empty cart")
+    receipt = charge_card(
+'''),
+
+    ("ui/cart.py", '''
+from ui.widgets import format_money
+
+
+class CartLine:
+    def __init__(self, sku, qty, unit_cents):
+        self.sku = sku
+        self.qty = qty
+        self.unit_cents = unit_cents
+
+    def subtotal_cents(self):
+        return self.qty * self.unit_cents
+
+
+class Cart:
+    """A basket of lines, plus the discounts applied to it."""
+
+    def __init__(self, lines=None, discounts=None):
+        self.lines = lines or []
+        self.discounts = discounts or []
+
+    def add(self, sku, qty, unit_cents):
+        self.lines.append(CartLine(sku, qty, unit_cents))
+        return self
+
+    def total_cents(self):
+        gross = sum(line.subtotal_cents() for line in self.lines)
+        for discount in self.discounts:
+            gross -= discount.amount_cents(gross)
+        return max(0, gross)
+
+    def describe(self):
+        return ", ".join(format_money(l.subtotal_cents()) for l in self.lines)
+'''),
+
+    ("tests/test_cart.py", '''
+from ui.cart import Cart, CartLine
+
+
+def test_empty_cart_totals_zero():
+    assert Cart().total_cents() == 0
+
+
+def test_line_subtotal_multiplies():
+    line = CartLine("sku-1", 3, 250)
+    assert line.subtotal_cents() == 750
+
+
+def test_cart_sums_its_lines():
+    cart = Cart().add("sku-1", 2, 500).add("sku-2", 1, 125)
+    assert cart.total_cents() == 1125
+
+
+def test_describe_lists_every_line():
+    cart = Cart().add("sku-1", 1, 100).add("sku-2", 1, 200)
+    assert cart.describe().count(",") == 1
+'''),
+
+    ("ui/widgets.py", '''
+CURRENCY = "USD"
+SYMBOLS = {"USD": "$", "EUR": "\\u20ac", "GBP": "\\u00a3"}
+
+
+def format_money(amount_cents, currency=CURRENCY):
+    """Render minor units as a display string."""
+    symbol = SYMBOLS.get(currency, "")
+    return "%s%d.%02d" % (symbol, amount_cents // 100, amount_cents % 100)
+
+
+def truncate(text, width=40):
+    if len(text) <= width:
+        return text
+    return text[: width - 1] + "\\u2026"
+
+
+def render_line_item(line, currency=CURRENCY):
+    label = truncate("%s x%d" % (line.sku, line.qty))
+    return "%-40s %s" % (label, format_money(line.subtotal_cents(), currency))
+
+
+def render_banner(title, width=60):
+    pad = max(0, width - len(title) - 2)
+    return "= %s %s" % (title, "=" * pad)
+'''),
+
+    ("billing/charges.py", '''
+import logging
+
+from billing.gateway import Gateway, GatewayError
+from util.logging import audit
+
+log = logging.getLogger(__name__)
+GATEWAY = Gateway()
+
+
+class Charge:
+    def __init__(self, id, customer_id, amount_cents, status):
+        self.id = id
+        self.customer_id = customer_id
+        self.amount_cents = amount_cents
+        self.status = status
+
+
+def _idempotency_scope(customer_id, key):
+    """Scope a client key to one customer so two customers cannot collide."""
+    return "%s:%s" % (customer_id, key)
+
+
+def charge_card(customer_id, amount_cents, idempotency_key, capture=True):
+    """Charge a stored card. Returns a Charge, raises GatewayError."""
+    scope = _idempotency_scope(customer_id, idempotency_key)
+    existing = GATEWAY.lookup(scope)
+    if existing is not None:
+        return existing
+    charge = GATEWAY.authorize(customer_id, amount_cents, scope)
+    if capture:
+        GATEWAY.capture(charge.id)
+    audit("charge", customer_id, amount_cents)
+    return charge
+
+
+def void_charge(charge_id, reason):
+    """Void an authorized charge that was never captured."""
+    log.info("voiding %s: %s", charge_id, reason)
+    return GATEWAY.void(charge_id)
+
+
+def list_charges(customer_id, limit=50):
+    """Charges for one customer, newest first."""
+    rows = GATEWAY.query(customer_id, limit)
+    return sorted(rows, key=lambda row: row.created_at, reverse=True)
+'''),
+
+    ("billing/refunds.py", '''
+from billing.charges import Charge, list_charges
+from util.logging import audit
+
+
+class RefundError(Exception):
+    pass
+
+
+def refundable_cents(charge):
+    """How much of a captured charge is still refundable."""
+    if charge.status != "captured":
+        return 0
+    return charge.amount_cents
+
+
+def refund_charge(charge_id, amount_cents, reason):
+    """Refund part or all of a captured charge."""
+    if amount_cents <= 0:
+        raise RefundError("refund must be positive")
+    audit("refund", charge_id, amount_cents)
+    return {"charge_id": charge_id, "amount_cents": amount_cents, "reason": reason}
+
+
+def refunds_for_customer(customer_id):
+    return [c for c in list_charges(customer_id) if c.status == "refunded"]
+'''),
+
+    ("util/logging.py", '''
+EVENTS = []
+
+
+def audit(kind, subject, amount_cents=0):
+    """Append one structured audit row. Never carries payload content."""
+    EVENTS.append((kind, subject, amount_cents))
+    return len(EVENTS)
+
+
+def drain():
+    rows, EVENTS[:] = list(EVENTS), []
+    return rows
+'''),
+]
+
+# The order the developer last touched these files, most recent first. The file
+# holding the definition is fourth: they have not opened it this session, which
+# is the ordinary case and exactly the one step 3 exists to answer.
+MRU = ["ui/cart.py", "tests/test_cart.py", "ui/widgets.py",
+       "billing/charges.py", "billing/refunds.py", "util/logging.py"]
+
+SIGNATURE = "def charge_card(customer_id, amount_cents, idempotency_key, capture=True):"
+
+# DERIVED, never a literal. This is the name the report puts in the task line
+# and the last column header, and it is read out of the one string the packers
+# actually search for — so a label cannot describe a different symbol from the
+# one being hunted. It used to be its own constant sitting directly under
+# BUDGET_TOKENS, which made it look like a second knob: editing it relabelled
+# every column and both verdicts while the mechanism went on looking for
+# charge_card, and every test stayed green because they all name SIGNATURE.
+NEEDED = SIGNATURE.split("(")[0][len("def "):]
+
+
+# ------------------------------------------------------------ STEP 1 - tokens
+def tok_count(text):
+    """Approximate a BPE tokenizer: ~4 characters of an identifier per token,
+    one token per punctuation mark. Whitespace is free here and is NOT free in a
+    real tokenizer, which charges for every level of indentation — another bias
+    in the whole-file baseline's favour, not against it. Absolute counts are
+    approximate; the RATIO between two packings of the same text is not."""
+    n, i = 0, 0
+    while i < len(text):
+        ch = text[i]
+        if ch.isspace():
+            i += 1
+        elif ch.isalnum() or ch == "_":
+            j = i
+            while j < len(text) and (text[j].isalnum() or text[j] == "_"):
+                j += 1
+            n += -(-(j - i) // 4)          # ceil(chars / 4)
+            i = j
+        else:
+            n += 1
+            i += 1
+    return n
+
+
+# --------------------------------------------------- STEP 2 - identifier terms
+STOP = {"import", "from", "def", "class", "return", "self", "if", "is", "in",
+        "for", "not", "none", "true", "false", "and", "or", "the", "raise",
+        "str", "int", "len", "list", "sum", "max", "min", "sorted"}
+
+
+def subwords(name):
+    """Split an identifier the way code search has to: charge_card -> charge,
+    card; GatewayError -> gateway, error. Without this, term overlap on code is
+    nearly useless — every identifier is its own unique token and two files that
+    talk about the same thing share no words at all."""
+    out, cur = [], ""
+    for ch in name:
+        if ch == "_":
+            if cur:
+                out.append(cur.lower())
+            cur = ""
+        elif ch.isupper() and cur and not cur[-1].isupper():
+            out.append(cur.lower())
+            cur = ch
+        else:
+            cur += ch
+    if cur:
+        out.append(cur.lower())
+    return [w for w in out if w]
+
+
+def terms(text):
+    out, i = set(), 0
+    while i < len(text):
+        if text[i].isalnum() or text[i] == "_":
+            j = i
+            while j < len(text) and (text[j].isalnum() or text[j] == "_"):
+                j += 1
+            for w in subwords(text[i:j]):
+                if w not in STOP and len(w) > 1:
+                    out.add(w)
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def score(text, query_terms):
+    """How many distinct query terms this text covers. Coverage, deliberately,
+    and not cosine: coverage rewards a big file for containing more, so the file
+    that actually holds the definition ranks first. A length-normalised score
+    would push that big file DOWN the list and make the baseline look worse than
+    it is. The baseline gets the generous ranking."""
+    return len(terms(text) & query_terms)
+
+
+# ----------------------------------------------- STEP 3 - parse into symbols
+def split_symbols(src):
+    """Top-level defs and classes, each as (signature_line, whole_block). The
+    header (imports, module constants) is whatever precedes the first one. This
+    is a stand-in for a real parser; the page's step 3 argues the same point in
+    stronger form — split on parsed structure, never every N tokens, because
+    half a function is close to unretrievable."""
+    lines = src.strip("\n").split("\n")
+    header, syms, cur = [], [], None
+    for line in lines:
+        starts = line[:1] not in (" ", "\t", "") and (
+            line.startswith("def ") or line.startswith("class "))
+        if starts:
+            if cur:
+                syms.append(cur)
+            cur = [line, [line]]
+        elif cur:
+            cur[1].append(line)
+        else:
+            header.append(line)
+    if cur:
+        syms.append(cur)
+    return ("\n".join(header).strip("\n"),
+            [(sig, "\n".join(block).strip("\n")) for sig, block in syms])
+
+
+FILES = dict(REPO)
+PACKABLE = [p for p, _ in REPO if p != CURSOR_FILE]
+PARSED = {path: split_symbols(src) for path, src in REPO}
+SYMBOLS = [(path, sig, block)
+           for path in PACKABLE for sig, block in PARSED[path][1]]
+
+# The query is what the packer actually has at request time: the cursor file's
+# imports and the lines just above the caret. Nothing is hand-fed to it.
+QUERY = terms(FILES[CURSOR_FILE])
+
+# The last line of the cursor file IS the caret line. Reading it here instead of
+# retyping it into the report is the same rule as NEEDED above: the task line
+# quotes the text the packer is actually staring at, so the three cannot drift.
+CURSOR_CALL = FILES[CURSOR_FILE].strip("\n").rstrip().split("\n")[-1].strip()
+
+# One ranking function, used for both units. The only thing that differs
+# between the strategies below is WHAT gets ranked — a file or a symbol.
+RANKED_FILES = sorted(PACKABLE, key=lambda p: (-score(FILES[p], QUERY), p))
+RANKED_SYMBOLS = sorted(
+    range(len(SYMBOLS)),
+    key=lambda i: (-score(SYMBOLS[i][1] + " " + SYMBOLS[i][0], QUERY),
+                   SYMBOLS[i][0], SYMBOLS[i][1]))
+
+
+# -------------------------------------------------- STEP 4 - the three packers
+def _greedy_files(order, budget):
+    """Concatenate whole files in `order` while they fit, skipping any that do
+    not. Skipping rather than stopping at the first oversized file is the
+    charitable version of this baseline — stop-at-first does strictly worse."""
+    parts, names, spent = [], [], 0
+    for path in order:
+        block = "# %s\n%s" % (path, FILES[path])
+        cost = tok_count(block)
+        if spent + cost <= budget:
+            parts.append(block)
+            names.append(path)
+            spent += cost
+    return {"text": "\n".join(parts), "spent": spent,
+            "packed": ", ".join(n.split("/")[-1] for n in names) or "nothing",
+            # A whole file is all body: this strategy has no cheap unit to
+            # spend on a signature it does not also buy an implementation for.
+            "all_sigs": len(names) == len(PACKABLE), "bodies": len(names)}
+
+
+def pack_mru(budget):
+    return _greedy_files(MRU, budget)
+
+
+def pack_relevance(budget):
+    return _greedy_files(RANKED_FILES, budget)
+
+
+def pack_repo_map(budget):
+    """Signatures first — one line per symbol, carrying its file path — in the
+    same ranked order the whole-file packer uses, then the full bodies of the
+    highest-ranked symbols in whatever budget is left. A signature answers "what
+    are the arguments"; a body answers "how does this codebase do it". The page's
+    step 3 calls those two different questions and gives them two different
+    halves of the index."""
+    parts, spent, sigs, complete = [], 0, 0, True
+    for path in RANKED_FILES:
+        block = "# %s\n%s" % (path, "\n".join(
+            sig + " ..." for sig, _ in PARSED[path][1]))
+        cost = tok_count(block)
+        if spent + cost <= budget:
+            parts.append(block)
+            spent += cost
+            sigs += len(PARSED[path][1])
+        else:
+            complete = False
+    # Bodies only once every signature is in — the map is the cheap half, and a
+    # window that can name every symbol but explain none still stops the model
+    # inventing a call. And this loop STOPS at the first body that will not fit
+    # rather than skipping ahead to a smaller one: a body earns its tokens only
+    # by outranking what it displaces. The file packer above is allowed to skip,
+    # which is the kinder rule; the baseline gets it and this strategy does not.
+    bodies = 0
+    if complete:
+        for i in RANKED_SYMBOLS:
+            path, _sig, block = SYMBOLS[i]
+            body = "# %s\n%s" % (path, block)
+            cost = tok_count(body)
+            if spent + cost > budget:
+                break
+            parts.append(body)
+            spent += cost
+            bodies += 1
+    return {"text": "\n".join(parts), "spent": spent,
+            "packed": "%d signatures + %d bod%s"
+                      % (sigs, bodies, "y" if bodies == 1 else "ies"),
+            "all_sigs": complete, "bodies": bodies}
+
+
+STRATEGIES = [
+    ("most-recent files", pack_mru),
+    ("whole files by relevance", pack_relevance),
+    ("repo map + bodies", pack_repo_map),
+]
+
+
+def pack(name, budget):
+    return dict(STRATEGIES)[name](budget)
+
+
+def sigs_in(window):
+    """Signatures from anywhere in the repo that reached the window. The same
+    measure for every strategy — this is the unit the model needs to not invent
+    a call, and it is what the budget is really buying."""
+    return sum(1 for _p, sig, _b in SYMBOLS if sig in window)
+
+
+REPO_TOKENS = sum(tok_count(FILES[p]) for p in PACKABLE)
+
+# Not the same number as REPO_TOKENS, and the difference is the whole reason
+# this constant exists: every packed block also pays for its own "# <path>"
+# header line, so packing all six files costs more than the six files are worth.
+# Scanning min_budget only to REPO_TOKENS stopped 45 tokens BELOW the worst case
+# a file packer can need — reorder MRU so billing/charges.py is the oldest file
+# and the scan ran out before reaching it, and min_budget reported a miss that
+# was really a scan that ended too early. This is the true ceiling: at this
+# budget every strategy has packed everything it will ever pack.
+PACKED_ALL_TOKENS = sum(tok_count("# %s\n%s" % (p, FILES[p])) for p in PACKABLE)
+
+
+def min_budget(name):
+    """Smallest budget at which this strategy gets the exact signature in, or
+    None if it never does. Found by scanning, not by formula: greedy packing
+    with skip is not monotone in the budget, so the answer has to be looked for
+    rather than derived. None is a real answer, not an impossible one — delete
+    the file holding the definition and every strategy misses at every budget —
+    so the report prints it rather than formatting it as a number."""
+    for b in range(0, PACKED_ALL_TOKENS + 1):
+        if SIGNATURE in pack(name, b)["text"]:
+            return b
+    return None
+
+
+# ------------------------------------------------------------ STEP 5 - report
+MIN_BUDGET = {name: min_budget(name) for name, _ in STRATEGIES}
+
+
+def min_budget_or_inf(name):
+    """The same number, with "never" spelled as infinity so the three strategies
+    can be ordered even when one of them never gets the line in at all. That is
+    the honest ordering: a packing that never delivers the signature is not
+    cheap, it is infinitely expensive."""
+    b = MIN_BUDGET[name]
+    return float("inf") if b is None else b
+
+
+RESULTS = [(name, pack(name, BUDGET_TOKENS)) for name, _ in STRATEGIES]
+
+print("repo: %d files, %d symbols, %d tokens in full; the cursor sits in %s"
+      % (len(PACKABLE), len(SYMBOLS), REPO_TOKENS, CURSOR_FILE))
+print("task: complete `%s` on %d tokens = %d%% of the whole repo"
+      % (CURSOR_CALL, BUDGET_TOKENS, 100 * BUDGET_TOKENS // REPO_TOKENS))
+print()
+print("%-24s %5s  %-24s %5s %7s  %s"
+      % ("strategy", "spent", "what reached the window", "sigs", "tok/sig", NEEDED))
+for name, res in RESULTS:
+    got = sigs_in(res["text"])
+    print("%-24s %5d  %-24s %2d/%-2d %7s  %s"
+          % (name, res["spent"], res["packed"][:24], got, len(SYMBOLS),
+             ("%.1f" % (res["spent"] / got)) if got else "-",
+             "exact" if SIGNATURE in res["text"] else "invented"))
+print()
+BASELINE = "whole files by relevance"
+print("smallest budget that gets the exact signature into the window:")
+for name, _ in STRATEGIES:
+    b, base = MIN_BUDGET[name], MIN_BUDGET[BASELINE]
+    ratio = ("   (%.1fx cheaper than whole files)" % (base / b)
+             if name == "repo map + bodies" and b and base else "")
+    print("  %-24s %12s%s"
+          % (name, "never" if b is None else "%d tokens" % b, ratio))
+print()
+carry = [n for n, r in RESULTS if SIGNATURE in r["text"]]
+print("windows carrying the real parameter list: %s"
+      % (", ".join(carry) if carry else "none - every one leaves it to be invented"))
+print("  %s" % (SIGNATURE if carry else
+                "%s(...)  <- whatever the model decides it is" % NEEDED))38:["$","details","0",{"children":[["$","summary",null,{"children":["Cvičení v Pythonu",""," · ",["$","span",null,{"lang":"en","children":"The budget ran out before the definition got in"}]]}],["$","p",null,{"lang":"en","children":"One toy repository packed into the same context window three ways — most-recently-opened files, whole files by relevance, and a repo map of signatures plus the bodies that earn their tokens — running for real in your browser. It prints what each packing spends, how many of the repo’s 21 definitions reach the window, and whether the model gets charge_card’s real parameter list or has to invent it. Change BUDGET_TOKENS, hit Run, and watch the definition cross the line."}],["$","ol",null,{"lang":"en","className":"reader_notes__zl6PM","children":[["$","li","0",{"children":"The cursor’s prefix and suffix are already in the window — that is fill-in-the-middle. What the budget rations is everything else (step 2)."}],["$","li","1",{"children":"Whole-file packing spends 86% of the budget and delivers 6 of 21 signatures, none of them the one being called: the tokens went on imports, tests and unrelated functions."}],["$","li","2",{"children":"Recency is not relevance. The file holding the definition was opened four files ago, so it needs 1211 tokens to arrive — the case step 3 exists to answer."}],["$","li","3",{"children":"A signature is the cheap unit: 94 tokens buys the exact parameter list, against 449 for the whole file carrying the same line — 4.8× (step 3’s symbol map, beside the embedding half)."}],["$","li","4",{"children":"When that line is missing the model does not stall, it guesses the arguments and compiles in its own imagination — this page’s starve the context, one call wide."}]]}],["$","div",null,{"className":"reader_exampleCode__LFL7J","children":[["$","$L40",null,{"lang":"cs"}],["$","pre",null,{"tabIndex":0,"lang":"en","aria-label":"The budget ran out before the definition got in","children":["$","code",null,{"children":"$41"}]}]]}],"$L42"]}]
+39:["$","div","5",{"children":[["$","dt",null,{"children":"Let the developer be the judge"}],["$","dd",null,{"children":"To know whether it works I’d log suggestions shown against suggestions accepted, then whether the accepted code is still there later. I wouldn’t put a public benchmark beside it: that scores a model, and what the developer reacts to is the model plus the packer plus the index plus the deadline. And I wouldn’t read acceptance as one number — sliced by language and by repository it usually says we’re strong in one place and pointless in another, and an aggregate that moved because the user mix moved gets read as a quality change."}]]}]
+3a:["$","div","6",{"children":[["$","dt",null,{"children":"A second mode, and trust both ways"}],["$","dd",null,{"children":"Developers also ask for things that aren’t a next line — add tests here, change this across these files. I’d serve that as a second mode rather than stretching the first: the two have opposite budgets and share only plumbing — the same index, the same privacy layer, a different model on a different cadence. The part people skip is the output. Inline is accepted by not being deleted; an agent’s output is a diff somebody has to read and approve, and building that review surface is product work, not a model choice. Both modes carry private source out of the building, so I’d put a filter on that path and I’d rather it make the assistant worse than riskier."}]]}]
+3b:["$","div","7",{"children":[["$","dt",null,{"children":"What I’d watch, and how it fails"}],["$","dd",null,{"children":"What I’d watch: client-side latency against the budget, acceptance and retention, cache hit rate, filter health. The failure I’d plan for is the one that pages nobody: every service stays up, the latency chart improves, and the suggestions get quietly worse, because what degraded was how much of the codebase reached the prompt, and nothing in the request path can tell a full prompt from a thin one. So I’d monitor context coverage directly: how often retrieval came back empty, how often the packer hit its ceiling. And I’d never read a latency win on its own: the cheapest way to get faster is to send less."}]]}]
+3c:["$","div","8",{"children":[["$","dt",null,{"children":"Close on the trade-off"}],["$","dd",null,{"children":"So: a loop that throws most of its work away to hit the deadline, a prompt packed from both sides of the cursor on a budget, an index that grounds it in this repository, a small fast model with a cache in front, accept-and-keep behaviour as the scorecard, a separate deliberate mode for the bigger asks, and a filter on everything crossing the boundary. Every dial trades grounding against speed, and I’d rather name where on that line I’m sitting than pretend a setting wins both. With more time I’d take on the degraded case — the loop assumes a round trip inside a few hundred milliseconds, and a developer on a bad connection still types."}]]}]
+3e:["$","dt",null,{"children":"Trust is the moat"}]
+3f:["$","dd",null,{"children":"Developers only adopt an assistant they trust with their source. Explicit consent, secret redaction, and output filtering aren’t compliance checkboxes — they’re the precondition for anyone letting the tool near a private repo."}]
+42:["$","a",null,{"href":"https://vibeengines.com/ai-system-design/ai-coding-assistant-system-design","target":"_blank","rel":"noopener noreferrer","children":["Spustit cvičení na Vibe Engines"," ↗"]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#000000","media":"(prefers-color-scheme: dark)"}],["$","meta","3",{"name":"theme-color","content":"#f5f5f7","media":"(prefers-color-scheme: light)"}]]
+43:I[6869,[],"IconMark"]
+15:[["$","title","0",{"children":"Asistent pro psaní kódu · AI engineering | Martin Švanda"}],["$","meta","1",{"name":"description","content":"Vývojář píše a návrh musí dorazit dřív, než se kód změní. Editor spojí okolí kurzoru se souvisejícími soubory a při dalším úhozu zruší zastaralý požadavek."}],["$","meta","2",{"name":"application-name","content":"Martin Švanda — AI Systems Architect & Technical Lead"}],["$","link","3",{"rel":"author","href":"https://svanda.tech"}],["$","meta","4",{"name":"author","content":"Martin Švanda"}],["$","link","5",{"rel":"manifest","href":"/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"generator","content":"Next.js"}],["$","meta","7",{"name":"keywords","content":"Martin Švanda,portfolio,AgenticDev,AI,LLM,Praut,CTO,softwarová architektura"}],["$","meta","8",{"name":"referrer","content":"origin-when-cross-origin"}],["$","meta","9",{"name":"creator","content":"Martin Švanda"}],["$","meta","10",{"name":"publisher","content":"Martin Švanda"}],["$","meta","11",{"name":"robots","content":"index, follow"}],["$","meta","12",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","meta","13",{"name":"category","content":"technologie"}],["$","meta","14",{"name":"classification","content":"Profesní portfolio"}],["$","link","15",{"rel":"canonical","href":"https://svanda.tech/engineering/ai-coding-assistant-system-design/"}],["$","link","16",{"rel":"alternate","hrefLang":"cs","href":"https://svanda.tech/engineering/ai-coding-assistant-system-design/"}],["$","link","17",{"rel":"alternate","hrefLang":"en","href":"https://svanda.tech/en/engineering/ai-coding-assistant-system-design/"}],["$","meta","18",{"name":"format-detection","content":"telephone=no, address=no, email=no"}],["$","meta","19",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","20",{"name":"apple-mobile-web-app-title","content":"Martin Švanda — AI Systems Architect & Technical Lead"}],["$","meta","21",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","22",{"property":"og:title","content":"Asistent pro psaní kódu · AI engineering"}],["$","meta","23",{"property":"og:description","content":"Vývojář píše a návrh musí dorazit dřív, než se kód změní. Editor spojí okolí kurzoru se souvisejícími soubory a při dalším úhozu zruší zastaralý požadavek."}],["$","meta","24",{"property":"og:url","content":"https://svanda.tech/engineering/ai-coding-assistant-system-design/"}],["$","meta","25",{"property":"og:site_name","content":"Martin Švanda — AI Systems Architect & Technical Lead"}],["$","meta","26",{"property":"og:locale","content":"cs_CZ"}],["$","meta","27",{"property":"og:image","content":"https://svanda.tech/portfolio-og.png"}],["$","meta","28",{"property":"og:image:width","content":"1920"}],["$","meta","29",{"property":"og:image:height","content":"1080"}],["$","meta","30",{"property":"og:image:alt","content":"Martin Švanda — AI a LLM systémy, softwarová architektura"}],["$","meta","31",{"property":"og:type","content":"website"}],["$","meta","32",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","33",{"name":"twitter:title","content":"Asistent pro psaní kódu · AI engineering"}],["$","meta","34",{"name":"twitter:description","content":"Vývojář píše a návrh musí dorazit dřív, než se kód změní. Editor spojí okolí kurzoru se souvisejícími soubory a při dalším úhozu zruší zastaralý požadavek."}],["$","meta","35",{"name":"twitter:image","content":"https://svanda.tech/portfolio-og.png"}],["$","meta","36",{"name":"twitter:image:alt","content":"Martin Švanda — AI a LLM systémy, softwarová architektura"}],["$","meta","37",{"name":"twitter:image:width","content":"1920"}],["$","meta","38",{"name":"twitter:image:height","content":"1080"}],["$","link","39",{"rel":"shortcut icon","href":"/favicon-ms.svg"}],["$","link","40",{"rel":"icon","href":"/favicon-ms.svg"}],["$","$L43","41",{}]]
+1e:null
