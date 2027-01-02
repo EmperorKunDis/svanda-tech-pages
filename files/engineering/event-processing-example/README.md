@@ -1,6 +1,6 @@
 # Reproducible event-processing example
 
-This is a new, illustrative Node.js example for the portfolio. It is **not** extracted from PostHub, Tatooine, or any client system and is **not** a benchmark of those products.
+This is a new, illustrative Node.js example for the portfolio. It is **not** extracted from PostHub or any client system and is **not** a benchmark of those products.
 
 Run with Node.js 22 or newer in this directory:
 

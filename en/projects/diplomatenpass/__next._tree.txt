@@ -1,7 +1,7 @@
-:HL["/_next/static/css/f147d3fd8410f2d3.css","style"]
-:HL["/_next/static/css/0dec912f7d34e271.css","style"]
+:HL["/_next/static/css/2471bc21f2f67d0a.css","style"]
+:HL["/_next/static/css/7d1cfe56e900f4df.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"diplomatenpass","s":["agenticdev"]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"en","h":131184,"c":"$Q2"}]]
-0:{"b":"pxpA02uC9xe3iHzm9ojlp","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"maYWg2PknEdcF8E3jyekF","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

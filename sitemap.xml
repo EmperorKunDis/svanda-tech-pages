@@ -402,90 +402,6 @@
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://svanda.tech/projekty/ai-telemarketing/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ai-telemarketing/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ai-telemarketing/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/ai-telemarketing/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ai-telemarketing/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ai-telemarketing/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/multi-tool-agent/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/multi-tool-agent/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/multi-tool-agent/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/multi-tool-agent/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/multi-tool-agent/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/multi-tool-agent/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/agentic-kundis/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/agentic-kundis/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/agentic-kundis/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/agentic-kundis/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/agentic-kundis/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/agentic-kundis/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/emperor-codex/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/emperor-codex/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/emperor-codex/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/emperor-codex/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/emperor-codex/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/emperor-codex/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/agent-vocas/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/agent-vocas/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/agent-vocas/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/agent-vocas/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/agent-vocas/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/agent-vocas/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/agent-harnesses/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/agent-harnesses/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/agent-harnesses/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/agent-harnesses/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/agent-harnesses/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/agent-harnesses/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
 <loc>https://svanda.tech/projekty/zephyr/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/zephyr/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/zephyr/" />
@@ -500,48 +416,6 @@
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://svanda.tech/projekty/lightrag/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/lightrag/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/lightrag/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/lightrag/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/lightrag/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/lightrag/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/ssh-embedding-local-rag/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ssh-embedding-local-rag/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ssh-embedding-local-rag/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/ssh-embedding-local-rag/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ssh-embedding-local-rag/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ssh-embedding-local-rag/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/face-animation/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/face-animation/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/face-animation/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/face-animation/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/face-animation/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/face-animation/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
 <loc>https://svanda.tech/projekty/ai-spin-that-shit/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ai-spin-that-shit/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ai-spin-that-shit/" />
@@ -552,34 +426,6 @@
 <loc>https://svanda.tech/en/projects/ai-spin-that-shit/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ai-spin-that-shit/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ai-spin-that-shit/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/screen-qa-system/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/screen-qa-system/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/screen-qa-system/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/screen-qa-system/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/screen-qa-system/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/screen-qa-system/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/comfyui-pipelines/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/comfyui-pipelines/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/comfyui-pipelines/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/comfyui-pipelines/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/comfyui-pipelines/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/comfyui-pipelines/" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
@@ -612,34 +458,6 @@
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://svanda.tech/projekty/praut-ai-kurz/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/praut-ai-kurz/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/praut-ai-kurz/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/praut-ai-kurz/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/praut-ai-kurz/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/praut-ai-kurz/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/ai-pro-zs-a-ss/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ai-pro-zs-a-ss/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ai-pro-zs-a-ss/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/ai-pro-zs-a-ss/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ai-pro-zs-a-ss/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ai-pro-zs-a-ss/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
 <loc>https://svanda.tech/projekty/puls-akademie/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/puls-akademie/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/puls-akademie/" />
@@ -664,20 +482,6 @@
 <loc>https://svanda.tech/en/projects/montexbau/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/montexbau/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/montexbau/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/ucetnictvi-builder-team/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ucetnictvi-builder-team/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ucetnictvi-builder-team/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/ucetnictvi-builder-team/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/ucetnictvi-builder-team/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/ucetnictvi-builder-team/" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
@@ -808,34 +612,6 @@
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://svanda.tech/projekty/hotel-scraper/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/hotel-scraper/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/hotel-scraper/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/hotel-scraper/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/hotel-scraper/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/hotel-scraper/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/hivebeast-control-center/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/hivebeast-control-center/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/hivebeast-control-center/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/hivebeast-control-center/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/hivebeast-control-center/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/hivebeast-control-center/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
 <loc>https://svanda.tech/projekty/family-planner/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/family-planner/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/family-planner/" />
@@ -892,20 +668,6 @@
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://svanda.tech/projekty/counterstrike-web-game/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/counterstrike-web-game/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/counterstrike-web-game/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/counterstrike-web-game/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/counterstrike-web-game/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/counterstrike-web-game/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
 <loc>https://svanda.tech/projekty/svci-stvanci/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/svci-stvanci/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/svci-stvanci/" />
@@ -930,34 +692,6 @@
 <loc>https://svanda.tech/en/projects/javascript-showcase/</loc>
 <xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/javascript-showcase/" />
 <xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/javascript-showcase/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/gargantua/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/gargantua/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/gargantua/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/gargantua/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/gargantua/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/gargantua/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/projekty/tatooine-living-architecture/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/tatooine-living-architecture/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/tatooine-living-architecture/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://svanda.tech/en/projects/tatooine-living-architecture/</loc>
-<xhtml:link rel="alternate" hreflang="cs" href="https://svanda.tech/projekty/tatooine-living-architecture/" />
-<xhtml:link rel="alternate" hreflang="en" href="https://svanda.tech/en/projects/tatooine-living-architecture/" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
